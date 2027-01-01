@@ -2,7 +2,7 @@
 
 ## License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+This project is licensed under the SchweizHook Enhanced MIT License. See [LICENSE](LICENSE) for details.
 
 ## Support & Credits
 
