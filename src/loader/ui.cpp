@@ -62,9 +62,6 @@ static ID3D11RenderTargetView*  g_mainRenderTargetView = nullptr;
 static bool                     g_imguiInitialized = false;
 
 // Background
-static ID3D11ShaderResourceView* g_pBgTexture = nullptr;
-static int g_bgW = 0, g_bgH = 0;
-
 static ID3D11ShaderResourceView* g_pEllieBg = nullptr;
 static int g_ellieW = 0, g_ellieH = 0;
 
@@ -193,17 +190,6 @@ static bool LoadTextureFromMemory(const void* data, size_t size,
     return true;
 }
 
-static bool LoadTextureFromResource(int resourceId, ID3D11ShaderResourceView** outSRV, int* outW, int* outH) {
-    HMODULE hModule = GetModuleHandleA(NULL);
-    HRSRC hRes = FindResourceA(hModule, MAKEINTRESOURCEA(resourceId), (LPCSTR)RT_RCDATA);
-    if (!hRes) return false;
-    HGLOBAL hData = LoadResource(hModule, hRes);
-    if (!hData) return false;
-    DWORD size = SizeofResource(hModule, hRes);
-    void* pData = LockResource(hData);
-    return LoadTextureFromMemory(pData, size, outSRV, outW, outH);
-}
-
 // ================================================================
 // Injector thread
 // ================================================================
@@ -307,7 +293,6 @@ void RunMainWindow() {
     ::UpdateWindow(hwnd);
     ::SetForegroundWindow(hwnd);
 
-    LoadTextureFromResource(IDR_BG1, &g_pBgTexture, &g_bgW, &g_bgH);
     LoadTextureFromMemory(ellie_bg_data, ellie_bg_size, &g_pEllieBg, &g_ellieW, &g_ellieH);
 
     IMGUI_CHECKVERSION();
@@ -373,8 +358,6 @@ void RunMainWindow() {
 
         if (g_pEllieBg) {
             dl->AddImage((ImTextureID)g_pEllieBg, ImVec2(0, 0), ImVec2((float)W, (float)H));
-        } else if (g_pBgTexture) {
-            dl->AddImage((ImTextureID)g_pBgTexture, ImVec2(0, 0), ImVec2((float)W, (float)H));
         }
 
         float fadeOver = 1.0f - (std::min)(startupTime / 1.5f, 1.0f);
@@ -451,7 +434,6 @@ void RunMainWindow() {
     ImGui_ImplWin32_Shutdown();
     ImGui::DestroyContext();
 
-    if (g_pBgTexture) { g_pBgTexture->Release(); g_pBgTexture = nullptr; }
     if (g_pEllieBg) { g_pEllieBg->Release(); g_pEllieBg = nullptr; }
     CleanupDeviceD3D();
     ::DestroyWindow(hwnd);
