@@ -1,4 +1,4 @@
-# SchweizHook — Open Source Anti-Cheat
+# SchweizHook — Open Source (Before Anti-Cheat)
 
 ## License
 
