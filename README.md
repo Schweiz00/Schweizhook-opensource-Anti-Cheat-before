@@ -2,7 +2,7 @@
 
 ## License
 
-License will be added later.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
 
 ## Support & Credits
 
