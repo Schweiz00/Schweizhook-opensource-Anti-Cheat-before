@@ -1,0 +1,410 @@
+HOI4 EVENT ODULLERI - DOGRULANMIS LISTE
+Ayristirici kurali: effect YALNIZCA option'in dogrudan altindaysa sayildi.
+Boylece 'if/IF/limit' icindekiler (sart tutmazsa hicbir sey vermez) ve
+'ENG = { ... }' gibi baska ulkeye giden effect'ler elendi.
+Format:  <event_id>  opt <n>  |  <effect>
+================================================================
+
+### SIVIL FABRIKA (industrial_complex)
+4      bftb_turkey.32                         opt 0
+3      bftb_turkey.57                         opt 0
+3      bftb_turkey.50                         opt 0
+3      PER_industrial_events.2                opt 0
+2      denmark_expansion_event.301            opt 0
+2      bftb_turkey.50                         opt 1
+2      CHL_political_events.11                opt 0
+1      mtg_usa_foreign_support.2              opt 0
+1      lar_portugal_naval_blockade.2          opt 0
+1      generic_purchase_ships_events.04       opt 0
+1      generic_purchase_ships_events.01       opt 0
+1      denmark_trade_deal.5                   opt 0
+1      bftb_turkey.50                         opt 2
+1      JUNO_brazil_events.160                 opt 0
+
+### ASKERI FABRIKA (arms_factory)
+6      mtg_netherlands.23                     opt 0
+4      mtg_netherlands.24                     opt 0
+2      wuw_GER_diplomacy.29                   opt 0
+2      MUN_czech.1035                         opt 0
+2      AFG_political_events.86                opt 0
+
+### TERSANE (dockyard)
+2      bftb_greece.175                        opt 0
+1      mtg_usa_foreign_support.16             opt 0
+
+### SIYASI GUC (>= 100)
+250    INS_revolution_events.9                opt 1
+200    generic.1012                           opt 0
+200    GOE_RAJ_navy.4                         opt 0
+150    ww_BEL_event_spanish_interaction.4     opt 0
+150    wtt_border_conflict_won_defender.1     opt 0
+150    tsr_manchukuo.15                       opt 0
+150    germany.58                             opt 0
+150    congo_independence_struggle.8          opt 0
+150    china.12                               opt 0
+150    bftb_bulgaria_fate_of_the_balkans.7    opt 0
+150    SEA_japan_popup_events.44              opt 1
+150    SEA_japan_foreign_policy.27            opt 0
+150    IRQ_political_events.70                opt 0
+150    GOE_RAJ_famine.9                       opt 1
+150    GER_operation_panzerfaust_events.06    opt 0
+150    BBA_italo_ethiopian_war_events.200     opt 0
+150    BBA_italo_ethiopian_war_events.122     opt 0
+150    AUS_political_events.5                 opt 2
+150    AUS_political_events.36                opt 2
+150    AUS_political_events.10                opt 0
+150    ARG_political_events.70                opt 0
+150    ARG_political_events.31                opt 1
+120    wuw_GER_weltpolitik.15                 opt 0
+120    usa.9                                  opt 1
+120    usa.8                                  opt 1
+120    usa.7                                  opt 1
+120    usa.6                                  opt 1
+120    usa.11                                 opt 1
+120    usa.10                                 opt 1
+120    bftb_turkey.90                         opt 0
+120    bftb_turkey.76                         opt 0
+120    bftb_turkey.61                         opt 0
+120    bftb_turkey.6                          opt 0
+120    bftb_turkey.26                         opt 0
+120    bftb_turkey.23                         opt 0
+120    bftb_turkey.12                         opt 0
+120    bftb_turkey.11                         opt 0
+120    bftb_turkey.100                        opt 0
+120    bftb_greece.45                         opt 0
+120    bftb_bulgaria_factions.49              opt 0
+120    bftb_bulgaria_factions.47              opt 0
+120    bftb_bulgaria_factions.39              opt 0
+120    bftb_bulgaria_factions.37              opt 0
+120    bftb_bulgaria_factions.29              opt 0
+120    bftb_bulgaria_factions.27              opt 0
+120    bftb_bulgaria_factions.19              opt 0
+120    bftb_bulgaria_factions.17              opt 0
+120    PER_imperial_events.200                opt 0
+120    CHL_political_events.42                opt 0
+100    ww_congo.33                            opt 0
+100    ww_BEL_event_war.9                     opt 0
+100    wuw_GER_weltpolitik.12                 opt 0
+100    wuw_GER_weltpolitik.1                  opt 0
+100    wuw_GER_monroe.9                       opt 0
+100    wuw_GER_chinese_diplomacy.6            opt 0
+100    wtt_germany.23                         opt 0
+100    wtt_germany.22                         opt 0
+100    wtt_germany.21                         opt 0
+100    wtt_germany.20                         opt 0
+100    wtt_germany.19                         opt 0
+100    wtt_border_conflict_won_attacker.1     opt 0
+100    panay_incident.6                       opt 0
+100    panay_incident.4                       opt 0
+100    panay_incident.3                       opt 1
+100    mtg_netherlands.63                     opt 0
+100    mtg_britain.2                          opt 0
+100    mexico.41                              opt 0
+100    germany.201                            opt 0
+100    germany.200                            opt 0
+100    denmark_resistance_event.8             opt 0
+100    denmark_fascist_event.2                opt 0
+100    congo_independence_struggle.11         opt 0
+100    china.17                               opt 0
+100    china.15                               opt 0
+100    WW_hungary.93                          opt 0
+100    SEA_warlords.70                        opt 0
+100    SEA_warlords.19                        opt 0
+100    SEA_japan_popup_events.35              opt 0
+100    SEA_japan_popup_events.27              opt 0
+100    SEA_japan_foreign_policy.57            opt 0
+100    SEA_japan_foreign_policy.30            opt 0
+100    SEA_japan_foreign_policy.14            opt 0
+100    JUNO_brazil_events.152                 opt 0
+100    INS_political_events.7                 opt 1
+100    INS_political_events.18                opt 0
+100    CHL_political_events.65                opt 0
+100    CHL_political_events.64                opt 0
+100    BBA_italo_ethiopian_war_events.112     opt 0
+100    BALTIC_events.301                      opt 0
+100    AUS_political_events.91                opt 1
+100    AUS_political_events.88                opt 0
+100    AST_canberra_air_disaster_events.5     opt 0
+100    AFG_industrial_events.15               opt 0
+100    AAT_finland_continuation_war.08        opt 0
+
+### INSAN GUCU (>= 10000)
+175000   bftb_greece.95                         opt 0
+120000   south_american_events.11               opt 0
+40000    wtt_germany.2                          opt 0
+20000    wtt_germany.51                         opt 0
+20000    lar_spain.23                           opt 0
+20000    bftb_greece.218                        opt 1
+20000    ARG_political_events.70                opt 1
+15000    BBA_italo_ethiopian_war_events.202     opt 0
+12000    AAT_finland_the_white_death.6          opt 0
+12000    AAT_finland_the_white_death.5          opt 0
+12000    AAT_finland_the_white_death.4          opt 0
+10000    japan.15                               opt 0
+10000    BBA_italo_ethiopian_war_events.203     opt 0
+10000    BBA_ethiopia_communist_events.54       opt 0
+
+### IDEOLOJI DEGISTIR (set_politics)
+AAT_Sweden_flashpoints.56              opt 1
+ARG_political_events.120               opt 0
+AST_political_events.9                 opt 0
+AUS_political_events.104               opt 1
+AUS_political_events.104               opt 2
+AUS_political_events.87                opt 0
+AUS_political_events.90                opt 0
+AUS_political_events.90                opt 1
+AUS_political_events.90                opt 2
+BALTIC_entente_events.4                opt 1
+BALTIC_events.4                        opt 0
+BBA_italy_civil_war.300                opt 1
+CHL_political_events.71                opt 0
+CHL_political_events.96                opt 0
+DOD_hungary.117                        opt 0
+DOD_yugoslavia.184                     opt 1
+EST_events.701                         opt 0
+EST_events.9                           opt 1
+GOE_RAJ.46                             opt 1
+INS_communist_events.1                 opt 1
+LAT_events.7                           opt 1
+LIT_events.10                          opt 1
+NSB_poland_communist_events.1          opt 0
+NSB_poland_communist_events.1          opt 1
+NSB_poland_royal_election.3            opt 0
+NSB_polish_fascist_events.6            opt 0
+NSB_polish_fascist_events.7            opt 0
+NSB_soviet_foreign_politics_events.1   opt 1
+NSB_soviet_foreign_politics_events.200 opt 0
+NSB_soviet_foreign_politics_events.210 opt 0
+PER_foreign_policy_events.1            opt 0
+PER_imperial_events.233                opt 0
+POL_habsburg_events.1                  opt 0
+SEA_PHI_political_events.40            opt 0
+SEA_PHI_political_events.44            opt 0
+SEA_PHI_political_events.61            opt 0
+SEA_china_democratic.1                 opt 0
+SEA_china_democratic.1                 opt 1
+SEA_china_democratic.1                 opt 2
+SEA_china_democratic.1                 opt 3
+SEA_japan.1                            opt 2
+SEA_japan_foreign_policy.26            opt 0
+SEA_japan_foreign_policy.57            opt 0
+SEA_japan_popup_events.35              opt 0
+SEA_japan_popup_events.9               opt 1
+WW_hungary.103                         opt 0
+WW_hungary.103                         opt 1
+WW_hungary.50                          opt 0
+WW_hungary.54                          opt 0
+WW_hungary.61                          opt 0
+WW_hungary.65                          opt 0
+WW_hungary.94                          opt 0
+WW_hungary.94                          opt 1
+bftb_greece.2                          opt 0
+bftb_greece.207                        opt 0
+bftb_greece.218                        opt 1
+bftb_turkey.134                        opt 4
+bftb_turkey.134                        opt 5
+bftb_turkey.134                        opt 6
+bftb_turkey.134                        opt 7
+bftb_turkey.24                         opt 4
+bftb_turkey.24                         opt 5
+bftb_turkey.24                         opt 6
+bftb_turkey.24                         opt 7
+bftb_turkey.67                         opt 1
+denmark_fascist_event.2                opt 0
+denmark_fascist_event.3                opt 0
+denmark_overlord_events.21             opt 1
+denmark_overlord_events.21             opt 2
+denmark_overlord_events.21             opt 3
+election.11                            opt 0
+election.12                            opt 0
+iceland_events.1                       opt 0
+iceland_events.45                      opt 0
+iceland_events.45                      opt 1
+iceland_events.45                      opt 2
+iceland_events.45                      opt 3
+iceland_events.45                      opt 4
+iceland_events.9                       opt 0
+mtg_britain.35                         opt 0
+poland.17                              opt 0
+poland.17                              opt 1
+poland.18                              opt 0
+poland.18                              opt 1
+poland.25                              opt 2
+political.1                            opt 0
+political.14                           opt 0
+political.18                           opt 0
+political.19                           opt 0
+political.20                           opt 0
+political.21                           opt 2
+political.22                           opt 2
+political.23                           opt 2
+political.7                            opt 0
+romania.6                              opt 0
+romania.6                              opt 1
+south_american_events.1                opt 0
+south_american_events.1                opt 1
+south_american_events.11               opt 0
+south_american_events.12               opt 0
+south_american_events.15               opt 0
+spain.9                                opt 1
+tfv_canada.30                          opt 2
+tfv_raj.34                             opt 0
+tfv_raj.44                             opt 0
+usa.14                                 opt 0
+usa.24                                 opt 0
+wtt_germany.11                         opt 0
+wtt_japan.108                          opt 0
+wuw_GER_german_politics.01             opt 0
+wuw_GER_german_politics.01             opt 1
+wuw_GER_realpolitik.42                 opt 0
+wuw_GER_releasable.2                   opt 2
+ww_BEL_event_political.1               opt 1
+ww_BEL_event_political.3               opt 1
+ww_BEL_event_political.7               opt 1
+ww_congo.32                            opt 0
+ww_congo.32                            opt 1
+ww_congo.39                            opt 0
+ww_congo.44                            opt 0
+ww_congo.45                            opt 0
+ww_congo.46                            opt 0
+ww_congo.47                            opt 0
+ww_congo.48                            opt 0
+
+### IC SAVAS BASLAT (start_civil_war)
+AAT_Sweden_flashpoints.53              opt 0
+ARG_political_events.1                 opt 1
+ARG_political_events.11                opt 0
+ARG_political_events.9                 opt 0
+BALTIC_events.4                        opt 1
+BBA_ethiopia_balance_of_power_events.01 opt 0
+BBA_ethiopia_balance_of_power_events.01 opt 1
+BBA_ethiopia_balance_of_power_events.01 opt 2
+BBA_ethiopia_fascist_events.07         opt 0
+CHL_political_events.14                opt 0
+DOD_yugoslavia.184                     opt 0
+EST_events.9                           opt 0
+GOE_RAJ.46                             opt 0
+INS_communist_events.1                 opt 0
+LAT_events.7                           opt 0
+LAT_events.8                           opt 1
+LIT_events.10                          opt 0
+SEA_china_democratic.5                 opt 0
+SEA_china_democratic.5                 opt 1
+SEA_japan_foreign_policy.131           opt 0
+SEA_japan_foreign_policy.131           opt 1
+SEA_japan_foreign_policy.26            opt 1
+SEA_japan_popup_events.38              opt 0
+SEA_japan_popup_events.38              opt 1
+SEA_warlords.36                        opt 1
+SEA_warlords.46                        opt 0
+bftb_greece.105                        opt 0
+bftb_greece.34                         opt 0
+bftb_turkey.67                         opt 0
+britain.23                             opt 0
+britain.23                             opt 1
+denmark_fascist_event.3                opt 0
+election.11                            opt 1
+election.12                            opt 1
+lar_low_stability_civil_war.1          opt 0
+lar_low_stability_civil_war.2          opt 0
+political.21                           opt 0
+political.22                           opt 0
+political.23                           opt 0
+south_american_events.11               opt 1
+ss_recruitment_event.14                opt 0
+ss_recruitment_event.26                opt 2
+tfv_australia.96                       opt 0
+tsr_manchukuo.5                        opt 0
+tsr_manchukuo.5                        opt 1
+wtt_japan.114                          opt 0
+wuw_GER_civil_war.6                    opt 0
+wuw_GER_diplomacy.75                   opt 0
+wuw_GER_diplomacy.75                   opt 1
+wuw_GER_realpolitik.27                 opt 0
+wuw_GER_realpolitik.27                 opt 1
+wuw_GER_realpolitik.28                 opt 0
+wuw_GER_realpolitik.28                 opt 1
+wuw_GER_realpolitik.29                 opt 0
+wuw_GER_realpolitik.29                 opt 1
+
+### NATIONAL SPIRIT SIL (remove_ideas)
+AAT_Sweden_communism.6                 opt 0 | SWE_gustaf_v_idea
+AFG_industrial_events.35               opt 0 | AFG_hellmand_altered_no_treaty
+AFG_industrial_events.36               opt 0 | PER_hellmand_altered_no_treaty
+AUS_political_events.2                 opt 1 | AUS_phonix_insurance
+AUS_political_events.28                opt 0 | AUS_treaty_of_saint_germain_en_laye
+AUS_political_events.29                opt 0 | AUS_treaty_of_saint_germain_en_laye
+AUS_political_events.35                opt 0 | AUS_militia_support
+BBA_ethiopia_fascist_events.21         opt 0 | ETH_victor_emanuel_of_ethiopia_idea
+BBA_italo_ethiopian_war_events.110     opt 1 | league_of_nations_member_idea
+BBA_italy_decide_the_fate_of_mussolini.1 opt 1 | ITA_shadow_of_mussolini
+BBA_italy_decide_the_fate_of_mussolini.2 opt 0 | ITA_shadow_of_mussolini
+BBA_italy_decide_the_fate_of_mussolini.2 opt 1 | ITA_shadow_of_mussolini
+BBA_italy_decide_the_fate_of_mussolini.3 opt 0 | ITA_shadow_of_mussolini
+BBA_italy_decide_the_fate_of_mussolini.3 opt 1 | ITA_shadow_of_mussolini
+DOD_hungary.54                         opt 0 | HUN_war_preparation
+DOD_hungary.57                         opt 0 | ROM_war_preparation
+DOD_hungary.63                         opt 0 | HUN_war_preparation
+DOD_hungary.64                         opt 0 | ROM_war_preparation
+DOD_hungary.69                         opt 0 | ROM_war_preparation
+DOD_hungary.70                         opt 0 | HUN_war_preparation
+DOD_hungary.75                         opt 0 | HUN_war_preparation
+IRQ_political_events.24                opt 1 | IRQ_anglo_iraqi_treaty
+JUNO_brazil_events.130                 opt 1 | SMB_organization_of_american_states_member
+JUNO_brazil_events.133                 opt 0 | SMB_organization_of_american_states_member
+SEA_japan_foreign_policy.86            opt 1 | JAP_POL_anti_soviet_pact
+SEA_japan_popup_events.2               opt 0 | JAP_national_defense_brotherhood_idea
+bftb_bulgaria_german_influence.4       opt 0 | BUL_georgi_ivanov_kyoseivanov
+bftb_greece.207                        opt 1 | GRE_eee_in_government
+china.2                                opt 0 | german_advisors
+france.16                              opt 0 | FRA_disjointed_government
+france.16                              opt 0 | FRA_protected_by_the_maginot_line
+france.16                              opt 0 | FRA_victors_of_wwi
+generic.10                             opt 0 | race_for_the_bomb
+generic.8                              opt 0 | race_for_the_bomb
+generic.9                              opt 0 | race_for_the_bomb
+germany.85                             opt 1 | anti_soviet_pact
+lar_spain.2                            opt 0 | SPR_military_disloyalty
+lar_spain.2                            opt 0 | SPR_political_violence
+lar_spain.2                            opt 1 | SPR_military_disloyalty
+lar_spain.2                            opt 1 | SPR_political_violence
+lar_spain.2                            opt 2 | SPR_military_disloyalty
+lar_spain.2                            opt 2 | SPR_political_violence
+lar_spain.2                            opt 3 | SPA_carlism_1
+lar_spain.2                            opt 3 | SPR_military_disloyalty
+lar_spain.2                            opt 3 | SPR_political_violence
+lar_spain.2                            opt 4 | SPA_carlism_1
+lar_spain.2                            opt 4 | SPR_military_disloyalty
+lar_spain.2                            opt 4 | SPR_political_violence
+lar_spain.2                            opt 5 | SPA_carlism_1
+lar_spain.2                            opt 5 | SPR_military_disloyalty
+lar_spain.2                            opt 5 | SPR_political_violence
+mtg_britain.43                         opt 0 | ENG_george_vi
+mtg_britain.43                         opt 1 | ENG_george_vi
+mtg_netherlands.10                     opt 0 | HOL_weak_government
+mtg_netherlands.63                     opt 0 | HOL_preparing_evacuation_of_gold_reserves
+mtg_netherlands.76                     opt 0 | HOL_german_defectors_1
+political.24                           opt 0 | fascist_revolutionaries
+political.25                           opt 0 | communist_revolutionaries
+political.26                           opt 0 | democratic_revolutionaries
+political.27                           opt 0 | neutrality_idea
+south_american_events.10               opt 0 | SMB_MTG_naval_arms_race_legacy
+south_american_events.15               opt 0 | PAR_febrerista_land_reform
+soviet.100                             opt 0 | comintern_influence
+tfv_canada.30                          opt 2 | synarchist_support_surge
+tsr_manchukuo.1                        opt 2 | MAN_the_kangde_emperor
+usa.11                                 opt 1 | new_deal
+usa.14                                 opt 0 | great_depression
+usa.24                                 opt 0 | great_depression
+usa.7                                  opt 1 | new_deal
+usa.9                                  opt 1 | new_deal
+wtt_germany.11                         opt 0 | vittorio_emanuele
+wuw_GER_diplomacy.56                   opt 0 | HUN_gombos_trade_treaty
+wuw_GER_monroe.2                       opt 0 | USA_monroe_doctrine_enforcer
+wuw_GER_monroe.2                       opt 1 | USA_monroe_doctrine_enforcer
+wuw_GER_monroe.2                       opt 2 | USA_monroe_doctrine_enforcer
+wuw_GER_monroe_news.1                  opt 1 | USA_monroe_doctrine_idea
+ww_BEL_event_political.3               opt 0 | BEL_collapsing_government_ns
+ww_BEL_event_political.3               opt 1 | BEL_collapsing_government_ns
+ww_BEL_event_political.6               opt 2 | BEL_language_barriers_ns
+ww_BEL_event_political.8               opt 2 | BEL_language_barriers_ns

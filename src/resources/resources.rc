@@ -1,0 +1,5 @@
+#include "resource_ids.h"
+
+IDR_VIDEO_TURK    RCDATA    "../assets/bg_turk.mp4"
+IDR_VIDEO_TLOU    RCDATA    "../assets/bg_tlou.mp4"
+IDR_VIDEO_KIZLAR  RCDATA    "../assets/bg_kizlar.mp4"

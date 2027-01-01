@@ -1,0 +1,651 @@
+FABRIKA	-	AFG_political_events.86	add_offsite_building = { type = arms_factory level = 2 }
+FABRIKA	-	BBA_italy_interaction_events.37	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	-	BBA_italy_interaction_events.37	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	-	BBA_italy_interaction_events.37	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	-	BBA_italy_interaction_events.37	add_offsite_building = { type = industrial_complex level = 2 }
+FABRIKA	-	BBA_italy_interaction_events.37	add_offsite_building = { type = industrial_complex level = 2 }
+FABRIKA	-	BBA_italy_interaction_events.39	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	-	BBA_italy_interaction_events.39	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	-	BBA_italy_interaction_events.39	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	-	BBA_italy_interaction_events.39	add_offsite_building = { type = industrial_complex level = 2 }
+FABRIKA	-	BBA_italy_interaction_events.39	add_offsite_building = { type = industrial_complex level = 2 }
+FABRIKA	-	CHL_political_events.11	add_offsite_building = { type = industrial_complex level = 2 }
+FABRIKA	-	JUNO_brazil_events.161	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	-	MUN_czech.1033	add_offsite_building = { type = arms_factory level = 2 }
+FABRIKA	-	MUN_czech.1035	add_offsite_building = { type = arms_factory level = 2 }
+FABRIKA	-	MUN_the_fall_of_the_republic.3	add_offsite_building = { type = arms_factory level = 1 }
+FABRIKA	-	MUN_the_fall_of_the_republic.3	add_offsite_building = { type = arms_factory level = 1 }
+FABRIKA	-	MUN_the_fall_of_the_republic.3	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	-	PER_industrial_events.2	add_offsite_building = { type = industrial_complex  level = 3 }
+FABRIKA	-	bftb_greece.175	add_offsite_building = { type = dockyard level = 2 } 
+FABRIKA	-	bftb_turkey.32	add_offsite_building = { type = industrial_complex level = 4 }
+FABRIKA	-	bftb_turkey.50	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	-	bftb_turkey.50	add_offsite_building = { type = industrial_complex level = 2 }
+FABRIKA	-	bftb_turkey.50	add_offsite_building = { type = industrial_complex level = 3 }
+FABRIKA	-	bftb_turkey.57	add_offsite_building = { type = industrial_complex level = 3 } 
+FABRIKA	-	denmark_expansion_event.301	add_offsite_building = { type = industrial_complex  level = 2 }
+FABRIKA	-	denmark_protection_event.11	add_offsite_building = { type = arms_factory level = 2 }
+FABRIKA	-	denmark_protection_event.11	add_offsite_building = { type = industrial_complex level = 2 }
+FABRIKA	-	denmark_trade_deal.2	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	-	denmark_trade_deal.5	FROM = { add_offsite_building = { type = industrial_complex level = 1 }}
+FABRIKA	-	generic_purchase_ships_events.01	add_offsite_building = { type = industrial_complex  level = 1 }
+FABRIKA	-	generic_purchase_ships_events.04	add_offsite_building = { type = industrial_complex  level = 1 }
+FABRIKA	-	lar_portugal_naval_blockade.2	add_offsite_building = { type = industrial_complex  level = 1 }
+FABRIKA	-	mtg_netherlands.23	add_offsite_building = { type = arms_factory level = 6 }
+FABRIKA	-	mtg_netherlands.24	add_offsite_building = { type = arms_factory level = 4 }
+FABRIKA	-	mtg_news.1	add_offsite_building = { type = arms_factory level = 5 }
+FABRIKA	-	mtg_usa_civil_war_fascists.230	add_offsite_building = { type = arms_factory level = 3 }
+FABRIKA	-	mtg_usa_foreign_support.16	add_offsite_building = { type = dockyard level = 1 }
+FABRIKA	-	mtg_usa_foreign_support.2	add_offsite_building = { type = industrial_complex level = 1 }	
+FABRIKA	-	wuw_GER_diplomacy.2	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	-	wuw_GER_diplomacy.29	add_offsite_building = { type = arms_factory level = 2 }
+FABRIKA	-	wuw_GER_diplomacy.54	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	-	wuw_GER_diplomacy.54	add_offsite_building = { type = industrial_complex level = 1 }
+IDEOLOJI		BBA_italy_anti_colonialism_events.11	BBA_Italy.txt
+IDEOLOJI		NSB_soviet_foreign_politics_events.151	NSB_Soviet.txt
+IDEOLOJI		NSB_soviet_foreign_politics_events.200	NSB_Soviet.txt
+IDEOLOJI		NSB_soviet_foreign_politics_events.210	NSB_Soviet.txt
+IDEOLOJI		PER_foreign_policy_events.1	GOE_Persia.txt
+IDEOLOJI		occupied_countries.2	LAR_occupation.txt
+IDEOLOJI	ruling_party = communism	DOD_hungary.117	DOD_Hungary.txt
+IDEOLOJI	ruling_party = communism	bftb_turkey.134	BFTB_Turkey.txt
+IDEOLOJI	ruling_party = communism	bftb_turkey.134	BFTB_Turkey.txt
+IDEOLOJI	ruling_party = communism	bftb_turkey.24	BFTB_Turkey.txt
+IDEOLOJI	ruling_party = communism	bftb_turkey.24	BFTB_Turkey.txt
+IDEOLOJI	ruling_party = communism	denmark_occupation_event.3	AAT_Denmark.txt
+IDEOLOJI	ruling_party = communism	mtg_news.32	MTG_Britain.txt
+IDEOLOJI	ruling_party = communism	occupied_countries.2	LAR_occupation.txt
+IDEOLOJI	ruling_party = democratic	BBA_italy_civil_war.300	BBA_Italy.txt
+IDEOLOJI	ruling_party = democratic	denmark_occupation_event.3	AAT_Denmark.txt
+IDEOLOJI	ruling_party = democratic	occupied_countries.2	LAR_occupation.txt
+IDEOLOJI	ruling_party = fascism	bftb_greece.217	BFTB_Greece.txt
+IDEOLOJI	ruling_party = fascism	bftb_greece.217	BFTB_Greece.txt
+IDEOLOJI	ruling_party = fascism	bftb_greece.218	BFTB_Greece.txt
+IDEOLOJI	ruling_party = fascism	bftb_turkey.134	BFTB_Turkey.txt
+IDEOLOJI	ruling_party = fascism	bftb_turkey.134	BFTB_Turkey.txt
+IDEOLOJI	ruling_party = fascism	bftb_turkey.24	BFTB_Turkey.txt
+IDEOLOJI	ruling_party = fascism	bftb_turkey.24	BFTB_Turkey.txt
+IDEOLOJI	ruling_party = fascism	bftb_turkey.68	BFTB_Turkey.txt
+IDEOLOJI	ruling_party = fascism	denmark_occupation_event.3	AAT_Denmark.txt
+IDEOLOJI	ruling_party = fascism	mtg_britain.200	MTG_Britain.txt
+IDEOLOJI	ruling_party = fascism	mtg_britain.35	MTG_Britain.txt
+IDEOLOJI	ruling_party = fascism	occupied_countries.2	LAR_occupation.txt
+IDEOLOJI	ruling_party = neutrality	PER_imperial_events.121	GOE_Persia.txt
+IDEOLOJI	ruling_party = neutrality	bftb_greece.50	BFTB_Greece.txt
+IDEOLOJI	ruling_party = neutrality	bftb_turkey.95	BFTB_Turkey.txt
+IDEOLOJI	ruling_party = neutrality	denmark_occupation_event.3	AAT_Denmark.txt
+IDEOLOJI	ruling_party = neutrality	occupied_countries.2	LAR_occupation.txt
+IDEOLOJI	ruling_party = neutrality	wtt_germany.11	WTT_Germany.txt
+IDEOLOJI	ruling_party = neutrality	wtt_germany.13	WTT_Germany.txt
+IDEOLOJI	ruling_party = neutrality	wtt_germany.71	WTT_Germany.txt
+MANPOWER	10000	BBA_ethiopia_communist_events.54	BBA_Ethiopia.txt
+MANPOWER	10000	BBA_italo_ethiopian_war_events.203	BBA_ItaloEthiopianWar.txt
+MANPOWER	10000	CHL_political_events.85	TOA_Chile.txt
+MANPOWER	10000	japan.15	Japan.txt
+MANPOWER	10000	mtg_usa_civil_war_fascists.201	MTG_USA.txt
+MANPOWER	10000	mtg_usa_civil_war_fascists.202	MTG_USA.txt
+MANPOWER	12000	AAT_finland_the_white_death.4	AAT_Finland.txt
+MANPOWER	12000	AAT_finland_the_white_death.5	AAT_Finland.txt
+MANPOWER	12000	AAT_finland_the_white_death.6	AAT_Finland.txt
+MANPOWER	120000	south_american_events.11	TOA_Generic_Events.txt
+MANPOWER	15000	BBA_italo_ethiopian_war_events.202	BBA_ItaloEthiopianWar.txt
+MANPOWER	15000	wuw_GER_reichskommissariats.10	WUW_Germany.txt
+MANPOWER	15000	wuw_GER_reichskommissariats.10	WUW_Germany.txt
+MANPOWER	175000	bftb_greece.95	BFTB_Greece.txt
+MANPOWER	175000	mtg_news.1	MTG_USA.txt
+MANPOWER	20000	ARG_political_events.72	TOA_Argentina.txt
+MANPOWER	20000	bftb_greece.218	BFTB_Greece.txt
+MANPOWER	20000	lar_spain.23	LAR_Spain.txt
+MANPOWER	20000	wtt_germany.51	WTT_Germany.txt
+MANPOWER	40000	wtt_germany.2	WTT_Germany.txt
+MANPOWER	50000	MUN_czech.1033	MUN_Czechoslovakia.txt
+MANPOWER	50000	wuw_GER_reichskommissariats.10	WUW_Germany.txt
+MANPOWER	80000	mtg_usa_civil_war_fascists.230	MTG_USA.txt
+MANPOWER	90143	wtt_japan.124	WTT_Japan.txt
+PP	100	AAT_finland_continuation_war.08	AAT_Finland.txt
+PP	100	AFG_industrial_events.15	GOE_Afghanistan.txt
+PP	100	AST_canberra_air_disaster_events.5	TAOG_Australia.txt
+PP	100	AUS_political_events.88	WUW_Austria.txt
+PP	100	AUS_political_events.91	WUW_Austria.txt
+PP	100	BALTIC_events.301	NSB_Baltic.txt
+PP	100	BBA_italo_ethiopian_war_events.112	BBA_ItaloEthiopianWar.txt
+PP	100	CHL_political_events.17	TOA_Chile.txt
+PP	100	CHL_political_events.64	TOA_Chile.txt
+PP	100	CHL_political_events.65	TOA_Chile.txt
+PP	100	INS_political_events.18	TAOG_Indonesia.txt
+PP	100	INS_political_events.7	TAOG_Indonesia.txt
+PP	100	JUNO_brazil_events.152	TOA_Brazil.txt
+PP	100	PER_imperial_events.191	GOE_Persia.txt
+PP	100	SEA_PHI_political_events.21	SEA_Philippines.txt
+PP	100	SEA_PHI_political_events.31	SEA_Philippines.txt
+PP	100	SEA_japan_foreign_policy.14	SEA_Japan.txt
+PP	100	SEA_japan_foreign_policy.29	SEA_Japan.txt
+PP	100	SEA_japan_foreign_policy.30	SEA_Japan.txt
+PP	100	SEA_japan_foreign_policy.57	SEA_Japan.txt
+PP	100	SEA_japan_popup_events.27	SEA_Japan.txt
+PP	100	SEA_japan_popup_events.35	SEA_Japan.txt
+PP	100	SEA_warlords.19	SEA_Warlords.txt
+PP	100	SEA_warlords.70	SEA_Warlords.txt
+PP	100	WW_hungary.93	WUW_Hungary.txt
+PP	100	china.15	China.txt
+PP	100	china.17	China.txt
+PP	100	china.8	China.txt
+PP	100	china.9	China.txt
+PP	100	congo_independence_struggle.11	WUW_Congo.txt
+PP	100	denmark_fascist_event.2	AAT_Denmark.txt
+PP	100	denmark_resistance_event.8	AAT_Denmark.txt
+PP	100	generic.1011	TestEvents.txt
+PP	100	generic.1011	TestEvents.txt
+PP	100	germany.200	Germany.txt
+PP	100	germany.201	Germany.txt
+PP	100	lar_test.1	LAR_TestEvents.txt
+PP	100	mexico.22	Mexico.txt
+PP	100	mexico.41	Mexico.txt
+PP	100	mtg_britain.2	MTG_Britain.txt
+PP	100	mtg_netherlands.63	MTG_Netherlands.txt
+PP	100	panay_incident.4	MTG_USA.txt
+PP	100	panay_incident.4	MTG_USA.txt
+PP	100	panay_incident.6	MTG_USA.txt
+PP	100	wtt_border_conflict_won_attacker.1	WTT_border_conflict_events.txt
+PP	100	wtt_germany.19	WTT_Germany.txt
+PP	100	wtt_germany.20	WTT_Germany.txt
+PP	100	wtt_germany.21	WTT_Germany.txt
+PP	100	wtt_germany.22	WTT_Germany.txt
+PP	100	wtt_germany.23	WTT_Germany.txt
+PP	100	wuw_GER_chinese_diplomacy.6	WUW_Germany.txt
+PP	100	wuw_GER_monroe.9	WUW_Germany.txt
+PP	100	wuw_GER_weltpolitik.1	WUW_Germany.txt
+PP	100	wuw_GER_weltpolitik.12	WUW_Germany.txt
+PP	100	ww_BEL_event_war.9	WUW_Belgium.txt
+PP	100	ww_congo.33	WUW_Congo.txt
+PP	120	CHL_political_events.42	TOA_Chile.txt
+PP	120	PER_imperial_events.200	GOE_Persia.txt
+PP	120	bftb_bulgaria_factions.17	BFTB_Bulgaria.txt
+PP	120	bftb_bulgaria_factions.19	BFTB_Bulgaria.txt
+PP	120	bftb_bulgaria_factions.27	BFTB_Bulgaria.txt
+PP	120	bftb_bulgaria_factions.29	BFTB_Bulgaria.txt
+PP	120	bftb_bulgaria_factions.37	BFTB_Bulgaria.txt
+PP	120	bftb_bulgaria_factions.39	BFTB_Bulgaria.txt
+PP	120	bftb_bulgaria_factions.47	BFTB_Bulgaria.txt
+PP	120	bftb_bulgaria_factions.49	BFTB_Bulgaria.txt
+PP	120	bftb_greece.45	BFTB_Greece.txt
+PP	120	bftb_turkey.100	BFTB_Turkey.txt
+PP	120	bftb_turkey.11	BFTB_Turkey.txt
+PP	120	bftb_turkey.12	BFTB_Turkey.txt
+PP	120	bftb_turkey.23	BFTB_Turkey.txt
+PP	120	bftb_turkey.26	BFTB_Turkey.txt
+PP	120	bftb_turkey.6	BFTB_Turkey.txt
+PP	120	bftb_turkey.61	BFTB_Turkey.txt
+PP	120	bftb_turkey.76	BFTB_Turkey.txt
+PP	120	bftb_turkey.90	BFTB_Turkey.txt
+PP	120	usa.35	USA.txt
+PP	120	usa.35	USA.txt
+PP	120	usa.35	USA.txt
+PP	120	usa.35	USA.txt
+PP	120	usa.35	USA.txt
+PP	120	usa.35	USA.txt
+PP	120	wuw_GER_weltpolitik.15	WUW_Germany.txt
+PP	1200	performance_test.1	TestEvents.txt
+PP	135	AST_canberra_air_disaster_events.3	TAOG_Australia.txt
+PP	150	ARG_political_events.2	TOA_Argentina.txt
+PP	150	ARG_political_events.2	TOA_Argentina.txt
+PP	150	ARG_political_events.31	TOA_Argentina.txt
+PP	150	ARG_political_events.71	TOA_Argentina.txt
+PP	150	AUS_political_events.10	WUW_Austria.txt
+PP	150	AUS_political_events.36	WUW_Austria.txt
+PP	150	AUS_political_events.7	WUW_Austria.txt
+PP	150	BBA_african_union_events.12	BBA_AfricanUnion_events.txt
+PP	150	BBA_italo_ethiopian_war_events.122	BBA_ItaloEthiopianWar.txt
+PP	150	BBA_italo_ethiopian_war_events.200	BBA_ItaloEthiopianWar.txt
+PP	150	GER_operation_panzerfaust_events.06	WUW_Germany.txt
+PP	150	GOE_RAJ_famine.10	GOE_Raj.txt
+PP	150	GOE_RAJ_generals.7	GOE_Raj.txt
+PP	150	IRQ_political_events.70	GOE_Iraq.txt
+PP	150	MUN_the_fall_of_the_republic.3	MUN_Czechoslovakia.txt
+PP	150	SEA_japan_foreign_policy.27	SEA_Japan.txt
+PP	150	SEA_japan_foreign_policy.29	SEA_Japan.txt
+PP	150	SEA_japan_popup_events.34	SEA_Japan.txt
+PP	150	SEA_japan_popup_events.44	SEA_Japan.txt
+PP	150	bftb_bulgaria_fate_of_the_balkans.7	BFTB_Bulgaria.txt
+PP	150	bftb_greece.6	BFTB_Greece.txt
+PP	150	china.12	China.txt
+PP	150	congo_independence_struggle.8	WUW_Congo.txt
+PP	150	germany.58	Germany.txt
+PP	150	tsr_manchukuo.15	TSR_Manchukuo.txt
+PP	150	usa.35	USA.txt
+PP	150	wtt_border_conflict_won_defender.1	WTT_border_conflict_events.txt
+PP	150	wtt_news.1	WTT_Germany.txt
+PP	150	ww_BEL_event_spanish_interaction.4	WUW_Belgium.txt
+PP	200	GOE_RAJ_generals.1	GOE_Raj.txt
+PP	200	GOE_RAJ_navy.4	GOE_Raj.txt
+PP	200	china.9	China.txt
+PP	200	generic.1012	TestEvents.txt
+PP	250	INS_revolution_events.9	TAOG_Indonesia.txt
+PP	250	wuw_GER_civil_war.6	WUW_Germany.txt
+PP	650	mtg_news.1	MTG_USA.txt
+PP	75	AAT_finland_continuation_war.12	AAT_Finland.txt
+PP	75	BBA_italy_decide_the_fate_of_mussolini.2	BBA_Italy.txt
+PP	75	CHL_political_events.11	TOA_Chile.txt
+PP	75	CHL_political_events.13	TOA_Chile.txt
+PP	75	CHL_political_events.16	TOA_Chile.txt
+PP	75	CHL_political_events.16	TOA_Chile.txt
+PP	75	CHL_political_events.17	TOA_Chile.txt
+PP	75	CHL_political_events.18	TOA_Generic_Events.txt
+PP	75	CHL_political_events.21	TOA_Chile.txt
+PP	75	CHL_political_events.23	TOA_Chile.txt
+PP	75	CHL_political_events.69	TOA_Chile.txt
+PP	75	CHL_political_events.70	TOA_Chile.txt
+PP	75	CHL_political_events.72	TOA_Chile.txt
+PP	75	CHL_political_events.76	TOA_Chile.txt
+PP	75	CHL_political_events.9	TOA_Chile.txt
+PP	75	CHL_political_events.96	TOA_Chile.txt
+PP	75	CHL_political_events.96	TOA_Chile.txt
+PP	75	INS_loyalist_events.1	TAOG_Indonesia.txt
+PP	75	IRQ_kurdistan_events.3	GOE_Iraq.txt
+PP	75	IRQ_political_events.71	GOE_Iraq.txt
+PP	75	NSB_soviet_foreign_politics_events.282	NSB_Soviet.txt
+PP	75	PER_imperial_events.71	GOE_Persia.txt
+PP	75	PER_imperial_events.71	GOE_Persia.txt
+PP	75	SEA_japan_foreign_policy.62	SEA_Japan.txt
+PP	75	SEA_japan_popup_events.16	SEA_Japan.txt
+PP	75	SEA_japan_popup_events.33	SEA_Japan.txt
+PP	75	SEA_warlords.69	SEA_Warlords.txt
+PP	75	WW_hungary.113	WUW_Hungary.txt
+PP	75	WW_hungary.116	WUW_Hungary.txt
+PP	75	WW_hungary.119	WUW_Hungary.txt
+PP	75	WW_hungary.122	WUW_Hungary.txt
+PP	75	WW_hungary.3	WUW_Hungary.txt
+PP	75	WW_hungary.33	WUW_Hungary.txt
+PP	75	WW_hungary.56	WUW_Hungary.txt
+PP	75	bba_news.100	BBA_Italy.txt
+PP	75	bftb_bulgaria_british_influence.1	BFTB_Bulgaria.txt
+PP	75	bftb_bulgaria_greek_influence.1	BFTB_Bulgaria.txt
+PP	75	bftb_bulgaria_italian_influence.1	BFTB_Bulgaria.txt
+PP	75	bftb_greece.170	BFTB_Greece.txt
+PP	75	bftb_greece.177	BFTB_Greece.txt
+PP	75	bftb_greece.183	BFTB_Greece.txt
+PP	75	bftb_greece.8	BFTB_Greece.txt
+PP	75	bftb_news.11	BFTB_NewsEvents.txt
+PP	75	bftb_turkey.58	BFTB_Turkey.txt
+PP	75	congo_independence_struggle.17	WUW_Congo.txt
+PP	75	finland.8	Finland.txt
+PP	75	germany.4	Germany.txt
+PP	75	tfv_australia.90	TFV_Australia.txt
+PP	75	tfv_canada.73	TFV_Canada.txt
+PP	75	tsr_manchukuo.1	TSR_Manchukuo.txt
+PP	75	wuw_GER_civil_war.9	WTT_Germany.txt
+PP	75	wuw_GER_realpolitik.14	WUW_Germany.txt
+PP	75	ww_congo.31	WUW_Congo.txt
+PP	75	ww_congo.32	WUW_Congo.txt
+PP	75	ww_congo.34	WUW_Congo.txt
+PP	75	ww_congo.40	WUW_Congo.txt
+SPIRIT-SIL	AFG_communist_influence	AFG_political_events.41	GOE_Afghanistan.txt
+SPIRIT-SIL	AFG_democratic_influence_	AFG_political_events.41	GOE_Afghanistan.txt
+SPIRIT-SIL	AFG_fascist_influence	AFG_political_events.41	GOE_Afghanistan.txt
+SPIRIT-SIL	AFG_hellmand_altered_no_treaty	AFG_industrial_events.35	GOE_Afghanistan.txt
+SPIRIT-SIL	ARG_antonio_soto	ARG_political_events.72	TOA_Argentina.txt
+SPIRIT-SIL	ARG_pedro_pablo_ramirez	ARG_political_events.1	TOA_Argentina.txt
+SPIRIT-SIL	AUS_militia_support	AUS_political_events.35	WUW_Austria.txt
+SPIRIT-SIL	AUS_phonix_insurance	AUS_political_events.2	WUW_Austria.txt
+SPIRIT-SIL	AUS_treaty_of_saint_germain_en_laye	AUS_news_events.5	WUW_Austria.txt
+SPIRIT-SIL	AUS_treaty_of_saint_germain_en_laye	AUS_political_events.28	WUW_Austria.txt
+SPIRIT-SIL	BEL_albert_de_vleeschauwer	wuw_GER_weltpolitik.11	WUW_Germany.txt
+SPIRIT-SIL	BEL_albert_de_vleeschauwer	ww_congo.25	WUW_Congo.txt
+SPIRIT-SIL	BEL_collapsing_government_ns	ww_BEL_event_political.3	WUW_Belgium.txt
+SPIRIT-SIL	BEL_collapsing_government_ns	ww_BEL_event_political.3	WUW_Belgium.txt
+SPIRIT-SIL	BEL_language_barriers_ns	ww_BEL_event_political.6	WUW_Belgium.txt
+SPIRIT-SIL	BEL_language_barriers_ns	ww_BEL_event_political.8	WUW_Belgium.txt
+SPIRIT-SIL	BUL_army_restrictions	bftb_bulgaria_rearmament.6	BFTB_Bulgaria.txt
+SPIRIT-SIL	BUL_army_restrictions_aat	bftb_bulgaria_rearmament.6	BFTB_Bulgaria.txt
+SPIRIT-SIL	BUL_georgi_ivanov_kyoseivanov	bftb_bulgaria_german_influence.4	BFTB_Bulgaria.txt
+SPIRIT-SIL	BUL_tsar_boris_negative_	bftb_bulgaria_tsar_boris.2	BFTB_Bulgaria.txt
+SPIRIT-SIL	BUL_tsar_boris_negative_	bftb_bulgaria_tsar_boris.2	BFTB_Bulgaria.txt
+SPIRIT-SIL	BUL_tsar_boris_positive_	bftb_bulgaria_tsar_boris.2	BFTB_Bulgaria.txt
+SPIRIT-SIL	BUL_tsar_boris_positive_	bftb_bulgaria_tsar_boris.2	BFTB_Bulgaria.txt
+SPIRIT-SIL	BUL_tsar_boris_positive_	bftb_bulgaria_tsar_boris.2	BFTB_Bulgaria.txt
+SPIRIT-SIL	BUL_zveno_ns	bftb_bulgaria_factions.19	BFTB_Bulgaria.txt
+SPIRIT-SIL	CHL_communist_party_in_power	CHL_political_events.16	TOA_Chile.txt
+SPIRIT-SIL	CHL_communist_party_in_power	CHL_political_events.16	TOA_Chile.txt
+SPIRIT-SIL	CHL_communist_party_in_power	CHL_political_events.16	TOA_Chile.txt
+SPIRIT-SIL	CHL_communist_party_in_power	CHL_political_events.17	TOA_Chile.txt
+SPIRIT-SIL	CHL_communist_party_in_power	CHL_political_events.17	TOA_Chile.txt
+SPIRIT-SIL	CHL_communist_party_in_power	CHL_political_events.17	TOA_Chile.txt
+SPIRIT-SIL	CHL_conservative_party_in_power	CHL_political_events.17	TOA_Chile.txt
+SPIRIT-SIL	CHL_conservative_party_in_power	CHL_political_events.17	TOA_Chile.txt
+SPIRIT-SIL	CHL_conservative_party_in_power	CHL_political_events.17	TOA_Chile.txt
+SPIRIT-SIL	CHL_democratic_alliance_in_power	CHL_political_events.17	TOA_Chile.txt
+SPIRIT-SIL	CHL_democratic_alliance_in_power	CHL_political_events.17	TOA_Chile.txt
+SPIRIT-SIL	CHL_democratic_alliance_in_power	CHL_political_events.17	TOA_Chile.txt
+SPIRIT-SIL	CHL_jorge_gonz	CHL_political_events.96	TOA_Chile.txt
+SPIRIT-SIL	CHL_liberal_party_in_power	CHL_political_events.16	TOA_Chile.txt
+SPIRIT-SIL	CHL_liberal_party_in_power	CHL_political_events.16	TOA_Chile.txt
+SPIRIT-SIL	CHL_liberal_party_in_power	CHL_political_events.16	TOA_Chile.txt
+SPIRIT-SIL	CHL_liberal_party_in_power	CHL_political_events.16	TOA_Chile.txt
+SPIRIT-SIL	CHL_liberal_party_in_power	CHL_political_events.17	TOA_Chile.txt
+SPIRIT-SIL	CHL_popular_freedom_alliance_in_power	CHL_political_events.16	TOA_Chile.txt
+SPIRIT-SIL	CHL_popular_freedom_alliance_in_power	CHL_political_events.16	TOA_Chile.txt
+SPIRIT-SIL	CHL_popular_freedom_alliance_in_power	CHL_political_events.16	TOA_Chile.txt
+SPIRIT-SIL	CHL_popular_freedom_alliance_in_power	CHL_political_events.17	TOA_Chile.txt
+SPIRIT-SIL	CHL_popular_freedom_alliance_in_power	CHL_political_events.17	TOA_Chile.txt
+SPIRIT-SIL	CHL_popular_freedom_alliance_in_power	CHL_political_events.17	TOA_Chile.txt
+SPIRIT-SIL	CHL_popular_front_in_power	CHL_political_events.16	TOA_Chile.txt
+SPIRIT-SIL	CHL_popular_front_in_power	CHL_political_events.16	TOA_Chile.txt
+SPIRIT-SIL	CHL_popular_front_in_power	CHL_political_events.16	TOA_Chile.txt
+SPIRIT-SIL	CHL_popular_front_in_power	CHL_political_events.16	TOA_Chile.txt
+SPIRIT-SIL	CHL_popular_front_in_power	CHL_political_events.17	TOA_Chile.txt
+SPIRIT-SIL	CZE_back_against_the_mountains_RUT	MUN_the_fall_of_the_republic.3	MUN_Czechoslovakia.txt
+SPIRIT-SIL	CZE_divided_nation	NSB_poland_events.101	NSB_Poland.txt
+SPIRIT-SIL	CZE_ready_for_anything_idea	czech.20	DOD_Czechoslovakia.txt
+SPIRIT-SIL	CZE_sudeten_german_quandary	MUN_czech.3	MUN_Czechoslovakia.txt
+SPIRIT-SIL	CZE_taticek_of_czechoslovakia	MUN_czech.5	MUN_Czechoslovakia.txt
+SPIRIT-SIL	CZE_widespread_protests	MUN_the_fall_of_the_republic.3	MUN_Czechoslovakia.txt
+SPIRIT-SIL	DEN_danish_produce_export_ns	denmark_trade_deal.7	AAT_Denmark.txt
+SPIRIT-SIL	DEN_danish_produce_export_ns	denmark_trade_deal.7	AAT_Denmark.txt
+SPIRIT-SIL	DEN_danish_produce_export_ns_improved	denmark_trade_deal.7	AAT_Denmark.txt
+SPIRIT-SIL	DEN_danish_produce_export_ns_improved	denmark_trade_deal.7	AAT_Denmark.txt
+SPIRIT-SIL	DEN_declaration_of_neutrality	denmark_expansion_event.402	AAT_Denmark.txt
+SPIRIT-SIL	DEN_sahnefront_ns	denmark_occupation_event.6	AAT_Denmark.txt
+SPIRIT-SIL	DEN_sahnefront_ns	denmark_occupation_event.7	AAT_Denmark.txt
+SPIRIT-SIL	ENG_dominion_communist_propaganda	mtg_britain.71	MTG_Britain.txt
+SPIRIT-SIL	ENG_george_vi	britain.18	Britain.txt
+SPIRIT-SIL	ENG_george_vi	mtg_britain.43	MTG_Britain.txt
+SPIRIT-SIL	ENG_george_vi	mtg_britain.44	MTG_Britain.txt
+SPIRIT-SIL	ENG_guided_by_britain_	mtg_britain.66	MTG_Britain.txt
+SPIRIT-SIL	ENG_guided_by_britain_	mtg_britain.66	MTG_Britain.txt
+SPIRIT-SIL	ENG_guided_by_britain_raj_	mtg_britain.66	MTG_Britain.txt
+SPIRIT-SIL	ENG_guided_by_britain_raj_	mtg_britain.66	MTG_Britain.txt
+SPIRIT-SIL	ENG_king_edward	britain.17	Britain.txt
+SPIRIT-SIL	ENG_king_edward	mtg_britain.14	MTG_Britain.txt
+SPIRIT-SIL	ENG_support_for_the_king_idea	mtg_britain.14	MTG_Britain.txt
+SPIRIT-SIL	ENG_support_for_the_king_idea	mtg_britain.14	MTG_Britain.txt
+SPIRIT-SIL	ENG_support_for_the_king_idea	mtg_britain.14	MTG_Britain.txt
+SPIRIT-SIL	ENG_support_for_the_king_idea	mtg_britain.14	MTG_Britain.txt
+SPIRIT-SIL	ENG_support_for_the_king_idea	mtg_britain.14	MTG_Britain.txt
+SPIRIT-SIL	ENG_support_for_the_king_idea	mtg_britain.14	MTG_Britain.txt
+SPIRIT-SIL	ENG_support_for_the_king_idea	mtg_britain.14	MTG_Britain.txt
+SPIRIT-SIL	ENG_support_for_the_king_idea	mtg_britain.14	MTG_Britain.txt
+SPIRIT-SIL	ETH_victor_emanuel_of_ethiopia_idea	BBA_ethiopia_fascist_events.21	BBA_Ethiopia.txt
+SPIRIT-SIL	ETH_victor_emanuel_of_ethiopia_idea_bad	BBA_ethiopia_fascist_events.22	BBA_Ethiopia.txt
+SPIRIT-SIL	FIN_the_lone_wolf	AAT_finland_continuation_war.12	AAT_Finland.txt
+SPIRIT-SIL	FRA_disjointed_government	france.16	France.txt
+SPIRIT-SIL	FRA_inefficient_economy_	lar_fra_inefficient_economy.1	LaR_France.txt
+SPIRIT-SIL	FRA_protected_by_the_maginot_line	france.16	France.txt
+SPIRIT-SIL	FRA_victors_of_wwi	france.16	France.txt
+SPIRIT-SIL	GER_bismarckjugend_idea	wuw_GER_civil_war.4	WUW_Germany.txt
+SPIRIT-SIL	GER_eiserne_front_idea	wuw_GER_civil_war.4	WUW_Germany.txt
+SPIRIT-SIL	GER_the_great_red_menace	wtt_germany.25	WTT_Germany.txt
+SPIRIT-SIL	GRE_eee_in_government	bftb_greece.207	BFTB_Greece.txt
+SPIRIT-SIL	GRE_eee_in_government	bftb_greece.207	BFTB_Greece.txt
+SPIRIT-SIL	GRE_george_ii	bftb_greece.217	BFTB_Greece.txt
+SPIRIT-SIL	GRE_george_ii	bftb_greece.50	BFTB_Greece.txt
+SPIRIT-SIL	GRE_metaxism	bftb_greece.217	BFTB_Greece.txt
+SPIRIT-SIL	GRE_metaxism_	bftb_greece.217	BFTB_Greece.txt
+SPIRIT-SIL	GRE_metaxism_	bftb_greece.217	BFTB_Greece.txt
+SPIRIT-SIL	GRE_metaxism_	bftb_greece.217	BFTB_Greece.txt
+SPIRIT-SIL	GRE_metaxism_	bftb_greece.217	BFTB_Greece.txt
+SPIRIT-SIL	GRE_metaxism_	bftb_greece.217	BFTB_Greece.txt
+SPIRIT-SIL	GRE_metaxism_	bftb_greece.217	BFTB_Greece.txt
+SPIRIT-SIL	HOL_aloof_neutrality	mtg_netherlands.68	MTG_Netherlands.txt
+SPIRIT-SIL	HOL_german_defectors_	mtg_netherlands.76	MTG_Netherlands.txt
+SPIRIT-SIL	HOL_preparing_evacuation_of_gold_reserves	mtg_netherlands.63	MTG_Netherlands.txt
+SPIRIT-SIL	HOL_shell_shocked_spectator_	mtg_netherlands.68	MTG_Netherlands.txt
+SPIRIT-SIL	HOL_shell_shocked_spectator_	mtg_netherlands.68	MTG_Netherlands.txt
+SPIRIT-SIL	HOL_shell_shocked_spectator_	mtg_netherlands.68	MTG_Netherlands.txt
+SPIRIT-SIL	HOL_shell_shocked_spectator_	mtg_netherlands.68	MTG_Netherlands.txt
+SPIRIT-SIL	HOL_shell_shocked_spectator_	mtg_netherlands.68	MTG_Netherlands.txt
+SPIRIT-SIL	HOL_weak_government	mtg_netherlands.10	MTG_Netherlands.txt
+SPIRIT-SIL	HOL_weak_government	mtg_netherlands.14	MTG_Netherlands.txt
+SPIRIT-SIL	HUN_bled_agreement_wuw	DOD_hungary.31	DOD_Hungary.txt
+SPIRIT-SIL	HUN_gombos_trade_treaty	wuw_GER_diplomacy.56	WUW_Germany.txt
+SPIRIT-SIL	HUN_gyula_gombos_de_jakfa	WW_hungary.102	WUW_Hungary.txt
+SPIRIT-SIL	HUN_hungarian_national_defense_association	WW_hungary.3	WUW_Hungary.txt
+SPIRIT-SIL	HUN_more_power_to_the_regent_idea	GER_operation_panzerfaust_events.03	WUW_Germany.txt
+SPIRIT-SIL	HUN_more_power_to_the_regent_idea	GER_operation_panzerfaust_events.10	WUW_Germany.txt
+SPIRIT-SIL	HUN_power_to_the_regent_idea	GER_operation_panzerfaust_events.03	WUW_Germany.txt
+SPIRIT-SIL	HUN_power_to_the_regent_idea	GER_operation_panzerfaust_events.10	WUW_Germany.txt
+SPIRIT-SIL	HUN_treaty_of_triannon	DOD_hungary.148	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon	DOD_hungary.170	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon	DOD_hungary.31	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon	DOD_hungary.42	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_	DOD_hungary.170	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_aat	DOD_hungary.148	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_aat	DOD_hungary.170	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_aat	DOD_hungary.31	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_aat	DOD_hungary.42	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_aat_wuw	DOD_hungary.148	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_aat_wuw	DOD_hungary.31	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_aat_wuw_no_air_debuff	DOD_hungary.148	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_aat_wuw_no_air_debuff	DOD_hungary.31	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff	DOD_hungary.148	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff	DOD_hungary.31	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff	DOD_hungary.148	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff	DOD_hungary.31	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_wuw	DOD_hungary.148	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_wuw	DOD_hungary.31	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_wuw_no_air_debuff	DOD_hungary.148	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_wuw_no_air_debuff	DOD_hungary.31	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_wuw_no_air_or_army_debuff	DOD_hungary.148	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_wuw_no_air_or_army_debuff	DOD_hungary.31	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_wuw_no_army_exp_debuff	DOD_hungary.148	DOD_Hungary.txt
+SPIRIT-SIL	HUN_treaty_of_triannon_wuw_no_army_exp_debuff	DOD_hungary.31	DOD_Hungary.txt
+SPIRIT-SIL	HUN_war_preparation	DOD_hungary.51	DOD_Hungary.txt
+SPIRIT-SIL	HUN_war_preparation	DOD_hungary.57	DOD_Hungary.txt
+SPIRIT-SIL	HUN_war_preparation	DOD_hungary.57	DOD_Hungary.txt
+SPIRIT-SIL	HUN_war_preparation	DOD_hungary.57	DOD_Hungary.txt
+SPIRIT-SIL	HUN_war_preparation	DOD_hungary.57	DOD_Hungary.txt
+SPIRIT-SIL	HUN_war_preparation	DOD_hungary.70	DOD_Hungary.txt
+SPIRIT-SIL	IRQ_abd_al_ilah_regent	IRQ_political_events.71	GOE_Iraq.txt
+SPIRIT-SIL	IRQ_abd_al_ilah_regent	IRQ_political_events.71	GOE_Iraq.txt
+SPIRIT-SIL	IRQ_abd_al_ilah_regent	IRQ_political_events.71	GOE_Iraq.txt
+SPIRIT-SIL	IRQ_abd_al_ilah_regent	IRQ_political_events.73	GOE_Iraq.txt
+SPIRIT-SIL	IRQ_anglo_iraqi_treaty	IRQ_political_events.24	GOE_Iraq.txt
+SPIRIT-SIL	IRQ_faisal_ii	IRQ_political_events.71	GOE_Iraq.txt
+SPIRIT-SIL	IRQ_faisal_ii	IRQ_political_events.71	GOE_Iraq.txt
+SPIRIT-SIL	IRQ_faisal_ii	IRQ_political_events.71	GOE_Iraq.txt
+SPIRIT-SIL	IRQ_ghazi_i	IRQ_political_events.71	GOE_Iraq.txt
+SPIRIT-SIL	IRQ_ghazi_i	IRQ_political_events.71	GOE_Iraq.txt
+SPIRIT-SIL	IRQ_ghazi_i	IRQ_political_events.71	GOE_Iraq.txt
+SPIRIT-SIL	IRQ_iraqi_al_futuwwa_idea	IRQ_political_events.61	GOE_Iraq.txt
+SPIRIT-SIL	IRQ_iraqi_al_futuwwa_no_fascism_idea	IRQ_political_events.61	GOE_Iraq.txt
+SPIRIT-SIL	IRQ_naji_al_suwaidi	IRQ_political_events.61	GOE_Iraq.txt
+SPIRIT-SIL	IRQ_sharaf_bin_rajeh	IRQ_political_events.61	GOE_Iraq.txt
+SPIRIT-SIL	ITA_logistics_in_ethiopia	BBA_italo_ethiopian_war_events.301	BBA_ItaloEthiopianWar.txt
+SPIRIT-SIL	ITA_offensive_in_ethiopia	BBA_italo_ethiopian_war_events.301	BBA_ItaloEthiopianWar.txt
+SPIRIT-SIL	ITA_shadow_of_mussolini	BBA_italy_decide_the_fate_of_mussolini.2	BBA_Italy.txt
+SPIRIT-SIL	ITA_shadow_of_mussolini	BBA_italy_decide_the_fate_of_mussolini.2	BBA_Italy.txt
+SPIRIT-SIL	ITA_shadow_of_mussolini	BBA_italy_decide_the_fate_of_mussolini.3	BBA_Italy.txt
+SPIRIT-SIL	ITA_shadow_of_mussolini	bba_news.102	BBA_Italy.txt
+SPIRIT-SIL	ITA_shadow_of_mussolini	bba_news.103	BBA_Italy.txt
+SPIRIT-SIL	JAP_POL_anti_soviet_pact	SEA_japan_foreign_policy.86	SEA_Japan.txt
+SPIRIT-SIL	JAP_national_defense_brotherhood_idea	SEA_japan_popup_events.2	SEA_Japan.txt
+SPIRIT-SIL	MAN_kwantung_veto	SEA_japan_popup_events.26	SEA_Japan.txt
+SPIRIT-SIL	MAN_kwantung_veto	SEA_japan_popup_events.45	SEA_Japan.txt
+SPIRIT-SIL	MAN_kwantung_veto	wtt_japan.114	WTT_Japan.txt
+SPIRIT-SIL	MAN_the_kangde_emperor	tsr_manchukuo.1	TSR_Manchukuo.txt
+SPIRIT-SIL	MEX_leon_trotsky	mexico.22	Mexico.txt
+SPIRIT-SIL	PAR_febrerista_land_reform	south_american_events.15	TOA_Generic_Events.txt
+SPIRIT-SIL	PER_constitutional_shah	PER_imperial_events.230	GOE_Persia.txt
+SPIRIT-SIL	PER_hellmand_altered_no_treaty	AFG_industrial_events.36	GOE_Afghanistan.txt
+SPIRIT-SIL	POR_estado_novo	JUNO_brazil_events.74	TOA_Brazil.txt
+SPIRIT-SIL	PRU_amazonian_war	south_american_events.18	TOA_Generic_Events.txt
+SPIRIT-SIL	PRU_amazonian_war	south_american_events.21	TOA_Generic_Events.txt
+SPIRIT-SIL	RAJ_azad_hind	britain.20	Britain.txt
+SPIRIT-SIL	RAJ_risk_of_famine	tfv_raj.21	TFV_Raj.txt
+SPIRIT-SIL	ROM_war_preparation	DOD_hungary.51	DOD_Hungary.txt
+SPIRIT-SIL	ROM_war_preparation	DOD_hungary.51	DOD_Hungary.txt
+SPIRIT-SIL	ROM_war_preparation	DOD_hungary.57	DOD_Hungary.txt
+SPIRIT-SIL	ROM_war_preparation	DOD_hungary.70	DOD_Hungary.txt
+SPIRIT-SIL	SMB_MTG_naval_arms_race_legacy	south_american_events.10	TOA_Generic_Events.txt
+SPIRIT-SIL	SMB_organization_of_american_states_member	JUNO_brazil_events.132	TOA_Brazil.txt
+SPIRIT-SIL	SMB_organization_of_american_states_member	JUNO_brazil_events.133	TOA_Brazil.txt
+SPIRIT-SIL	SOV_aleksandr_yegorov	soviet.26	SovietUnion.txt
+SPIRIT-SIL	SOV_great_patriotic_war	soviet.38	SovietUnion.txt
+SPIRIT-SIL	SOV_great_patriotic_war_	soviet.40	SovietUnion.txt
+SPIRIT-SIL	SOV_great_patriotic_war_	soviet.42	SovietUnion.txt
+SPIRIT-SIL	SOV_great_patriotic_war_	soviet.44	SovietUnion.txt
+SPIRIT-SIL	SOV_great_patriotic_war_	soviet.47	SovietUnion.txt
+SPIRIT-SIL	SOV_ilyushin_design_bureau	NSB_soviet_paranoia_system_events.48	NSB_Soviet.txt
+SPIRIT-SIL	SOV_ilyushin_design_bureau	NSB_soviet_paranoia_system_events.48	NSB_Soviet.txt
+SPIRIT-SIL	SOV_mig_design_bureau	NSB_soviet_paranoia_system_events.48	NSB_Soviet.txt
+SPIRIT-SIL	SOV_mig_design_bureau	NSB_soviet_paranoia_system_events.48	NSB_Soviet.txt
+SPIRIT-SIL	SOV_molotov_ribbentrop_pact	news.153	NewsEvents.txt
+SPIRIT-SIL	SOV_molotov_ribbentrop_pact	news.154	NewsEvents.txt
+SPIRIT-SIL	SOV_nikolay_yezhov	soviet.27	SovietUnion.txt
+SPIRIT-SIL	SOV_tupolev_design_bureau	NSB_soviet_paranoia_system_events.48	NSB_Soviet.txt
+SPIRIT-SIL	SOV_tupolev_design_bureau	NSB_soviet_paranoia_system_events.48	NSB_Soviet.txt
+SPIRIT-SIL	SOV_vasily_blyukher	soviet.26	SovietUnion.txt
+SPIRIT-SIL	SOV_yakovlev_design_bureau	NSB_soviet_paranoia_system_events.48	NSB_Soviet.txt
+SPIRIT-SIL	SOV_yakovlev_design_bureau	NSB_soviet_paranoia_system_events.48	NSB_Soviet.txt
+SPIRIT-SIL	SPA_a_methodical_approach	lar_news.1	LAR_NewsEvents.txt
+SPIRIT-SIL	SPA_carlism_	lar_spain.7	LAR_Spain.txt
+SPIRIT-SIL	SPA_carlism_	lar_spain.7	LAR_Spain.txt
+SPIRIT-SIL	SPA_carlism_	lar_spain.7	LAR_Spain.txt
+SPIRIT-SIL	SPA_carlism_	lar_spain.7	LAR_Spain.txt
+SPIRIT-SIL	SPA_carlism_	lar_spain.7	LAR_Spain.txt
+SPIRIT-SIL	SPA_carlism_	lar_spain.78	LAR_Spain.txt
+SPIRIT-SIL	SPA_carlism_	lar_spain.78	LAR_Spain.txt
+SPIRIT-SIL	SPA_carlism_	lar_spain.78	LAR_Spain.txt
+SPIRIT-SIL	SPA_death_before_surrender	lar_news.1	LAR_NewsEvents.txt
+SPIRIT-SIL	SPA_foreign_training_staff	lar_news.1	LAR_NewsEvents.txt
+SPIRIT-SIL	SPA_planned_uprising	lar_spain.6	LAR_Spain.txt
+SPIRIT-SIL	SPA_recovering_from_civil_war	WW_hungary.51	WUW_Hungary.txt
+SPIRIT-SIL	SPA_recovering_from_civil_war_	WW_hungary.51	WUW_Hungary.txt
+SPIRIT-SIL	SPA_recovering_from_civil_war_	WW_hungary.51	WUW_Hungary.txt
+SPIRIT-SIL	SPR_anarchist_public_transport	lar_news.2	LAR_NewsEvents.txt
+SPIRIT-SIL	SPR_death_before_surrender	lar_news.2	LAR_NewsEvents.txt
+SPIRIT-SIL	SPR_government_power_struggle	lar_spain.90	LAR_Spain.txt
+SPIRIT-SIL	SPR_international_brigades	lar_news.2	LAR_NewsEvents.txt
+SPIRIT-SIL	SPR_military_disloyalty	lar_spain.78	LAR_Spain.txt
+SPIRIT-SIL	SPR_military_disloyalty	lar_spain.78	LAR_Spain.txt
+SPIRIT-SIL	SPR_military_disloyalty	lar_spain.78	LAR_Spain.txt
+SPIRIT-SIL	SPR_military_disloyalty	lar_spain.78	LAR_Spain.txt
+SPIRIT-SIL	SPR_military_disloyalty	lar_spain.78	LAR_Spain.txt
+SPIRIT-SIL	SPR_military_disloyalty	lar_spain.78	LAR_Spain.txt
+SPIRIT-SIL	SPR_political_violence	lar_spain.78	LAR_Spain.txt
+SPIRIT-SIL	SPR_political_violence	lar_spain.78	LAR_Spain.txt
+SPIRIT-SIL	SPR_political_violence	lar_spain.78	LAR_Spain.txt
+SPIRIT-SIL	SPR_political_violence	lar_spain.78	LAR_Spain.txt
+SPIRIT-SIL	SPR_political_violence	lar_spain.78	LAR_Spain.txt
+SPIRIT-SIL	SPR_political_violence	lar_spain.78	LAR_Spain.txt
+SPIRIT-SIL	SPR_relocate_the_gold_reserves	lar_spain.54	LAR_Spain.txt
+SPIRIT-SIL	SPR_soviet_military_advisors	lar_news.2	LAR_NewsEvents.txt
+SPIRIT-SIL	SPR_the_maximum_concession	lar_news.2	LAR_NewsEvents.txt
+SPIRIT-SIL	SPR_the_maximum_concession	lar_spain.10	LAR_Spain.txt
+SPIRIT-SIL	SPR_the_maximum_concession	lar_spain.9	LAR_Spain.txt
+SPIRIT-SIL	SWE_gustaf_v_idea	AAT_Sweden_communism.6	AAT_Sweden.txt
+SPIRIT-SIL	SWE_major_hungershield_strike	AAT_Sweden_strike.2	AAT_Sweden.txt
+SPIRIT-SIL	SWE_major_hungershield_strike	AAT_Sweden_strike.2	AAT_Sweden.txt
+SPIRIT-SIL	SWE_major_hungershield_strike	AAT_Sweden_strike.2	AAT_Sweden.txt
+SPIRIT-SIL	SWE_major_hungershield_strike	AAT_Sweden_strike.2	AAT_Sweden.txt
+SPIRIT-SIL	SWE_minor_hungershield_strike	AAT_Sweden_strike.1	AAT_Sweden.txt
+SPIRIT-SIL	SWE_minor_hungershield_strike	AAT_Sweden_strike.1	AAT_Sweden.txt
+SPIRIT-SIL	TUR_celal_bayar	bftb_turkey.21	BFTB_Turkey.txt
+SPIRIT-SIL	TUR_kemalist_army_officers_decreased_power_disloyal	bftb_turkey.95	BFTB_Turkey.txt
+SPIRIT-SIL	TUR_kemalist_army_officers_extended_power_disloyal	bftb_turkey.95	BFTB_Turkey.txt
+SPIRIT-SIL	TUR_kemalist_army_officers_limited_power_disloyal	bftb_turkey.95	BFTB_Turkey.txt
+SPIRIT-SIL	TUR_kemalist_army_officers_minimal_power_disloyal	bftb_turkey.95	BFTB_Turkey.txt
+SPIRIT-SIL	TUR_kemalist_army_officers_powerful_disloyal	bftb_turkey.95	BFTB_Turkey.txt
+SPIRIT-SIL	TUR_mustafa_kemal_ataturk_figurehead	bftb_turkey.135	BFTB_Turkey.txt
+SPIRIT-SIL	TUR_mustafa_kemal_ataturk_figurehead	bftb_turkey.135	BFTB_Turkey.txt
+SPIRIT-SIL	TUR_rising_islamist_dissidence	bftb_turkey.20	BFTB_Turkey.txt
+SPIRIT-SIL	USA_monroe_doctrine_enforcer	wuw_GER_monroe.10	WUW_Germany.txt
+SPIRIT-SIL	USA_monroe_doctrine_enforcer	wuw_GER_monroe.11	WUW_Germany.txt
+SPIRIT-SIL	USA_monroe_doctrine_enforcer	wuw_GER_monroe.9	WUW_Germany.txt
+SPIRIT-SIL	USA_monroe_doctrine_idea	wuw_GER_monroe_news.1	WUW_Germany.txt
+SPIRIT-SIL	YUG_idea_croatian_opposition	DOD_romania.61	DOD_Romania.txt
+SPIRIT-SIL	YUG_idea_macedonian_opposition	DOD_romania.61	DOD_Romania.txt
+SPIRIT-SIL	YUG_idea_slovene_nationalism	DOD_romania.61	DOD_Romania.txt
+SPIRIT-SIL	aleksandr_vasilevsky	soviet.27	SovietUnion.txt
+SPIRIT-SIL	alexander_novikov	soviet.27	SovietUnion.txt
+SPIRIT-SIL	anti_german_military	DOD_yugoslavia.33	DOD_Yugoslavia.txt
+SPIRIT-SIL	anti_german_military	yugoslavia.1	Yugoslavia.txt
+SPIRIT-SIL	anti_german_military	yugoslavia.2	Yugoslavia.txt
+SPIRIT-SIL	anti_soviet_pact	germany.127	Germany.txt
+SPIRIT-SIL	anti_soviet_pact	germany.84	Germany.txt
+SPIRIT-SIL	anti_soviet_pact	germany.85	Germany.txt
+SPIRIT-SIL	arseniy_golovko	soviet.28	SovietUnion.txt
+SPIRIT-SIL	comintern_influence	soviet.100	SovietUnion.txt
+SPIRIT-SIL	communist_revolutionaries	political.22	PoliticalEvents.txt
+SPIRIT-SIL	communist_revolutionaries	political.25	PoliticalEvents.txt
+SPIRIT-SIL	communist_revolutionaries	political.3	PoliticalEvents.txt
+SPIRIT-SIL	communist_revolutionaries	political.6	PoliticalEvents.txt
+SPIRIT-SIL	democratic_opposition	EST_events.701	NSB_Estonia.txt
+SPIRIT-SIL	democratic_opposition_idea_	EST_events.701	NSB_Estonia.txt
+SPIRIT-SIL	democratic_opposition_idea_	EST_events.701	NSB_Estonia.txt
+SPIRIT-SIL	democratic_revolutionaries	political.17	PoliticalEvents.txt
+SPIRIT-SIL	democratic_revolutionaries	political.23	PoliticalEvents.txt
+SPIRIT-SIL	democratic_revolutionaries	political.26	PoliticalEvents.txt
+SPIRIT-SIL	douglas_macarthur	SEA_PHI_political_events.21	SEA_Philippines.txt
+SPIRIT-SIL	dwight_eisenhower	SEA_PHI_political_events.31	SEA_Philippines.txt
+SPIRIT-SIL	fascist_revolutionaries	political.10	PoliticalEvents.txt
+SPIRIT-SIL	fascist_revolutionaries	political.21	PoliticalEvents.txt
+SPIRIT-SIL	fascist_revolutionaries	political.24	PoliticalEvents.txt
+SPIRIT-SIL	fascist_revolutionaries	political.9	PoliticalEvents.txt
+SPIRIT-SIL	george_v	britain.16	Britain.txt
+SPIRIT-SIL	georgy_zhukov	soviet.28	SovietUnion.txt
+SPIRIT-SIL	german_advisors	china.2	China.txt
+SPIRIT-SIL	german_advisors	germany.25	Germany.txt
+SPIRIT-SIL	german_advisors	germany.26	Germany.txt
+SPIRIT-SIL	goering	ss_recruitment_event.26	ss_recruitment_event.txt
+SPIRIT-SIL	gordey_levchenko	soviet.27	SovietUnion.txt
+SPIRIT-SIL	great_depression	usa.14	USA.txt
+SPIRIT-SIL	great_depression	usa.24	USA.txt
+SPIRIT-SIL	heinrich_himmler	ss_recruitment_event.23	ss_recruitment_event.txt
+SPIRIT-SIL	heinrich_himmler	ss_recruitment_event.25	ss_recruitment_event.txt
+SPIRIT-SIL	heinrich_himmler	ss_recruitment_event.26	ss_recruitment_event.txt
+SPIRIT-SIL	heinrich_himmler	ss_recruitment_event.26	ss_recruitment_event.txt
+SPIRIT-SIL	home_of_revolution	soviet.54	SovietUnion.txt
+SPIRIT-SIL	idea_CHL_near_anarchic_society	CHL_political_events.96	TOA_Chile.txt
+SPIRIT-SIL	idea_CHL_near_anarchic_society_	CHL_political_events.96	TOA_Chile.txt
+SPIRIT-SIL	idea_CHL_near_anarchic_society_	CHL_political_events.96	TOA_Chile.txt
+SPIRIT-SIL	idea_CHL_near_anarchic_society_	CHL_political_events.96	TOA_Chile.txt
+SPIRIT-SIL	idea_CHL_repubican_guard	CHL_political_events.96	TOA_Chile.txt
+SPIRIT-SIL	ivan_konev	soviet.28	SovietUnion.txt
+SPIRIT-SIL	ivan_yumashev	soviet.26	SovietUnion.txt
+SPIRIT-SIL	kliment_voroshilov	soviet.26	SovietUnion.txt
+SPIRIT-SIL	konstantin_rodzaevsky	soviet.28	SovietUnion.txt
+SPIRIT-SIL	konstantin_rokossovsky	soviet.26	SovietUnion.txt
+SPIRIT-SIL	konstantin_vershinin	soviet.27	SovietUnion.txt
+SPIRIT-SIL	korechika_anami	SEA_japan_popup_events.43	SEA_Japan.txt
+SPIRIT-SIL	league_of_nations_member_idea	BBA_italo_ethiopian_war_events.111	BBA_ItaloEthiopianWar.txt
+SPIRIT-SIL	mikhail_frinovsky	soviet.26	SovietUnion.txt
+SPIRIT-SIL	mikhail_kalinin	soviet.28	SovietUnion.txt
+SPIRIT-SIL	mikhail_tukhachevsky	soviet.26	SovietUnion.txt
+SPIRIT-SIL	neutrality_idea	political.27	PoliticalEvents.txt
+SPIRIT-SIL	new_deal	usa.35	USA.txt
+SPIRIT-SIL	new_deal	usa.35	USA.txt
+SPIRIT-SIL	new_deal	usa.35	USA.txt
+SPIRIT-SIL	nikita_khrushchev	soviet.28	SovietUnion.txt
+SPIRIT-SIL	nikolay_kuznetsov	soviet.27	SovietUnion.txt
+SPIRIT-SIL	officers_purged	soviet.37	SovietUnion.txt
+SPIRIT-SIL	officers_purged_	soviet.38	SovietUnion.txt
+SPIRIT-SIL	officers_purged_	soviet.39	SovietUnion.txt
+SPIRIT-SIL	officers_purged_	soviet.40	SovietUnion.txt
+SPIRIT-SIL	officers_purged_	soviet.41	SovietUnion.txt
+SPIRIT-SIL	officers_purged_	soviet.42	SovietUnion.txt
+SPIRIT-SIL	officers_purged_	soviet.43	SovietUnion.txt
+SPIRIT-SIL	officers_purged_	soviet.44	SovietUnion.txt
+SPIRIT-SIL	officers_purged_	soviet.45	SovietUnion.txt
+SPIRIT-SIL	pavel_rychagov	soviet.27	SovietUnion.txt
+SPIRIT-SIL	pavel_zhigarev	soviet.28	SovietUnion.txt
+SPIRIT-SIL	pyotr_smirnov	soviet.26	SovietUnion.txt
+SPIRIT-SIL	race_for_the_bomb	generic.10	Generic.txt
+SPIRIT-SIL	race_for_the_bomb	generic.8	Generic.txt
+SPIRIT-SIL	race_for_the_bomb	generic.9	Generic.txt
+SPIRIT-SIL	semyon_timoshenko	soviet.26	SovietUnion.txt
+SPIRIT-SIL	sergei_khudyakov	soviet.27	SovietUnion.txt
+SPIRIT-SIL	sergei_rudenko	soviet.28	SovietUnion.txt
+SPIRIT-SIL	sergey_gorshkov	soviet.28	SovietUnion.txt
+SPIRIT-SIL	stepan_krasovsky	soviet.28	SovietUnion.txt
+SPIRIT-SIL	synarchist_support_surge	news.250	TFV_Canada.txt
+SPIRIT-SIL	synarchist_support_surge	news.250	TFV_Canada.txt
+SPIRIT-SIL	synarchist_support_surge	news.250	TFV_Canada.txt
+SPIRIT-SIL	trotskyite_plot	soviet.28	SovietUnion.txt
+SPIRIT-SIL	trotskyite_plot	soviet.54	SovietUnion.txt
+SPIRIT-SIL	trotskyite_plot_purged	soviet.28	SovietUnion.txt
+SPIRIT-SIL	trotskyite_plot_purged	soviet.53	SovietUnion.txt
+SPIRIT-SIL	trotskyite_plot_purged	soviet.54	SovietUnion.txt
+SPIRIT-SIL	vittorio_emanuele	wtt_germany.11	WTT_Germany.txt
+SPIRIT-SIL	vladimir_kasatonov	soviet.26	SovietUnion.txt
+SPIRIT-SIL	wilkies_new_deal	usa.35	USA.txt
+SPIRIT-SIL	yakov_smushkevich	soviet.27	SovietUnion.txt

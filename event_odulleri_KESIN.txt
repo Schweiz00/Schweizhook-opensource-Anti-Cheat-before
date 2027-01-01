@@ -1,0 +1,768 @@
+EKIPMAN	00000	AAT_Sweden_flashpoints.15	add_equipment_to_stockpile = {
+EKIPMAN	00000	AAT_Sweden_nationalists.2	add_equipment_to_stockpile = {
+EKIPMAN	00000	AAT_finland_continuation_war.02	add_equipment_to_stockpile = {
+EKIPMAN	00000	AAT_finland_continuation_war.02	add_equipment_to_stockpile = {
+EKIPMAN	00000	AAT_finland_continuation_war.02	add_equipment_to_stockpile = {
+EKIPMAN	00000	AAT_finland_continuation_war.02	add_equipment_to_stockpile = {
+EKIPMAN	00000	AAT_finland_continuation_war.02	add_equipment_to_stockpile = {
+EKIPMAN	00000	AAT_finland_continuation_war.10	add_equipment_to_stockpile = {
+EKIPMAN	00000	AAT_finland_continuation_war.10	add_equipment_to_stockpile = {
+EKIPMAN	00000	AAT_finland_continuation_war.11	add_equipment_to_stockpile = {
+EKIPMAN	00000	AAT_finland_continuation_war.11	add_equipment_to_stockpile = {
+EKIPMAN	00000	AAT_finland_continuation_war.11	add_equipment_to_stockpile = {
+EKIPMAN	00000	AAT_finland_continuation_war.11	add_equipment_to_stockpile = {
+EKIPMAN	00000	AAT_finland_kinship_war.06	add_equipment_to_stockpile = {
+EKIPMAN	00000	AAT_finland_kinship_war.06	add_equipment_to_stockpile = {
+EKIPMAN	00000	AAT_finland_the_white_death.3	add_equipment_to_stockpile = {
+EKIPMAN	00000	AFG_political_events.121	add_equipment_to_stockpile = {
+EKIPMAN	00000	AFG_political_events.121	add_equipment_to_stockpile = {
+EKIPMAN	00000	AFG_political_events.156	add_equipment_to_stockpile = {
+EKIPMAN	00000	AFG_political_events.156	add_equipment_to_stockpile = {
+EKIPMAN	00000	AFG_political_events.157	add_equipment_to_stockpile = {
+EKIPMAN	00000	AFG_political_events.157	add_equipment_to_stockpile = {
+EKIPMAN	00000	AFG_political_events.54	add_equipment_to_stockpile = {
+EKIPMAN	00000	AFG_political_events.54	add_equipment_to_stockpile = {
+EKIPMAN	00000	AST_diplomatic_events.65	add_equipment_to_stockpile = {
+EKIPMAN	00000	AST_diplomatic_events.66	add_equipment_to_stockpile = {
+EKIPMAN	00000	AST_diplomatic_events.7	add_equipment_to_stockpile = {
+EKIPMAN	00000	AST_diplomatic_events.8	add_equipment_to_stockpile = {
+EKIPMAN	00000	AUS_political_events.12	add_equipment_to_stockpile = {
+EKIPMAN	00000	AUS_political_events.20	add_equipment_to_stockpile = {
+EKIPMAN	00000	AUS_political_events.20	add_equipment_to_stockpile = {
+EKIPMAN	00000	AUS_political_events.21	add_equipment_to_stockpile = {
+EKIPMAN	00000	AUS_political_events.21	add_equipment_to_stockpile = {
+EKIPMAN	00000	AUS_political_events.21	add_equipment_to_stockpile = {
+EKIPMAN	00000	AUS_political_events.21	add_equipment_to_stockpile = {
+EKIPMAN	00000	AUS_political_events.21	add_equipment_to_stockpile = {
+EKIPMAN	00000	AUS_political_events.25	add_equipment_to_stockpile = {
+EKIPMAN	00000	AUS_political_events.32	add_equipment_to_stockpile = {
+EKIPMAN	00000	AUS_political_events.65	add_equipment_to_stockpile = {
+EKIPMAN	00000	AUS_political_events.65	add_equipment_to_stockpile = {
+EKIPMAN	00000	AUS_political_events.65	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_ethiopia_communist_events.09	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_ethiopia_communist_events.12	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_ethiopia_communist_events.21	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_ethiopia_communist_events.53	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_ethiopia_communist_events.54	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_ethiopia_fascist_events.56	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_ethiopia_fascist_events.56	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_ethiopia_fascist_events.62	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_ethiopia_fascist_events.68	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_ethiopia_fascist_events.71	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_italo_ethiopian_war_events.202	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_italo_ethiopian_war_events.202	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_italo_ethiopian_war_events.202	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_italy_communist_events.03	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_italy_communist_events.03	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_italy_communist_events.03	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_italy_sends_military_support.1	add_equipment_to_stockpile = {
+EKIPMAN	00000	BBA_italy_sends_military_support.1	add_equipment_to_stockpile = {
+EKIPMAN	00000	CHL_news_events.6	add_equipment_to_stockpile = {
+EKIPMAN	00000	CHL_news_events.6	add_equipment_to_stockpile = {
+EKIPMAN	00000	CHL_political_events.30	add_equipment_to_stockpile = {
+EKIPMAN	00000	CHL_political_events.79	add_equipment_to_stockpile = {
+EKIPMAN	00000	CHL_political_events.79	add_equipment_to_stockpile = {
+EKIPMAN	00000	CHL_political_events.79	add_equipment_to_stockpile = {
+EKIPMAN	00000	CHL_political_events.85	add_equipment_to_stockpile = {
+EKIPMAN	00000	CHL_political_events.85	add_equipment_to_stockpile = {
+EKIPMAN	00000	CHL_political_events.85	add_equipment_to_stockpile = {
+EKIPMAN	00000	CHL_political_events.85	add_equipment_to_stockpile = {
+EKIPMAN	00000	CHL_political_events.9	add_equipment_to_stockpile = {
+EKIPMAN	00000	GOE_RAJ_famine.10	add_equipment_to_stockpile = {
+EKIPMAN	00000	GOE_RAJ_famine.11	add_equipment_to_stockpile = {
+EKIPMAN	00000	GOE_RAJ_generals.8	add_equipment_to_stockpile = {
+EKIPMAN	00000	GOE_RAJ_generals.8	add_equipment_to_stockpile = {
+EKIPMAN	00000	GOE_RAJ_generals.8	add_equipment_to_stockpile = {
+EKIPMAN	00000	INS_limited_war_events.9	add_equipment_to_stockpile = {
+EKIPMAN	00000	IRQ_political_events.74	add_equipment_to_stockpile = {
+EKIPMAN	00000	IRQ_political_events.74	add_equipment_to_stockpile = {
+EKIPMAN	00000	IRQ_political_events.75	add_equipment_to_stockpile = {
+EKIPMAN	00000	IRQ_political_events.75	add_equipment_to_stockpile = {
+EKIPMAN	00000	MUN_czech_bop.4	add_equipment_to_stockpile = {
+EKIPMAN	00000	MUN_czech_bop.5	add_equipment_to_stockpile = {
+EKIPMAN	00000	NSB_soviet_civil_war_common.103	add_equipment_to_stockpile = {
+EKIPMAN	00000	NSB_soviet_civil_war_common.103	add_equipment_to_stockpile = {
+EKIPMAN	00000	NSB_soviet_civil_war_common.103	add_equipment_to_stockpile = {
+EKIPMAN	00000	NSB_soviet_civil_war_common.104	add_equipment_to_stockpile = {
+EKIPMAN	00000	NSB_soviet_civil_war_common.107	SOV = { add_equipment_to_stockpile = { type = infantry_equipment_0 amo
+EKIPMAN	00000	NSB_soviet_civil_war_common.107	SOV = { add_equipment_to_stockpile = { type = light_tank_chassis_2 amo
+EKIPMAN	00000	NSB_soviet_civil_war_common.107	SOV = { add_equipment_to_stockpile = { type = light_tank_equipment_2 a
+EKIPMAN	00000	NSB_soviet_civil_war_common.118	add_equipment_to_stockpile = {
+EKIPMAN	00000	NSB_soviet_civil_war_common.119	add_equipment_to_stockpile = {
+EKIPMAN	00000	NSB_soviet_civil_war_common.126	add_equipment_to_stockpile = {
+EKIPMAN	00000	NSB_soviet_civil_war_common.126	add_equipment_to_stockpile = {
+EKIPMAN	00000	NSB_soviet_civil_war_common.126	add_equipment_to_stockpile = {
+EKIPMAN	00000	NSB_soviet_civil_war_common.126	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_PHI_political_events.10	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_PHI_political_events.10	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_PHI_political_events.6	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_PHI_political_events.7	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_PRC_border_war_events.2	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_PRC_border_war_events.4	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_PRC_border_war_events.6	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_PRC_request_aid.2	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_PRC_request_aid.2	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_PRC_request_aid.2	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_PRC_request_aid.2	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_PRC_request_aid.2	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_PRC_request_aid.2	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_japan_foreign_policy.31	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_japan_foreign_policy.75	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_japan_foreign_policy.75	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_japan_foreign_policy.75	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_warlords.21	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_warlords.53	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_warlords.63	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_warlords.63	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_warlords.7	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_warlords.7	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_warlords.72	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_warlords.72	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_warlords.8	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_warlords.8	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_warlords.8	add_equipment_to_stockpile = {
+EKIPMAN	00000	SEA_warlords.8	add_equipment_to_stockpile = {
+EKIPMAN	00000	WW_hungary.2	add_equipment_to_stockpile = {
+EKIPMAN	00000	WW_hungary.2	add_equipment_to_stockpile = {
+EKIPMAN	00000	aat_news.105	add_equipment_to_stockpile = {
+EKIPMAN	00000	aat_news.121	add_equipment_to_stockpile = {
+EKIPMAN	00000	aat_news.121	add_equipment_to_stockpile = {
+EKIPMAN	00000	aat_news.121	add_equipment_to_stockpile = {
+EKIPMAN	00000	aat_news.121	add_equipment_to_stockpile = {
+EKIPMAN	00000	bftb_greece.102	add_equipment_to_stockpile = {
+EKIPMAN	00000	denmark_occupation_event.20	add_equipment_to_stockpile = {
+EKIPMAN	00000	denmark_overlord_events.32	add_equipment_to_stockpile = {
+EKIPMAN	00000	denmark_overlord_events.33	add_equipment_to_stockpile = {
+EKIPMAN	00000	denmark_resistance_event.5	add_equipment_to_stockpile = {
+EKIPMAN	00000	generic.1013	add_equipment_to_stockpile = {
+EKIPMAN	00000	lar_portugal_naval_blockade.2	add_equipment_to_stockpile = {
+EKIPMAN	00000	mexico.50	add_equipment_to_stockpile = {
+EKIPMAN	00000	mtg_usa_civil_war_fascists.201	add_equipment_to_stockpile = { type = infantry_equipment amount = 5000
+EKIPMAN	00000	mtg_usa_civil_war_fascists.202	add_equipment_to_stockpile = { type = infantry_equipment amount = 5000
+EKIPMAN	00000	performance_test.1	add_equipment_to_stockpile = {
+EKIPMAN	00000	performance_test.1	add_equipment_to_stockpile = {
+EKIPMAN	00000	performance_test.1	add_equipment_to_stockpile = {
+EKIPMAN	00000	siam.18	add_equipment_to_stockpile = {
+EKIPMAN	00000	south_american_news.14	#	add_equipment_to_stockpile = {
+EKIPMAN	00000	wuw_GER_chinese_diplomacy.1	add_equipment_to_stockpile = {
+EKIPMAN	00000	wuw_GER_chinese_diplomacy.1	add_equipment_to_stockpile = {
+EKIPMAN	00000	wuw_GER_chinese_diplomacy.1	add_equipment_to_stockpile = {
+EKIPMAN	00000	wuw_GER_diplomacy.82	add_equipment_to_stockpile = {
+EKIPMAN	00000	wuw_GER_realpolitik.4	add_equipment_to_stockpile = {
+EKIPMAN	00000	wuw_GER_realpolitik.4	add_equipment_to_stockpile = {
+EKIPMAN	00000	ww_BEL_event_diplomatic.13	add_equipment_to_stockpile = {
+EKIPMAN	00000	ww_BEL_event_spanish_interaction.1	add_equipment_to_stockpile = {
+EKIPMAN	00000	ww_BEL_event_spanish_interaction.2	add_equipment_to_stockpile = {
+EKIPMAN	00000	ww_BEL_event_spanish_interaction.3	add_equipment_to_stockpile = {
+EKIPMAN	00000	ww_BEL_event_spanish_interaction.3	add_equipment_to_stockpile = {
+EKIPMAN	00000	ww_BEL_event_spanish_interaction.3	add_equipment_to_stockpile = {
+EKIPMAN	00000	ww_BEL_event_spanish_interaction.3	add_equipment_to_stockpile = {
+EKIPMAN	00000	ww_BEL_event_spanish_interaction.3	add_equipment_to_stockpile = {
+EKIPMAN	00000	ww_congo.25	add_equipment_to_stockpile = {
+EKIPMAN	00000	ww_congo.25	add_equipment_to_stockpile = {
+FABRIKA	00000	AFG_political_events.86	add_offsite_building = { type = arms_factory level = 2 }
+FABRIKA	00000	BBA_italy_interaction_events.37	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	00000	BBA_italy_interaction_events.37	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	00000	BBA_italy_interaction_events.37	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	00000	BBA_italy_interaction_events.37	add_offsite_building = { type = industrial_complex level = 2 }
+FABRIKA	00000	BBA_italy_interaction_events.37	add_offsite_building = { type = industrial_complex level = 2 }
+FABRIKA	00000	BBA_italy_interaction_events.39	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	00000	BBA_italy_interaction_events.39	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	00000	BBA_italy_interaction_events.39	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	00000	BBA_italy_interaction_events.39	add_offsite_building = { type = industrial_complex level = 2 }
+FABRIKA	00000	BBA_italy_interaction_events.39	add_offsite_building = { type = industrial_complex level = 2 }
+FABRIKA	00000	CHL_political_events.11	add_offsite_building = { type = industrial_complex level = 2 }
+FABRIKA	00000	JUNO_brazil_events.161	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	00000	MUN_czech.1035	add_offsite_building = { type = arms_factory level = 2 }
+FABRIKA	00000	PER_industrial_events.2	add_offsite_building = { type = industrial_complex  level = 3 }
+FABRIKA	00000	bftb_greece.175	add_offsite_building = { type = dockyard level = 2 }
+FABRIKA	00000	bftb_turkey.32	add_offsite_building = { type = industrial_complex level = 4 }
+FABRIKA	00000	bftb_turkey.50	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	00000	bftb_turkey.50	add_offsite_building = { type = industrial_complex level = 2 }
+FABRIKA	00000	bftb_turkey.50	add_offsite_building = { type = industrial_complex level = 3 }
+FABRIKA	00000	bftb_turkey.57	add_offsite_building = { type = industrial_complex level = 3 }
+FABRIKA	00000	denmark_expansion_event.301	add_offsite_building = { type = industrial_complex  level = 2 }
+FABRIKA	00000	denmark_protection_event.11	add_offsite_building = { type = arms_factory level = 2 }
+FABRIKA	00000	denmark_protection_event.11	add_offsite_building = { type = industrial_complex level = 2 }
+FABRIKA	00000	denmark_trade_deal.2	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	00000	denmark_trade_deal.5	FROM = { add_offsite_building = { type = industrial_complex level = 1 }}
+FABRIKA	00000	generic_purchase_ships_events.01	add_offsite_building = { type = industrial_complex  level = 1 }
+FABRIKA	00000	generic_purchase_ships_events.04	add_offsite_building = { type = industrial_complex  level = 1 }
+FABRIKA	00000	lar_portugal_naval_blockade.2	add_offsite_building = { type = industrial_complex  level = 1 }
+FABRIKA	00000	mtg_netherlands.23	add_offsite_building = { type = arms_factory level = 6 }
+FABRIKA	00000	mtg_netherlands.24	add_offsite_building = { type = arms_factory level = 4 }
+FABRIKA	00000	mtg_usa_foreign_support.16	add_offsite_building = { type = dockyard level = 1 }
+FABRIKA	00000	mtg_usa_foreign_support.2	add_offsite_building = { type = industrial_complex level = 1 }
+FABRIKA	00000	wuw_GER_diplomacy.29	add_offsite_building = { type = arms_factory level = 2 }
+FABRIKA	00000	wuw_GER_diplomacy.54	add_offsite_building = { type = industrial_complex level = 1 }
+IDEOLOJI	00000	BBA_italy_anti_colonialism_events.11	
+IDEOLOJI	00000	BBA_italy_civil_war.300	ruling_party = democratic
+IDEOLOJI	00000	DOD_hungary.117	ruling_party = communism
+IDEOLOJI	00000	NSB_soviet_foreign_politics_events.151	
+IDEOLOJI	00000	NSB_soviet_foreign_politics_events.200	
+IDEOLOJI	00000	NSB_soviet_foreign_politics_events.210	
+IDEOLOJI	00000	PER_foreign_policy_events.1	
+IDEOLOJI	00000	bftb_greece.218	ruling_party = fascism
+IDEOLOJI	00000	bftb_turkey.134	ruling_party = communism
+IDEOLOJI	00000	bftb_turkey.134	ruling_party = communism
+IDEOLOJI	00000	bftb_turkey.134	ruling_party = fascism
+IDEOLOJI	00000	bftb_turkey.134	ruling_party = fascism
+IDEOLOJI	00000	bftb_turkey.24	ruling_party = communism
+IDEOLOJI	00000	bftb_turkey.24	ruling_party = communism
+IDEOLOJI	00000	bftb_turkey.24	ruling_party = fascism
+IDEOLOJI	00000	bftb_turkey.24	ruling_party = fascism
+IDEOLOJI	00000	bftb_turkey.68	ruling_party = fascism
+IDEOLOJI	00000	mtg_britain.35	ruling_party = fascism
+IDEOLOJI	00000	wtt_germany.11	ruling_party = neutrality
+MANPOWER	175000	bftb_greece.95
+MANPOWER	120000	south_american_events.11
+MANPOWER	90143	wtt_japan.124
+MANPOWER	40000	wtt_germany.2
+MANPOWER	20000	ARG_political_events.72
+MANPOWER	20000	bftb_greece.218
+MANPOWER	20000	lar_spain.23
+MANPOWER	20000	wtt_germany.51
+MANPOWER	15000	BBA_italo_ethiopian_war_events.202
+MANPOWER	12000	AAT_finland_the_white_death.4
+MANPOWER	12000	AAT_finland_the_white_death.5
+MANPOWER	12000	AAT_finland_the_white_death.6
+MANPOWER	10000	BBA_ethiopia_communist_events.54
+MANPOWER	10000	BBA_italo_ethiopian_war_events.203
+MANPOWER	10000	CHL_political_events.85
+MANPOWER	10000	japan.15
+MANPOWER	10000	mtg_usa_civil_war_fascists.201
+MANPOWER	10000	mtg_usa_civil_war_fascists.202
+MANPOWER	08402	finland.5
+MANPOWER	08000	DOD_hungary.22
+MANPOWER	08000	DOD_hungary.26
+MANPOWER	05000	CHL_political_events.85
+MANPOWER	05000	CHL_political_events.85
+MANPOWER	05000	CHL_political_events.96
+MANPOWER	05000	SEA_PHI_political_events.6
+MANPOWER	05000	SEA_PRC_political_events.20
+MANPOWER	05000	SEA_japan_foreign_policy.14
+MANPOWER	05000	SEA_warlords.20
+MANPOWER	05000	SEA_warlords.60
+MANPOWER	05000	SEA_warlords.68
+MANPOWER	05000	bftb_greece.52
+MANPOWER	05000	tfv_australia.90
+MANPOWER	05000	tfv_south_africa.51
+MANPOWER	05000	wuw_GER_legions.1
+PP	01200	performance_test.1
+PP	00250	INS_revolution_events.9
+PP	00200	GOE_RAJ_generals.1
+PP	00200	GOE_RAJ_navy.4
+PP	00200	generic.1012
+PP	00150	ARG_political_events.2
+PP	00150	ARG_political_events.2
+PP	00150	ARG_political_events.31
+PP	00150	ARG_political_events.71
+PP	00150	AUS_political_events.10
+PP	00150	AUS_political_events.36
+PP	00150	AUS_political_events.7
+PP	00150	BBA_african_union_events.12
+PP	00150	BBA_italo_ethiopian_war_events.122
+PP	00150	BBA_italo_ethiopian_war_events.200
+PP	00150	GER_operation_panzerfaust_events.06
+PP	00150	GOE_RAJ_famine.10
+PP	00150	GOE_RAJ_generals.7
+PP	00150	IRQ_political_events.70
+PP	00150	SEA_japan_foreign_policy.27
+PP	00150	SEA_japan_popup_events.34
+PP	00150	SEA_japan_popup_events.44
+PP	00150	bftb_bulgaria_fate_of_the_balkans.7
+PP	00150	china.12
+PP	00150	congo_independence_struggle.8
+PP	00150	germany.58
+PP	00150	tsr_manchukuo.15
+PP	00150	wtt_border_conflict_won_defender.1
+PP	00150	ww_BEL_event_spanish_interaction.4
+PP	00135	AST_canberra_air_disaster_events.3
+PP	00120	CHL_political_events.42
+PP	00120	PER_imperial_events.200
+PP	00120	bftb_bulgaria_factions.17
+PP	00120	bftb_bulgaria_factions.19
+PP	00120	bftb_bulgaria_factions.27
+PP	00120	bftb_bulgaria_factions.29
+PP	00120	bftb_bulgaria_factions.37
+PP	00120	bftb_bulgaria_factions.39
+PP	00120	bftb_bulgaria_factions.47
+PP	00120	bftb_bulgaria_factions.49
+PP	00120	bftb_greece.45
+PP	00120	bftb_turkey.100
+PP	00120	bftb_turkey.11
+PP	00120	bftb_turkey.12
+PP	00120	bftb_turkey.23
+PP	00120	bftb_turkey.26
+PP	00120	bftb_turkey.6
+PP	00120	bftb_turkey.61
+PP	00120	bftb_turkey.76
+PP	00120	bftb_turkey.90
+PP	00120	usa.35
+PP	00120	usa.35
+PP	00120	usa.35
+PP	00120	usa.35
+PP	00120	usa.35
+PP	00120	usa.35
+PP	00120	wuw_GER_weltpolitik.15
+PP	00100	AAT_finland_continuation_war.08
+PP	00100	AFG_industrial_events.15
+PP	00100	AST_canberra_air_disaster_events.5
+PP	00100	AUS_political_events.88
+PP	00100	AUS_political_events.91
+PP	00100	BALTIC_events.301
+PP	00100	BBA_italo_ethiopian_war_events.112
+PP	00100	CHL_political_events.17
+PP	00100	CHL_political_events.64
+PP	00100	CHL_political_events.65
+PP	00100	INS_political_events.18
+PP	00100	INS_political_events.7
+PP	00100	JUNO_brazil_events.152
+PP	00100	PER_imperial_events.191
+PP	00100	SEA_japan_foreign_policy.14
+PP	00100	SEA_japan_foreign_policy.30
+PP	00100	SEA_japan_foreign_policy.57
+PP	00100	SEA_japan_popup_events.27
+PP	00100	SEA_japan_popup_events.35
+PP	00100	SEA_warlords.19
+PP	00100	SEA_warlords.70
+PP	00100	WW_hungary.93
+PP	00100	china.15
+PP	00100	china.17
+PP	00100	congo_independence_struggle.11
+PP	00100	denmark_fascist_event.2
+PP	00100	denmark_resistance_event.8
+PP	00100	generic.1011
+PP	00100	generic.1011
+PP	00100	germany.200
+PP	00100	germany.201
+PP	00100	lar_test.1
+PP	00100	mexico.41
+PP	00100	mtg_britain.2
+PP	00100	mtg_netherlands.63
+PP	00100	panay_incident.4
+PP	00100	panay_incident.4
+PP	00100	panay_incident.6
+PP	00100	wtt_border_conflict_won_attacker.1
+PP	00100	wtt_germany.19
+PP	00100	wtt_germany.20
+PP	00100	wtt_germany.21
+PP	00100	wtt_germany.22
+PP	00100	wtt_germany.23
+PP	00100	wuw_GER_chinese_diplomacy.6
+PP	00100	wuw_GER_monroe.9
+PP	00100	wuw_GER_weltpolitik.1
+PP	00100	wuw_GER_weltpolitik.12
+PP	00100	ww_BEL_event_war.9
+PP	00100	ww_congo.33
+PP	00075	AAT_finland_continuation_war.12
+PP	00075	BBA_italy_decide_the_fate_of_mussolini.2
+PP	00075	CHL_political_events.11
+PP	00075	CHL_political_events.13
+PP	00075	CHL_political_events.16
+PP	00075	CHL_political_events.16
+PP	00075	CHL_political_events.17
+PP	00075	CHL_political_events.18
+PP	00075	CHL_political_events.21
+PP	00075	CHL_political_events.23
+PP	00075	CHL_political_events.69
+PP	00075	CHL_political_events.70
+PP	00075	CHL_political_events.72
+PP	00075	CHL_political_events.76
+PP	00075	CHL_political_events.9
+PP	00075	CHL_political_events.96
+PP	00075	INS_loyalist_events.1
+PP	00075	IRQ_kurdistan_events.3
+PP	00075	IRQ_political_events.71
+PP	00075	NSB_soviet_foreign_politics_events.282
+PP	00075	PER_imperial_events.71
+PP	00075	PER_imperial_events.71
+PP	00075	SEA_japan_foreign_policy.62
+PP	00075	SEA_japan_popup_events.16
+PP	00075	SEA_japan_popup_events.33
+PP	00075	SEA_warlords.69
+PP	00075	WW_hungary.113
+PP	00075	WW_hungary.116
+PP	00075	WW_hungary.119
+PP	00075	WW_hungary.122
+PP	00075	WW_hungary.3
+PP	00075	WW_hungary.33
+PP	00075	WW_hungary.56
+PP	00075	bba_news.100
+PP	00075	bftb_bulgaria_british_influence.1
+PP	00075	bftb_bulgaria_greek_influence.1
+PP	00075	bftb_bulgaria_italian_influence.1
+PP	00075	bftb_greece.170
+PP	00075	bftb_greece.177
+PP	00075	bftb_greece.183
+PP	00075	bftb_greece.8
+PP	00075	bftb_news.11
+PP	00075	bftb_turkey.58
+PP	00075	congo_independence_struggle.17
+PP	00075	finland.8
+PP	00075	germany.4
+PP	00075	tfv_australia.90
+PP	00075	tfv_canada.73
+PP	00075	tsr_manchukuo.1
+PP	00075	wuw_GER_civil_war.9
+PP	00075	wuw_GER_realpolitik.14
+PP	00075	ww_congo.31
+PP	00075	ww_congo.32
+PP	00075	ww_congo.34
+PP	00075	ww_congo.40
+PP	00070	AAT_Sweden.13
+PP	00070	CHL_political_events.5
+PP	00070	bftb_bulgaria_fatherland_front.1
+PP	00065	AAT_norway_communist.4
+PP	00060	AAT_norway_monarchist.1
+PP	00060	SEA_china_improvement.3
+PP	00050	AAT_USA_events.03
+PP	00050	AAT_USA_events.04
+PP	00050	AAT_USA_events.05
+PP	00050	AAT_USA_events.06
+PP	00050	AAT_USA_events.07
+PP	00050	AAT_USA_events.07
+PP	00050	AAT_finland_the_white_death.4
+PP	00050	AAT_finland_the_white_death.5
+PP	00050	AAT_finland_the_white_death.6
+PP	00050	AAT_norway_monarchist.5
+PP	00050	AAT_norway_rikstanken.3
+PP	00050	AAT_norway_rikstanken.6
+PP	00050	AFG_political_events.172
+PP	00050	ARG_political_events.13
+PP	00050	ARG_political_events.22
+PP	00050	ARG_political_events.31
+PP	00050	AUS_political_events.27
+PP	00050	AUS_political_events.35
+PP	00050	AUS_political_events.44
+PP	00050	AUS_political_events.46
+PP	00050	AUS_political_events.68
+PP	00050	AUS_political_events.77
+PP	00050	BBA_ethiopia_balance_of_power_events.52
+PP	00050	BBA_ethiopia_balance_of_power_events.55
+PP	00050	BBA_ethiopia_balance_of_power_events.56
+PP	00050	BBA_italy_naval_cooperation_programs.12
+PP	00050	BBA_italy_purge_the_party.1
+PP	00050	CHL_political_events.12
+PP	00050	CHL_political_events.2
+PP	00050	CHL_political_events.20
+PP	00050	CHL_political_events.22
+PP	00050	CHL_political_events.24
+PP	00050	CHL_political_events.3
+PP	00050	CHL_political_events.32
+PP	00050	CHL_political_events.34
+PP	00050	CHL_political_events.41
+PP	00050	CHL_political_events.76
+PP	00050	CHL_political_events.77
+PP	00050	CHL_political_events.81
+PP	00050	CHL_political_events.86
+PP	00050	CHL_political_events.89
+PP	00050	GOE_RAJ_famine.11
+PP	00050	GOE_generic_events.5
+PP	00050	GOT_GER_fading_eagle.03
+PP	00050	IRQ_political_events.11
+PP	00050	IRQ_political_events.15
+PP	00050	IRQ_political_events.71
+PP	00050	NSB_soviet_atomic_bomb_project.3
+PP	00050	SEA_PHI_political_events.12
+PP	00050	SEA_border_incidents_events.5
+PP	00050	SEA_japan_foreign_policy.108
+PP	00050	SEA_japan_foreign_policy.111
+PP	00050	SEA_japan_foreign_policy.127
+PP	00050	SEA_japan_foreign_policy.13
+PP	00050	SEA_japan_foreign_policy.141
+PP	00050	SEA_japan_foreign_policy.33
+PP	00050	SEA_japan_foreign_policy.52
+PP	00050	SEA_japan_foreign_policy.59
+PP	00050	SEA_japan_foreign_policy.66
+PP	00050	SEA_japan_foreign_policy.68
+PP	00050	SEA_japan_foreign_policy.80
+PP	00050	SEA_japan_popup_events.1
+PP	00050	SEA_japan_popup_events.31
+PP	00050	SEA_japan_popup_events.33
+PP	00050	SEA_japan_popup_events.39
+PP	00050	SEA_japan_popup_events.9
+PP	00050	SEA_japan_tokko_arrest_events.8
+PP	00050	SEA_warlords.29
+PP	00050	SEA_warlords.33
+PP	00050	SEA_warlords.47
+PP	00050	SEA_warlords.48
+PP	00050	SEA_warlords.50
+PP	00050	WW_hungary.10
+PP	00050	WW_hungary.100
+PP	00050	WW_hungary.102
+PP	00050	WW_hungary.110
+PP	00050	WW_hungary.112
+PP	00050	WW_hungary.115
+PP	00050	WW_hungary.118
+PP	00050	WW_hungary.121
+PP	00050	WW_hungary.124
+PP	00050	WW_hungary.28
+PP	00050	WW_hungary.29
+PP	00050	WW_hungary.37
+PP	00050	WW_hungary.4
+PP	00050	WW_hungary.43
+PP	00050	WW_hungary.86
+PP	00050	WW_hungary.89
+PP	00050	WW_hungary.94
+PP	00050	WW_hungary.95
+PP	00050	bba_news.100
+PP	00050	bba_news.102
+PP	00050	bftb_bulgaria_factions.31
+PP	00050	bftb_bulgaria_factions.51
+PP	00050	bftb_bulgaria_factions.53
+PP	00050	bftb_bulgaria_factions.61
+PP	00050	bftb_bulgaria_factions.63
+PP	00050	bftb_bulgaria_factions.71
+PP	00050	bftb_bulgaria_factions.73
+PP	00050	bftb_bulgaria_factions.81
+PP	00050	bftb_bulgaria_factions.83
+PP	00050	bftb_bulgaria_fate_of_the_balkans.4
+PP	00050	bftb_bulgaria_german_influence.4
+PP	00050	bftb_greece.53
+PP	00050	bftb_turkey.110
+PP	00050	bftb_turkey.114
+PP	00050	congo_independence_struggle.10
+PP	00050	congo_independence_struggle.14
+PP	00050	congo_independence_struggle.23
+PP	00050	denmark_events.666
+PP	00050	denmark_expansion_event.14
+PP	00050	denmark_expansion_event.2
+PP	00050	denmark_expansion_event.24
+PP	00050	denmark_expansion_event.5
+PP	00050	denmark_occupation_event.111
+PP	00050	denmark_occupation_event.2
+PP	00050	denmark_overlord_events.41
+PP	00050	denmark_overlord_events.6
+PP	00050	denmark_protection_event.100
+PP	00050	denmark_resistance_event.7
+PP	00050	iceland_events.26
+PP	00050	mtg_britain.13
+PP	00050	mtg_britain.5
+PP	00050	south_american_events.52
+PP	00050	soviet.73
+PP	00050	tfv_australia.92
+PP	00050	tfv_canada.71
+PP	00050	tsr_manchukuo.11
+PP	00050	tsr_manchukuo.18
+PP	00050	tsr_manchukuo.19
+PP	00050	wtt_border_conflict_canceled_defender.1
+PP	00050	wtt_germany.1001
+PP	00050	wuw_GER_chinese_diplomacy.7
+PP	00050	wuw_GER_civil_war.6
+PP	00050	wuw_GER_diplomacy.119
+PP	00050	wuw_GER_diplomacy.59
+PP	00050	wuw_GER_diplomacy.62
+PP	00050	wuw_GER_diplomacy.93
+PP	00050	wuw_GER_diplomacy.93
+PP	00050	wuw_GER_legions.4
+PP	00050	wuw_GER_monroe.10
+PP	00050	wuw_GER_monroe.11
+PP	00050	wuw_GER_realpolitik.38
+PP	00050	wuw_GER_realpolitik.50
+PP	00050	wuw_GER_realpolitik.59
+PP	00050	wuw_GER_realpolitik.62
+PP	00050	wuw_GER_releasable.2
+PP	00050	wuw_GER_weltpolitik.8
+PP	00050	wuw_HUN_news_events.3
+PP	00050	ww_congo.20
+PP	00050	ww_congo.21
+PP	00050	ww_congo.26
+PP	00050	ww_congo.27
+PP	00050	ww_congo.61
+SPIRIT-SIL	00000	AAT_Sweden_communism.6	SWE_gustaf_v_idea
+SPIRIT-SIL	00000	AAT_finland_continuation_war.12	FIN_the_lone_wolf
+SPIRIT-SIL	00000	AFG_industrial_events.35	AFG_hellmand_altered_no_treaty
+SPIRIT-SIL	00000	AFG_industrial_events.36	PER_hellmand_altered_no_treaty
+SPIRIT-SIL	00000	AFG_political_events.41	AFG_communist_influence
+SPIRIT-SIL	00000	AFG_political_events.41	AFG_democratic_influence_
+SPIRIT-SIL	00000	AFG_political_events.41	AFG_fascist_influence
+SPIRIT-SIL	00000	AUS_news_events.5	AUS_treaty_of_saint_germain_en_laye
+SPIRIT-SIL	00000	AUS_political_events.2	AUS_phonix_insurance
+SPIRIT-SIL	00000	AUS_political_events.28	AUS_treaty_of_saint_germain_en_laye
+SPIRIT-SIL	00000	AUS_political_events.35	AUS_militia_support
+SPIRIT-SIL	00000	BBA_ethiopia_fascist_events.21	ETH_victor_emanuel_of_ethiopia_idea
+SPIRIT-SIL	00000	BBA_italo_ethiopian_war_events.111	league_of_nations_member_idea
+SPIRIT-SIL	00000	BBA_italo_ethiopian_war_events.301	ITA_logistics_in_ethiopia
+SPIRIT-SIL	00000	BBA_italo_ethiopian_war_events.301	ITA_offensive_in_ethiopia
+SPIRIT-SIL	00000	BBA_italy_decide_the_fate_of_mussolini.2	ITA_shadow_of_mussolini
+SPIRIT-SIL	00000	BBA_italy_decide_the_fate_of_mussolini.2	ITA_shadow_of_mussolini
+SPIRIT-SIL	00000	BBA_italy_decide_the_fate_of_mussolini.3	ITA_shadow_of_mussolini
+SPIRIT-SIL	00000	CHL_political_events.16	CHL_communist_party_in_power
+SPIRIT-SIL	00000	CHL_political_events.16	CHL_communist_party_in_power
+SPIRIT-SIL	00000	CHL_political_events.16	CHL_communist_party_in_power
+SPIRIT-SIL	00000	CHL_political_events.16	CHL_liberal_party_in_power
+SPIRIT-SIL	00000	CHL_political_events.16	CHL_liberal_party_in_power
+SPIRIT-SIL	00000	CHL_political_events.16	CHL_liberal_party_in_power
+SPIRIT-SIL	00000	CHL_political_events.16	CHL_liberal_party_in_power
+SPIRIT-SIL	00000	CHL_political_events.16	CHL_popular_freedom_alliance_in_power
+SPIRIT-SIL	00000	CHL_political_events.16	CHL_popular_freedom_alliance_in_power
+SPIRIT-SIL	00000	CHL_political_events.16	CHL_popular_freedom_alliance_in_power
+SPIRIT-SIL	00000	CHL_political_events.16	CHL_popular_front_in_power
+SPIRIT-SIL	00000	CHL_political_events.16	CHL_popular_front_in_power
+SPIRIT-SIL	00000	CHL_political_events.16	CHL_popular_front_in_power
+SPIRIT-SIL	00000	CHL_political_events.16	CHL_popular_front_in_power
+SPIRIT-SIL	00000	CHL_political_events.17	CHL_communist_party_in_power
+SPIRIT-SIL	00000	CHL_political_events.17	CHL_communist_party_in_power
+SPIRIT-SIL	00000	CHL_political_events.17	CHL_communist_party_in_power
+SPIRIT-SIL	00000	CHL_political_events.17	CHL_conservative_party_in_power
+SPIRIT-SIL	00000	CHL_political_events.17	CHL_conservative_party_in_power
+SPIRIT-SIL	00000	CHL_political_events.17	CHL_conservative_party_in_power
+SPIRIT-SIL	00000	CHL_political_events.17	CHL_democratic_alliance_in_power
+SPIRIT-SIL	00000	CHL_political_events.17	CHL_democratic_alliance_in_power
+SPIRIT-SIL	00000	CHL_political_events.17	CHL_democratic_alliance_in_power
+SPIRIT-SIL	00000	CHL_political_events.17	CHL_liberal_party_in_power
+SPIRIT-SIL	00000	CHL_political_events.17	CHL_popular_freedom_alliance_in_power
+SPIRIT-SIL	00000	CHL_political_events.17	CHL_popular_freedom_alliance_in_power
+SPIRIT-SIL	00000	CHL_political_events.17	CHL_popular_freedom_alliance_in_power
+SPIRIT-SIL	00000	CHL_political_events.17	CHL_popular_front_in_power
+SPIRIT-SIL	00000	CHL_political_events.96	idea_CHL_near_anarchic_society
+SPIRIT-SIL	00000	CHL_political_events.96	idea_CHL_near_anarchic_society_
+SPIRIT-SIL	00000	CHL_political_events.96	idea_CHL_near_anarchic_society_
+SPIRIT-SIL	00000	CHL_political_events.96	idea_CHL_near_anarchic_society_
+SPIRIT-SIL	00000	CHL_political_events.96	idea_CHL_repubican_guard
+SPIRIT-SIL	00000	DOD_hungary.148	HUN_treaty_of_triannon
+SPIRIT-SIL	00000	DOD_hungary.148	HUN_treaty_of_triannon_aat
+SPIRIT-SIL	00000	DOD_hungary.148	HUN_treaty_of_triannon_aat_wuw
+SPIRIT-SIL	00000	DOD_hungary.148	HUN_treaty_of_triannon_aat_wuw_no_air_debuff
+SPIRIT-SIL	00000	DOD_hungary.148	HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff
+SPIRIT-SIL	00000	DOD_hungary.148	HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff
+SPIRIT-SIL	00000	DOD_hungary.148	HUN_treaty_of_triannon_wuw
+SPIRIT-SIL	00000	DOD_hungary.148	HUN_treaty_of_triannon_wuw_no_air_debuff
+SPIRIT-SIL	00000	DOD_hungary.148	HUN_treaty_of_triannon_wuw_no_air_or_army_debuff
+SPIRIT-SIL	00000	DOD_hungary.148	HUN_treaty_of_triannon_wuw_no_army_exp_debuff
+SPIRIT-SIL	00000	DOD_hungary.31	HUN_bled_agreement_wuw
+SPIRIT-SIL	00000	DOD_hungary.31	HUN_treaty_of_triannon
+SPIRIT-SIL	00000	DOD_hungary.31	HUN_treaty_of_triannon_aat
+SPIRIT-SIL	00000	DOD_hungary.31	HUN_treaty_of_triannon_aat_wuw
+SPIRIT-SIL	00000	DOD_hungary.31	HUN_treaty_of_triannon_aat_wuw_no_air_debuff
+SPIRIT-SIL	00000	DOD_hungary.31	HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff
+SPIRIT-SIL	00000	DOD_hungary.31	HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff
+SPIRIT-SIL	00000	DOD_hungary.31	HUN_treaty_of_triannon_wuw
+SPIRIT-SIL	00000	DOD_hungary.31	HUN_treaty_of_triannon_wuw_no_air_debuff
+SPIRIT-SIL	00000	DOD_hungary.31	HUN_treaty_of_triannon_wuw_no_air_or_army_debuff
+SPIRIT-SIL	00000	DOD_hungary.31	HUN_treaty_of_triannon_wuw_no_army_exp_debuff
+SPIRIT-SIL	00000	DOD_hungary.42	HUN_treaty_of_triannon
+SPIRIT-SIL	00000	DOD_hungary.42	HUN_treaty_of_triannon_aat
+SPIRIT-SIL	00000	DOD_hungary.51	ROM_war_preparation
+SPIRIT-SIL	00000	DOD_hungary.57	HUN_war_preparation
+SPIRIT-SIL	00000	DOD_hungary.57	HUN_war_preparation
+SPIRIT-SIL	00000	DOD_hungary.57	HUN_war_preparation
+SPIRIT-SIL	00000	DOD_hungary.57	ROM_war_preparation
+SPIRIT-SIL	00000	DOD_hungary.70	HUN_war_preparation
+SPIRIT-SIL	00000	DOD_hungary.70	ROM_war_preparation
+SPIRIT-SIL	00000	DOD_yugoslavia.33	anti_german_military
+SPIRIT-SIL	00000	GER_operation_panzerfaust_events.03	HUN_more_power_to_the_regent_idea
+SPIRIT-SIL	00000	GER_operation_panzerfaust_events.03	HUN_power_to_the_regent_idea
+SPIRIT-SIL	00000	GER_operation_panzerfaust_events.10	HUN_more_power_to_the_regent_idea
+SPIRIT-SIL	00000	GER_operation_panzerfaust_events.10	HUN_power_to_the_regent_idea
+SPIRIT-SIL	00000	IRQ_political_events.24	IRQ_anglo_iraqi_treaty
+SPIRIT-SIL	00000	IRQ_political_events.61	IRQ_iraqi_al_futuwwa_idea
+SPIRIT-SIL	00000	IRQ_political_events.61	IRQ_iraqi_al_futuwwa_no_fascism_idea
+SPIRIT-SIL	00000	IRQ_political_events.61	IRQ_naji_al_suwaidi
+SPIRIT-SIL	00000	IRQ_political_events.61	IRQ_sharaf_bin_rajeh
+SPIRIT-SIL	00000	IRQ_political_events.73	IRQ_abd_al_ilah_regent
+SPIRIT-SIL	00000	JUNO_brazil_events.132	SMB_organization_of_american_states_member
+SPIRIT-SIL	00000	JUNO_brazil_events.133	SMB_organization_of_american_states_member
+SPIRIT-SIL	00000	JUNO_brazil_events.74	POR_estado_novo
+SPIRIT-SIL	00000	PER_imperial_events.230	PER_constitutional_shah
+SPIRIT-SIL	00000	SEA_japan_foreign_policy.86	JAP_POL_anti_soviet_pact
+SPIRIT-SIL	00000	SEA_japan_popup_events.2	JAP_national_defense_brotherhood_idea
+SPIRIT-SIL	00000	SEA_japan_popup_events.26	MAN_kwantung_veto
+SPIRIT-SIL	00000	SEA_japan_popup_events.43	korechika_anami
+SPIRIT-SIL	00000	SEA_japan_popup_events.45	MAN_kwantung_veto
+SPIRIT-SIL	00000	WW_hungary.3	HUN_hungarian_national_defense_association
+SPIRIT-SIL	00000	WW_hungary.51	SPA_recovering_from_civil_war
+SPIRIT-SIL	00000	WW_hungary.51	SPA_recovering_from_civil_war_
+SPIRIT-SIL	00000	WW_hungary.51	SPA_recovering_from_civil_war_
+SPIRIT-SIL	00000	bba_news.102	ITA_shadow_of_mussolini
+SPIRIT-SIL	00000	bba_news.103	ITA_shadow_of_mussolini
+SPIRIT-SIL	00000	bftb_bulgaria_german_influence.4	BUL_georgi_ivanov_kyoseivanov
+SPIRIT-SIL	00000	bftb_greece.207	GRE_eee_in_government
+SPIRIT-SIL	00000	bftb_greece.217	GRE_metaxism
+SPIRIT-SIL	00000	bftb_turkey.135	TUR_mustafa_kemal_ataturk_figurehead
+SPIRIT-SIL	00000	bftb_turkey.135	TUR_mustafa_kemal_ataturk_figurehead
+SPIRIT-SIL	00000	china.2	german_advisors
+SPIRIT-SIL	00000	france.16	FRA_disjointed_government
+SPIRIT-SIL	00000	france.16	FRA_protected_by_the_maginot_line
+SPIRIT-SIL	00000	france.16	FRA_victors_of_wwi
+SPIRIT-SIL	00000	generic.10	race_for_the_bomb
+SPIRIT-SIL	00000	generic.8	race_for_the_bomb
+SPIRIT-SIL	00000	generic.9	race_for_the_bomb
+SPIRIT-SIL	00000	germany.127	anti_soviet_pact
+SPIRIT-SIL	00000	germany.25	german_advisors
+SPIRIT-SIL	00000	germany.26	german_advisors
+SPIRIT-SIL	00000	germany.84	anti_soviet_pact
+SPIRIT-SIL	00000	germany.85	anti_soviet_pact
+SPIRIT-SIL	00000	lar_spain.54	SPR_relocate_the_gold_reserves
+SPIRIT-SIL	00000	lar_spain.78	SPA_carlism_
+SPIRIT-SIL	00000	lar_spain.78	SPA_carlism_
+SPIRIT-SIL	00000	lar_spain.78	SPA_carlism_
+SPIRIT-SIL	00000	lar_spain.78	SPR_military_disloyalty
+SPIRIT-SIL	00000	lar_spain.78	SPR_military_disloyalty
+SPIRIT-SIL	00000	lar_spain.78	SPR_military_disloyalty
+SPIRIT-SIL	00000	lar_spain.78	SPR_military_disloyalty
+SPIRIT-SIL	00000	lar_spain.78	SPR_military_disloyalty
+SPIRIT-SIL	00000	lar_spain.78	SPR_military_disloyalty
+SPIRIT-SIL	00000	lar_spain.78	SPR_political_violence
+SPIRIT-SIL	00000	lar_spain.78	SPR_political_violence
+SPIRIT-SIL	00000	lar_spain.78	SPR_political_violence
+SPIRIT-SIL	00000	lar_spain.78	SPR_political_violence
+SPIRIT-SIL	00000	lar_spain.78	SPR_political_violence
+SPIRIT-SIL	00000	lar_spain.78	SPR_political_violence
+SPIRIT-SIL	00000	mtg_britain.43	ENG_george_vi
+SPIRIT-SIL	00000	mtg_britain.44	ENG_george_vi
+SPIRIT-SIL	00000	mtg_britain.71	ENG_dominion_communist_propaganda
+SPIRIT-SIL	00000	mtg_netherlands.10	HOL_weak_government
+SPIRIT-SIL	00000	mtg_netherlands.63	HOL_preparing_evacuation_of_gold_reserves
+SPIRIT-SIL	00000	mtg_netherlands.76	HOL_german_defectors_
+SPIRIT-SIL	00000	news.250	synarchist_support_surge
+SPIRIT-SIL	00000	political.10	fascist_revolutionaries
+SPIRIT-SIL	00000	political.17	democratic_revolutionaries
+SPIRIT-SIL	00000	political.21	fascist_revolutionaries
+SPIRIT-SIL	00000	political.22	communist_revolutionaries
+SPIRIT-SIL	00000	political.23	democratic_revolutionaries
+SPIRIT-SIL	00000	political.24	fascist_revolutionaries
+SPIRIT-SIL	00000	political.25	communist_revolutionaries
+SPIRIT-SIL	00000	political.26	democratic_revolutionaries
+SPIRIT-SIL	00000	political.27	neutrality_idea
+SPIRIT-SIL	00000	political.3	communist_revolutionaries
+SPIRIT-SIL	00000	political.6	communist_revolutionaries
+SPIRIT-SIL	00000	political.9	fascist_revolutionaries
+SPIRIT-SIL	00000	south_american_events.10	SMB_MTG_naval_arms_race_legacy
+SPIRIT-SIL	00000	south_american_events.15	PAR_febrerista_land_reform
+SPIRIT-SIL	00000	south_american_events.18	PRU_amazonian_war
+SPIRIT-SIL	00000	south_american_events.21	PRU_amazonian_war
+SPIRIT-SIL	00000	soviet.100	comintern_influence
+SPIRIT-SIL	00000	soviet.28	arseniy_golovko
+SPIRIT-SIL	00000	soviet.28	georgy_zhukov
+SPIRIT-SIL	00000	soviet.28	ivan_konev
+SPIRIT-SIL	00000	soviet.28	konstantin_rodzaevsky
+SPIRIT-SIL	00000	soviet.28	mikhail_kalinin
+SPIRIT-SIL	00000	soviet.28	nikita_khrushchev
+SPIRIT-SIL	00000	soviet.28	pavel_zhigarev
+SPIRIT-SIL	00000	soviet.28	sergei_rudenko
+SPIRIT-SIL	00000	soviet.28	sergey_gorshkov
+SPIRIT-SIL	00000	soviet.28	stepan_krasovsky
+SPIRIT-SIL	00000	soviet.53	trotskyite_plot_purged
+SPIRIT-SIL	00000	soviet.54	home_of_revolution
+SPIRIT-SIL	00000	tsr_manchukuo.1	MAN_the_kangde_emperor
+SPIRIT-SIL	00000	usa.14	great_depression
+SPIRIT-SIL	00000	usa.24	great_depression
+SPIRIT-SIL	00000	usa.35	new_deal
+SPIRIT-SIL	00000	usa.35	new_deal
+SPIRIT-SIL	00000	usa.35	new_deal
+SPIRIT-SIL	00000	wtt_germany.11	vittorio_emanuele
+SPIRIT-SIL	00000	wuw_GER_civil_war.4	GER_bismarckjugend_idea
+SPIRIT-SIL	00000	wuw_GER_civil_war.4	GER_eiserne_front_idea
+SPIRIT-SIL	00000	wuw_GER_diplomacy.56	HUN_gombos_trade_treaty
+SPIRIT-SIL	00000	wuw_GER_monroe.10	USA_monroe_doctrine_enforcer
+SPIRIT-SIL	00000	wuw_GER_monroe.11	USA_monroe_doctrine_enforcer
+SPIRIT-SIL	00000	wuw_GER_monroe.9	USA_monroe_doctrine_enforcer
+SPIRIT-SIL	00000	wuw_GER_monroe_news.1	USA_monroe_doctrine_idea
+SPIRIT-SIL	00000	ww_BEL_event_political.3	BEL_collapsing_government_ns
+SPIRIT-SIL	00000	ww_BEL_event_political.3	BEL_collapsing_government_ns
+SPIRIT-SIL	00000	ww_BEL_event_political.6	BEL_language_barriers_ns
+SPIRIT-SIL	00000	ww_BEL_event_political.8	BEL_language_barriers_ns
+SPIRIT-SIL	00000	ww_congo.25	BEL_albert_de_vleeschauwer
+SPIRIT-SIL	00000	yugoslavia.2	anti_german_military

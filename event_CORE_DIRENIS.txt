@@ -1,0 +1,95 @@
+﻿### BINA-HASAR  (3)
+bftb_turkey.13                               opt 0 | damage_building = {
+SEA_generic_events.13                        opt 0 | damage_building = {
+SEA_generic_events.13                        opt 1 | damage_building = {
+
+### CORE-EKLE  (52)
+AAT_Sweden.41                                opt 0 | add_core_of = ROOT
+AAT_Sweden_flashpoints.78                    opt 1 | add_core_of = FROM
+AAT_Sweden_flashpoints.81                    opt 0 | add_core_of = ROOT
+AFG_political_events.30                      opt 1 | add_core_of = ROOT
+AUS_political_events.56                      opt 0 | add_core_of = ROOT
+AUS_political_events.57                      opt 0 | add_core_of = ROOT
+BBA_italy_interaction_events.2               opt 0 | add_core_of = ITA
+BBA_italy_interaction_events.29              opt 0 | add_core_of = ALB
+BBA_swiss_expansion.4                        opt 0 | add_core_of = ROOT
+BBA_swiss_expansion.5                        opt 0 | add_core_of = ROOT
+BBA_swiss_expansion.8                        opt 0 | add_core_of = SWI
+bftb_greece.59                               opt 1 | add_core_of = GRE
+CHL_political_events.5                       opt 0 | add_core_of = ROOT
+CHL_political_events.76                      opt 0 | add_core_of = PRU
+CHL_political_events.90                      opt 0 | add_core_of = ROOT
+GOE_RAJ_famine.7                             opt 0 | add_core_of = DIP
+iceland_events.13                            opt 0 | add_core_of = ROOT
+iceland_events.15                            opt 0 | add_core_of = ROOT
+iceland_events.21                            opt 0 | add_core_of = ROOT
+MUN_czech.1053                               opt 1 | add_core_of = HUN
+NSB_soviet_foreign_politics_events.260       opt 0 | add_core_of = FROM
+NSB_soviet_foreign_politics_events.261       opt 0 | add_core_of = FROM
+poland.2102                                  opt 1 | add_core_of = DNZ
+SEA_border_incidents_events.6                opt 1 | add_core_of = MON
+SEA_border_incidents_events.8                opt 0 | add_core_of = MON
+SEA_japan_foreign_policy.21                  opt 0 | add_core_of = ROOT
+SEA_japan_popup_events.45                    opt 0 | add_core_of = ROOT
+SEA_warlords.45                              opt 0 | add_core_of = ROOT
+SEA_warlords.66                              opt 0 | add_core_of = ROOT
+SEA_warlords.67                              opt 0 | add_core_of = ROOT
+south_american_events.21                     opt 0 | add_core_of = ECU
+tsr_sichuan_border_war.1                     opt 0 | add_core_of = SIC
+wuw_GER_diplomacy.58                         opt 0 | add_core_of = ROOT
+wuw_GER_diplomacy.59                         opt 0 | add_core_of = ROOT
+wuw_GER_diplomacy.61                         opt 0 | add_core_of = ROOT
+wuw_GER_diplomacy.62                         opt 0 | add_core_of = ROOT
+wuw_GER_diplomacy.65                         opt 0 | add_core_of = ROOT
+wuw_GER_realpolitik.8                        opt 0 | add_core_of = ROOT
+wuw_GER_reichskommissariats.9                opt 0 | add_core_of = ROOT
+ww_congo.11                                  opt 0 | add_core_of = ROOT
+ww_congo.12                                  opt 0 | add_core_of = ROOT
+ww_congo.14                                  opt 0 | add_core_of = ROOT
+ww_congo.15                                  opt 0 | add_core_of = ROOT
+WW_hungary.112                               opt 0 | add_core_of = ROOT
+WW_hungary.113                               opt 0 | add_core_of = ROOT
+WW_hungary.115                               opt 0 | add_core_of = ROOT
+WW_hungary.116                               opt 0 | add_core_of = ROOT
+WW_hungary.118                               opt 0 | add_core_of = ROOT
+WW_hungary.119                               opt 0 | add_core_of = ROOT
+WW_hungary.121                               opt 0 | add_core_of = ROOT
+WW_hungary.122                               opt 0 | add_core_of = ROOT
+WW_hungary.45                                opt 0 | add_core_of = ALB
+
+### CORE-SIL  (10)
+BBA_italy_interaction_events.2               opt 0 | remove_core_of = SWI
+BBA_italy_interaction_events.29              opt 0 | remove_core_of = YUG
+bftb_turkey.118                              opt 1 | remove_core_of = TUR
+CHL_political_events.5                       opt 0 | remove_core_of = ARG
+iceland_events.21                            opt 0 | remove_core_of = FROM
+SEA_warlords.59                              opt 0 | remove_core_of = ROOT
+south_american_events.18                     opt 0 | remove_core_of = ECU
+south_american_events.21                     opt 0 | remove_core_of = PRU
+ww_congo.20                                  opt 0 | remove_core_of = ROOT
+ww_congo.21                                  opt 0 | remove_core_of = ROOT
+
+### DIRENIS  (2)
+bftb_turkey.110                              opt 0 | add_resistance = -15
+bftb_turkey.111                              opt 0 | add_resistance = 10
+
+### KONTROL  (7)
+bftb_bulgaria_fate_of_the_balkans.5          opt 0 | set_state_controller = FROM.FROM.FROM
+bftb_bulgarian_claims.7                      opt 0 | set_state_controller = FROM.FROM
+france.14                                    opt 0 | set_state_controller = 20
+france.14                                    opt 0 | set_state_controller = 22
+france.14                                    opt 0 | set_state_controller = 25
+france.14                                    opt 0 | set_state_controller = 26
+france.14                                    opt 0 | set_state_controller = 33
+
+### UYUM  (8)
+AAT_finland_diplomacy.18                     opt 0 | add_compliance = 30
+BBA_italy_interaction_events.12              opt 0 | add_compliance = 15
+bftb_turkey.110                              opt 0 | add_compliance = 10
+bftb_turkey.111                              opt 0 | add_compliance = -5
+MUN_czech.1033                               opt 0 | add_compliance = 25
+wuw_GER_reichskommissariats.10               opt 0 | add_compliance = 30
+wuw_GER_reichskommissariats.9                opt 1 | add_compliance = 45
+wuw_GER_reichskommissariats.9                opt 2 | add_compliance = 45
+
+

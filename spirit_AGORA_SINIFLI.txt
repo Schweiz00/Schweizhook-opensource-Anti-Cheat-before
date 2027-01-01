@@ -1,0 +1,450 @@
+﻿EKLE         AFG_islamic_republic_idea                    -       AFG_political_events.30        opt 2  | stability_factor=0.1, army_core_defence_factor=0.1
+EKLE         AFG_republic_idea                            -       AFG_political_events.30        opt 0  | research_speed_factor=0.1, war_support_factor=0.1, production_speed_buildings_factor=0.1, 
+EKLE         anti_soviet_pact                             KALICI  germany.83                     opt 0  | 
+EKLE         anti_soviet_pact                             KALICI  wtt_germany.15                 opt 0  | 
+EKLE         anti_soviet_pact                             KALICI  wuw_GER_diplomacy.65           opt 0  | 
+EKLE         ARG_accepted_debt_repayments                 KALICI  argentina.50                   opt 0  | consumer_goods_factor=0.25
+EKLE         ARG_alien_technological_aid                  KALICI  argentina.rework.communist.15  opt 0  | research_speed_factor=1
+EKLE         ARG_disbanded_the_army                       KALICI  argentina.rework.54            opt 0  | army_attack_factor=-0.07, army_defence_factor=-0.07, conscription_factor=-0.1
+EKLE         ARG_disbanded_the_army                       KALICI  argentina.rework.55            opt 0  | army_attack_factor=-0.07, army_defence_factor=-0.07, conscription_factor=-0.1
+EKLE         ARG_GOU_idea                                 KALICI  argentina.rework.44            opt 0  | political_power_factor=-0.05, stability_factor=-0.05
+EKLE         ARG_juan_domingo_peron_country_idea          KALICI  argentina.rework.47            opt 0  | political_power_gain=0.05, industrial_capacity_factory=0.03
+EKLE         ARG_post_civil_war_crisis                    -       argentina.rework.20            opt 0  | political_power_factor=-0.1, stability_factor=-0.15, war_support_factor=-0.2, consumer_goo
+EKLE         ARG_ramon_castroviejo                        KALICI  argentina.rework.40            opt 0  | political_power_factor=0.05, stability_factor=0.05
+EKLE         ARG_shadow_of_peron                          KALICI  argentina.47                   opt 0  | political_power_factor=-0.05
+EKLE         ARG_spanish_argentine_economic_allience      KALICI  argentina.23                   opt 0  | production_speed_industrial_complex_factor=0.05, production_speed_infrastructure_factor=0.
+EKLE         ARG_the_great_south_american_war             KALICI  news.341                       opt 1  | war_support_factor=0.2, conscription=0.015, army_attack_factor=0.07, army_defence_factor=0
+EKLE         ARG_the_second_cisplatine_war                -       argentina.3                    opt 0  | conscription=0.005, army_attack_factor=0.05, army_defence_factor=0.05, war_support_factor=
+EKLE         ARG_the_second_cisplatine_war                -       argentina.61                   opt 0  | conscription=0.005, army_attack_factor=0.05, army_defence_factor=0.05, war_support_factor=
+EKLE         BEL_army_integration_started                 KALICI  belgium.48                     opt 0  | army_org_factor=-0.05, army_org_regain=-0.15, experience_gain_army=0.05, conscription_fact
+EKLE         BEL_customs_union2                           KALICI  belgium.13                     opt 0  | trade_opinion_factor=0.05, production_speed_industrial_complex_factor=0.05
+EKLE         BEL_protection_payment                       KALICI  belgium.43                     opt 0  | cic_to_overlord_factor=0.75, mic_to_overlord_factor=0.25
+EKLE         bold_attack_spirit                           -       BBA_ethiopia_military_and_tech_events.1 opt 0  | factor=0, factor=0
+EKLE         BRA_civil_war_integralists                   KALICI  brazil.89                      opt 0  | surrender_limit=1, max_surrender_limit_offset=0.1, ai_get_ally_desire_factor=-1000, ai_joi
+EKLE         BRA_cooperation_with_patrianovistas_1        KALICI  brazil.72                      opt 0  | political_power_factor=0.1, stability_factor=-0.03, fascism_drift=0.04, army_attack_factor
+EKLE         BRA_establishing_estado_novo                 KALICI  brazil.15                      opt 0  | power_balance_weekly=0.02
+EKLE         BRA_integralist_protests_1                   KALICI  brazil.29                      opt 0  | stability_factor=-0.1, war_support_factor=-0.05, political_power_factor=0.05, fascism_drif
+EKLE         BRA_poorly_trained_militias_5                KALICI  brazil.89                      opt 0  | army_attack_factor=-0.25, army_morale_factor=-0.25, army_defence_factor=-0.3, army_speed_f
+EKLE         BRA_the_second_cisplatine_war_1              KALICI  brazil.64                      opt 0  | war_support_factor=0.15, army_attack_factor=0.05, army_core_defence_factor=0.1
+EKLE         british_petroleum                            -       persia.4                       opt 0  | industry=0.10, synth_resources=0.10, max_fuel_factor=0.05
+EKLE         CEA_free_trade_agreement                     KALICI  hon.18                         opt 0  | consumer_goods_factor=-0.05, production_speed_buildings_factor=0.03
+EKLE         closed_economy                               KALICI  chile.31                       opt 0  | min_export=0, lend_lease_tension=0.40, cic_construction_boost=-0.1, factor=0, factor=0, fa
+EKLE         COG_death_before_surrender_capitulation      -       congo_dem.6                    opt 1  | surrender_limit=1, max_surrender_limit_offset=0.01
+EKLE         COG_death_before_surrender_capitulation      -       congo_dem.7                    opt 1  | surrender_limit=1, max_surrender_limit_offset=0.01
+EKLE         COG_democrasies_idea                         KALICI  congo_dem.3                    opt 0  | weekly_manpower=300, democratic_drift=0.10, stability_factor=0.1
+EKLE         COL_oligarquia_insatisfecha1                 KALICI  colombia.86                    opt 0  | production_speed_buildings_factor=-0.05
+EKLE         COL_tratado_colombo_americano1               KALICI  colombia.89                    opt 0  | 
+EKLE         communist_partisans_recruiting               -       political.5                    opt 0  | conscription=-0.002, communism_drift=0.05
+EKLE         CZE_outsourced_weapons_production            -       MUN_czech.1035                 opt 0  | 
+EKLE         CZE_soviet_influence                         -       MUN_czech.1052                 opt 0  | drift_defence_factor=-0.25
+EKLE         democratic_opposition_voicing_protests       -       political.16                   opt 1  | political_power_factor=-0.2, democratic_drift=0.05
+EKLE         DEN_fugitive                                 ?       DEN.16                         opt 0  | (tanim bulunamadi)
+EKLE         ECU_active_inflationary_crisis               KALICI  ecu.2                          opt 0  | consumer_goods_factor=0.09, political_power_factor=-0.08, production_speed_buildings_facto
+EKLE         ECU_in_conflict_with_assembly                KALICI  ecu.6                          opt 0  | political_power_gain=-0.2
+EKLE         ECU_la_gloriosa                              KALICI  ecu.16                         opt 0  | drift_defence_factor=-0.25, political_power_gain=-0.05, command_power_gain_mult=-0.25, sta
+EKLE         EF_Jihad_idea                                KALICI  ef_tur.6                       opt 0  | army_org_factor=0.07, army_morale_factor=0.1, planning_speed=0.1, weekly_manpower=1250, co
+EKLE         END_muslim_happines                          -       andalusian.1                   opt 0  | consumer_goods_factor=-0.05, war_support_factor=0.05, stability_factor=0.10
+EKLE         ENG_banking_reforms                          KALICI  mtg_britain_ef.15              opt 0  | political_power_factor=0.05, economy_cost_factor=-0.5, trade_laws_cost_factor=-0.5, consum
+EKLE         ENG_exiled_royal_family                      KALICI  mtg_britain.44                 opt 0  | army_morale_factor=0.1, stability_factor=0.1, war_support_factor=0.05, army_morale_factor=
+EKLE         ENG_george_vi                                KALICI  mtg_britain.34                 opt 0  | 
+EKLE         ENG_guided_by_britain_raj_1                  KALICI  mtg_britain.20                 opt 0  | political_advisor_cost_factor=-0.33, trade_laws_cost_factor=-0.33, mobilization_laws_cost_
+EKLE         ENG_industrial_reforms                       KALICI  mtg_britain_ef.15              opt 1  | production_factory_max_efficiency_factor=0.05, line_change_production_efficiency_factor=0.
+EKLE         ENG_industrial_reforms_alt                   KALICI  mtg_britain_ef.15              opt 2  | production_factory_efficiency_gain_factor=0.05, industrial_capacity_factory=0.05, industri
+EKLE         ENG_king_edward_fascism                      KALICI  britain.18                     opt 1  | stability_factor=0.05, drift_defence_factor=0.5, stability_factor=0.05, drift_defence_fact
+EKLE         ETH_local_weapons_manufactories_idea         KALICI  BBA_italo_ethiopian_war_events.204 opt 0  | 
+EKLE         ETH_political_officers                       KALICI  BBA_ethiopia_balance_of_power_events.25 opt 0  | war_support_factor=0.05, army_core_defence_factor=0.05
+EKLE         ETH_survival_against_all_odds_idea           KALICI  BBA_italo_ethiopian_war_events.203 opt 0  | 
+EKLE         ETH_victor_emanuel_of_ethiopia_idea          KALICI  BBA_ethiopia_fascist_events.07 opt 0  | stability_factor=0.05, political_power_factor=-0.15
+EKLE         EUYL_defense_pact                            KALICI  perubolivia.5                  opt 0  | war_support_factor=0.03
+EKLE         EUYL_defense_pact                            KALICI  perubolivia.7                  opt 0  | war_support_factor=0.03
+EKLE         EUYL_defense_pact                            KALICI  perubolivia.8                  opt 0  | war_support_factor=0.03
+EKLE         EUYL_defense_pact                            KALICI  perubolivia.9                  opt 0  | war_support_factor=0.03
+EKLE         fascist_assault_divisions                    -       political.11                   opt 0  | stability_factor=-0.05, conscription=0.002, fascism_drift=0.05
+EKLE         FRA_artillery_program                        KALICI  u_fra.5                        opt 2  | build_cost_ic=-0.1
+EKLE         FRA_dgse                                     KALICI  u_fra.4                        opt 0  | resistance_growth=-0.2, decryption_factor=0.10
+EKLE         FRA_dgsi                                     KALICI  u_fra.4                        opt 1  | resistance_growth=-0.2, encryption_factor=0.10
+EKLE         FRA_european_protests1                       KALICI  u_fra.14                       opt 1  | consumer_goods_factor=0.10, production_speed_buildings_factor=-0.2, resistance_growth=0.30
+EKLE         FRA_fallen_france                            KALICI  qof.3                          opt 0  | stability_weekly=-0.0010, stability_factor=-0.40
+EKLE         FRA_motor_program                            KALICI  u_fra.5                        opt 1  | 
+EKLE         FRA_nuketreaty                               KALICI  u_fra.146                      opt 0  | nuclear=0.15, consumer_goods_factor=0.02
+EKLE         FRA_political_violence                       KALICI  u_fra.36                       opt 0  | 
+EKLE         FRA_prime_minister_ed                        KALICI  u_fra.38                       opt 1  | war_support_factor=0.05
+EKLE         FRA_prime_minister_gv                        KALICI  u_fra.38                       opt 2  | industrial_capacity_factory=0.05, industrial_capacity_dockyard=0.05
+EKLE         FRA_prime_minister_lb                        KALICI  u_fra.38                       opt 0  | stability_factor=0.05
+EKLE         FRA_small_weapons_program                    KALICI  u_fra.5                        opt 0  | 
+EKLE         FRA_state_catholicism                        KALICI  u_fra.2                        opt 0  | stability_factor=0.05, army_defence_factor=0.05, army_morale_factor=0.05, conscription_fac
+EKLE         FRA_state_paganism                           KALICI  u_fra.2                        opt 1  | stability_factor=-0.05, war_support_factor=0.10, army_attack_factor=0.15, drift_defence_fa
+EKLE         FRA_support_french_position                  KALICI  qof.19                         opt 0  | 
+EKLE         free_trade                                   KALICI  mtg_britain.88                 opt 0  | min_export=0.8, industrial_capacity_factory=0.15, industrial_capacity_dockyard=0.15, produ
+EKLE         GEN_personal_affair                          KALICI  sik.2                          opt 0  | ai_get_ally_desire_factor=-100, ai_call_ally_desire_factor=-100
+EKLE         GER_air_innovations_2_idea                   KALICI  germany.78                     opt 0  | cat_battlefield_support_cost_factor=-0.075, jet_technology=0.10, cat_battlefield_support_c
+EKLE         GER_align_romania                            KALICI  wuw_GER_diplomacy.111          opt 0  | fascism_drift=0.2, fascism_acceptance=85, fascism_drift=0.2, fascism_acceptance=85
+EKLE         GER_align_romania_democratic                 KALICI  wuw_GER_diplomacy.111          opt 0  | democratic_drift=0.2, democratic_acceptance=85, democratic_drift=0.2, democratic_acceptanc
+EKLE         GER_align_romania_unaligned                  KALICI  wuw_GER_diplomacy.111          opt 0  | neutrality_drift=0.2, neutrality_acceptance=85, neutrality_drift=0.2, neutrality_acceptanc
+EKLE         GER_bismarckjugend_idea                      KALICI  wuw_GER_civil_war.3            opt 0  | conscription=0.002, conscription_factor=0.05, neutrality_drift=0.02, conscription=0.002, c
+EKLE         GER_central_powers_joint_staff               -       wtt_germany.11                 opt 0  | max_planning=0.10, planning_speed=0.15
+EKLE         GER_chi_ger_trade_ns                         KALICI  wuw_GER_diplomacy.29           opt 0  | 
+EKLE         GER_defense_industry                         KALICI  germany.11152                  opt 0  | consumer_goods_factor=-0.10, conversion_cost_civ_to_mil_factor=-0.1, production_speed_bunk
+EKLE         GER_development_of_economic_relations_ns     KALICI  wuw_GER_diplomacy.111          opt 0  | 
+EKLE         GER_eiserne_front_idea                       KALICI  wuw_GER_civil_war.3            opt 1  | weekly_manpower=50, conscription_factor=0.05, democratic_drift=0.04, weekly_manpower=50, c
+EKLE         GER_expanded_luftwaffe                       KALICI  SWE.18                         opt 0  | build_cost_ic=-0.05, build_cost_ic=-0.05, build_cost_ic=-0.05, build_cost_ic=-0.05, build_
+EKLE         GER_ger_chi_trade_ns                         KALICI  wuw_GER_diplomacy.29           opt 0  | 
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.1  opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.10 opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.14 opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.15 opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.16 opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.18 opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.19 opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.2  opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.20 opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.21 opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.22 opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.24 opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.25 opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.26 opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.27 opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.3  opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.4  opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.5  opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.6  opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.7  opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_controlled_reichskommissariat     KALICI  wuw_GER_reichskommissariats.8  opt 0  | local_resources_factor=0.25, industrial_capacity_factory=0.1, production_speed_buildings_f
+EKLE         GER_german_trade_ns                          KALICI  wuw_GER_diplomacy.2            opt 0  | 
+EKLE         GER_german_trade_ns                          KALICI  wuw_GER_realpolitik.23         opt 0  | 
+EKLE         GER_german_trade_ns                          KALICI  wuw_GER_realpolitik.26         opt 0  | 
+EKLE         GER_government_general_idea                  KALICI  wuw_GER_reichskommissariats.12 opt 0  | compliance_growth=-0.15, local_resources_factor=0.5, industrial_capacity_factory=0.1, prod
+EKLE         GER_government_general_idea                  KALICI  wuw_GER_reichskommissariats.12 opt 1  | compliance_growth=-0.15, local_resources_factor=0.5, industrial_capacity_factory=0.1, prod
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.1  opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.14 opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.15 opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.16 opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.18 opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.19 opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.2  opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.20 opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.21 opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.22 opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.24 opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.25 opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.26 opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.27 opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.3  opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.4  opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.5  opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.6  opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.7  opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_local_controlled_reichskommissariat      KALICI  wuw_GER_reichskommissariats.8  opt 1  | compliance_growth=0.1, local_resources_factor=0.2, industrial_capacity_factory=0.1, produc
+EKLE         GER_mitteleuropa_customs_union_member        KALICI  wuw_GER_realpolitik.63         opt 0  | consumer_goods_factor=-0.1, min_export=0.05, consumer_goods_factor=-0.1, min_export=0.05
+EKLE         GER_paying_tributes_to_germany_idea          KALICI  wuw_GER_diplomacy.65           opt 0  | consumer_goods_factor=0.05, consumer_goods_factor=0.05
+EKLE         GER_proletarian_legion_ns                    KALICI  wuw_GER_diplomacy.75           opt 0  | send_volunteer_size=4, air_volunteer_cap=2, send_volunteer_size=4, air_volunteer_cap=2
+EKLE         GER_proletarian_legion_ns                    KALICI  wuw_GER_diplomacy.75           opt 1  | send_volunteer_size=4, air_volunteer_cap=2, send_volunteer_size=4, air_volunteer_cap=2
+EKLE         GER_proletarian_solidarity_subject_ns        KALICI  wuw_GER_diplomacy.84           opt 0  | production_speed_buildings_factor=0.15, cic_to_overlord_factor=0.1, mic_to_overlord_factor
+EKLE         GER_reichsprotectorate_idea                  KALICI  wuw_GER_reichskommissariats.13 opt 0  | compliance_growth=-0.05, local_resources_factor=0.5, industrial_capacity_factory=0.1, prod
+EKLE         GER_reichsprotectorate_idea                  KALICI  wuw_GER_reichskommissariats.13 opt 1  | compliance_growth=-0.05, local_resources_factor=0.5, industrial_capacity_factory=0.1, prod
+EKLE         GER_RHSA_idea                                KALICI  germany.9917                   opt 0  | resistance_damage_to_garrison=-0.15, root_out_resistance_effectiveness_factor=0.1, army_in
+EKLE         GER_SOV_industrial_cooperation_ns            -       wuw_GER_diplomacy.95           opt 0  | industrial_capacity_factory=0.1, production_speed_industrial_complex_factor=0.05, producti
+EKLE         GER_uncertain_future                         KALICI  wuw_GER_uncertain_future.02    opt 0  | stability_weekly=-0.005, political_power_factor=-0.25, stability_weekly=-0.005, political_
+EKLE         GER_volkskommissariat_economic_integration   KALICI  wuw_GER_diplomacy.71           opt 0  | consumer_goods_factor=-0.1, cic_to_overlord_factor=0.25, mic_to_overlord_factor=0.25, cons
+EKLE         GER_volkskommissariat_military               KALICI  wuw_GER_diplomacy.71           opt 0  | army_org_factor=0.05, army_morale_factor=0.1, max_planning_factor=0.1, army_org_factor=0.0
+EKLE         GER_western_trade_cooperation                KALICI  germany.200                    opt 0  | industry_repair_factor=0.10, production_speed_industrial_complex_factor=0.1, production_sp
+EKLE         GER_western_trade_cooperation                KALICI  germany.201                    opt 0  | industry_repair_factor=0.10, production_speed_industrial_complex_factor=0.1, production_sp
+EKLE         GRE_eee_in_government                        KALICI  bftb_greece.6                  opt 0  | stability_factor=0.05, fascism_drift=0.05, stability_factor=0.05, fascism_drift=0.05
+EKLE         HUN_payments_from_hungary_idea               -       WW_hungary.84                  opt 0  | consumer_goods_factor=-0.15
+EKLE         idea_RAJ_the_long_goodbye                    KALICI  GOE_RAJ.30                     opt 0  | autonomy_gain=2, autonomy_manpower_share=-1, cic_to_overlord_factor=-1, mic_to_overlord_fa
+EKLE         idea_VEN_defensive_posture                   -       TOA_ven_blockade.1             opt 0  | army_core_defence_factor=0.15, conscription=0.0175, mobilization_speed=0.3, training_time_
+EKLE         idea_VEN_defensive_posture                   -       TOA_ven_blockade.1             opt 1  | army_core_defence_factor=0.15, conscription=0.0175, mobilization_speed=0.3, training_time_
+EKLE         JAP_collapsing_government_idea               KALICI  SEA_japan_popup_events.3       opt 0  | stability_weekly=-0.002, political_power_gain=-0.1, stability_weekly=-0.002, political_pow
+EKLE         JAP_crumbling_military_cabinet_idea          KALICI  SEA_japan_popup_events.42      opt 0  | stability_weekly=-0.005, war_support_weekly=-0.005, political_power_gain=-0.25, command_po
+EKLE         JAP_customs_union_trade_idea                 KALICI  SEA_japan_foreign_policy.97    opt 0  | 
+EKLE         JAP_military_strike_idea                     -       SEA_japan_popup_events.17      opt 0  | military_leader_cost_factor=1.00, military_leader_cost_factor=1.00
+EKLE         JAP_pacific_customs_union_member             KALICI  SEA_japan_foreign_policy.100   opt 0  | consumer_goods_factor=-0.1, min_export=0.05, consumer_goods_factor=-0.1, min_export=0.05
+EKLE         JAP_POL_anti_soviet_pact                     KALICI  SEA_japan_foreign_policy.82    opt 0  | 
+EKLE         JAP_POL_anti_soviet_pact                     KALICI  SEA_japan_foreign_policy.83    opt 0  | 
+EKLE         JAP_supported_pro_japanese_sentiments_idea   KALICI  SEA_japan_foreign_policy.36    opt 0  | fascism_drift=0.03, fascism_drift=0.03
+EKLE         JAP_usa_jap_trade_agreement_idea             KALICI  SEA_japan_foreign_policy.93    opt 0  | 
+EKLE         JAP_usa_jap_trade_agreement_idea             KALICI  SEA_japan_foreign_policy.96    opt 0  | 
+EKLE         KMT_baihua_stage_1_idea                      KALICI  kmt.32                         opt 0  | foreign_subversive_activites=0.1, drift_defence_factor=-0.05, democratic_drift=0.03
+EKLE         KMT_baihua_stage_2_finished_effect           KALICI  kmt.34                         opt 0  | drift_defence_factor=0.1
+EKLE         KMT_baihua_stage_3_finished_effect           KALICI  kmt.35                         opt 0  | drift_defence_factor=0.2, foreign_subversive_activites=-0.05
+EKLE         KMT_baihua_stage_4_finished_effect           KALICI  kmt.36                         opt 0  | drift_defence_factor=0.5, foreign_subversive_activites=-0.3
+EKLE         KMT_baihua_stage_5_finished_effect           KALICI  kmt.37                         opt 0  | drift_defence_factor=0.85, foreign_subversive_activites=-0.8, communism_drift=0.03
+EKLE         KMT_framed_mongolia                          KALICI  kmt.26                         opt 0  | ai_get_ally_desire_factor=-10000
+EKLE         KMT_framed_mongolia                          KALICI  kmt.29                         opt 0  | ai_get_ally_desire_factor=-10000
+EKLE         KMT_framed_mongolia                          KALICI  kmt.31                         opt 0  | ai_get_ally_desire_factor=-10000
+EKLE         KMT_jinyuanquan_inflation                    KALICI  kmt.209                        opt 0  | consumer_goods_factor=0.7, industrial_capacity_factory=-0.1, army_morale_factor=-0.15, con
+EKLE         KMT_peoples_commune                          KALICI  kmt.47                         opt 0  | consumer_goods_factor=0.2, industrial_capacity_factory=-0.2, communism_drift=0.05, stabili
+EKLE         KMT_powerful_blueshirts                      KALICI  kmt.286                        opt 0  | stability_factor=-0.15, war_support_factor=0.05, political_power_factor=0.05, fascism_drif
+EKLE         KMT_qing_dream_idea                          KALICI  china_fascism.32               opt 0  | political_power_cost=0.50, stability_weekly=-0.002, war_support_weekly=-0.002, drift_defen
+EKLE         KMT_retreat_to_taiwan_idea                   KALICI  kmt.347                        opt 0  | army_attack_factor=-0.5, army_defence_factor=-0.5, army_core_attack_factor=0.75, army_core
+EKLE         KMT_student_soldiers                         KALICI  kmt.355                        opt 0  | conscription=0.04, land_reinforce_rate=0.01, political_power_cost=0.1, research_speed_fact
+EKLE         KMT_united_front                             KALICI  china.101                      opt 1  | stability_factor=0.2, political_power_factor=0.05
+EKLE         KMT_united_front                             KALICI  china.102                      opt 1  | stability_factor=0.2, political_power_factor=0.05
+EKLE         KMT_united_front                             KALICI  china.105                      opt 1  | stability_factor=0.2, political_power_factor=0.05
+EKLE         low_economic_mobilisation                    KALICI  election.2                     opt 0  | consumer_goods_expected_value=0.3, production_speed_industrial_complex_factor=0.05, produc
+EKLE         MAN_exiled_imperial_family                   KALICI  SEA_japan_popup_events.33      opt 3  | army_morale_factor=0.1, stability_factor=0.1, war_support_factor=0.10, army_morale_factor=
+EKLE         MAN_exiled_imperial_family                   KALICI  wtt_japan.32                   opt 0  | army_morale_factor=0.1, stability_factor=0.1, war_support_factor=0.10, army_morale_factor=
+EKLE         MAN_kyousakusha_uplifted                     KALICI  SEA_japan_tokko_arrest_events.8 opt 1  | production_speed_buildings_factor=0.1, consumer_goods_factor=-0.05, stability_factor=-0.05
+EKLE         MAN_militarism                               KALICI  SEA_japan_popup_events.26      opt 0  | conscription=0.01, war_support_factor=0.2, mobilization_laws_cost_factor=-0.25, justify_wa
+EKLE         MEN_true_mongol_state                        KALICI  SEA_japan_foreign_policy.21    opt 0  | conscription_factor=0.1, cavalry_attack_factor=0.1, cavalry_defence_factor=0.1, conscripti
+EKLE         meticulous_preparation_spirit                -       BBA_ethiopia_military_and_tech_events.1 opt 2  | factor=0, factor=0
+EKLE         MON_income_from_hulunbuir_idea               KALICI  SEA_border_incidents_events.6  opt 1  | consumer_goods_factor=-0.05
+EKLE         MON_income_from_hulunbuir_idea               KALICI  SEA_border_incidents_events.8  opt 0  | consumer_goods_factor=-0.05
+EKLE         PAR_dissatisfied_population                  KALICI  paraguay.1                     opt 0  | stability_factor=-0.15, political_power_factor=-0.15, industrial_capacity_factory=-0.2, pr
+EKLE         PAR_liberal_remnants_idea                    KALICI  paraguay.7                     opt 0  | democratic_drift=0.05, power_balance_weekly=-0.003, political_power_factor=-0.1, productio
+EKLE         PAR_the_native_struggle_1                    KALICI  paraguay.18                    opt 0  | conscription=0.02, conscription_factor=0.05, army_attack_factor=0.05, army_defence_factor=
+EKLE         PBC_war_of_independence_1                    -       news.342                       opt 1  | conscription=0.01, war_support_factor=0.3, army_attack_factor=0.05, army_defence_factor=0.
+EKLE         PER_german_advisors                          KALICI  persia.8                       opt 0  | armor=0.05, land_doctrine_cost_factor=-0.05
+EKLE         PRC_cultural_revolution                      KALICI  prc.7                          opt 0  | industrial_capacity_factory=-1.5, research_speed_factor=0.1, conscription_factor=-0.6, sta
+EKLE         PRC_integrated_army                          KALICI  prc.71                         opt 0  | resistance_damage_to_garrison_on_our_occupied_states=0.05, training_time_factor=-0.05
+EKLE         PRC_kmt_military_knowledge                   KALICI  prc.74                         opt 0  | training_time_factor=-0.1, land_reinforce_rate=0.02, army_speed_factor=0.05
+EKLE         PRC_military_knowledge                       KALICI  prc.74                         opt 0  | resistance_damage_to_garrison_on_our_occupied_states=0.15, out_of_supply_factor=-0.10, no_
+EKLE         PRC_secret_police                            KALICI  prc.65                         opt 0  | stability_factor=-0.1, drift_defence_factor=0.70, foreign_subversive_activites=-0.4, fasci
+EKLE         PRU_civil_war_f_idea                         -       peru.30                        opt 0  | surrender_limit=1, max_surrender_limit_offset=0.00
+EKLE         RAJ_british_naval_agreement                  -       GOE_RAJ_navy.1                 opt 0  | production_speed_dockyard_factor=0.1, production_speed_dockyard_factor=0.1
+EKLE         SAU_arab_league_member_alternate             KALICI  saudi.29                       opt 0  | political_power_gain=0.1, stability_factor=0.05, embargo_cost_factor=-0.5
+EKLE         SAU_neutrality_guarantee                     KALICI  saudi.53                       opt 0  | 
+EKLE         SAU_oil_agreement_ns                         KALICI  saudi.41                       opt 0  | trade_opinion_factor=0.1, military_industrial_organization_funds_gain=0.05, military_indus
+EKLE         SAU_poor_working_conditions                  KALICI  saudi.70                       opt 0  | consumer_goods_factor=0.15, production_speed_buildings_factor=-0.1, production_factory_eff
+EKLE         SAU_supporting_islamists                     KALICI  saudi.30                       opt 0  | stability_weekly=-0.0025, fascism_drift=0.06, neutrality_drift=0.03
+EKLE         SOV_anti_soviet_military_thinking_banned_airforce KALICI  NSB_soviet_paranoia_system_events.41 opt 0  | air_ace_generation_chance_factor=-0.25, air_mission_efficiency=-0.15, air_maximum_speed_fa
+EKLE         SOV_anti_soviet_military_thinking_banned_army KALICI  NSB_soviet_paranoia_system_events.22 opt 0  | support_tech=-0.25, unit_leader_as_advisor_cp_cost_factor=0.15, command_power_gain_mult=-0
+EKLE         SOV_anti_soviet_military_thinking_banned_navy KALICI  NSB_soviet_paranoia_system_events.32 opt 0  | unit_leader_as_advisor_cp_cost_factor=0.15, navy_leader_cost_factor=0.25, naval_coordinati
+EKLE         SOV_london_moscow_pact                       KALICI  NSB_russian_politics.5         opt 0  | send_volunteers_tension=-0.15, embargo_threshold_factor=-0.15, guarantee_tension=-0.15, pr
+EKLE         SOV_london_moscow_pact_eng                   KALICI  NSB_russian_politics.4         opt 0  | send_volunteers_tension=-0.15, embargo_threshold_factor=-0.15, guarantee_tension=-0.15, lo
+EKLE         SOV_national_academy_of_sciences_puppet      KALICI  NSB_soviet_academy_of_sciences.1 opt 0  | research_speed_factor=0.1, research_speed_factor=0.1
+EKLE         SOV_ruble_bloc_ns                            KALICI  NSB_russian_politics.16        opt 0  | consumer_goods_factor=-0.1, production_speed_industrial_complex_factor=0.1
+EKLE         SPA_awaiting_the_rebellion                   -       lar_spain.18                   opt 0  | political_power_gain=-1, political_power_gain=-1
+EKLE         SWE_army_2                                   KALICI  SWE.27                         opt 1  | resistance_damage_to_garrison=-0.1, war_support_weekly=0.005, offensive_war_stability_fact
+EKLE         SWE_army_3                                   KALICI  SWE.27                         opt 2  | surrender_limit=0.05, army_org_factor=0.05, army_morale_factor=0.05, army_defence_factor=0
+EKLE         SWE_ball_bearing_idea_food_partner           -       AAT_Sweden_ball_bearing.2      opt 0  | consumer_goods_factor=0.05, consumer_goods_factor=0.05
+EKLE         SWE_ball_bearing_idea_research_partner       -       AAT_Sweden_ball_bearing.4      opt 0  | research_speed_factor=-0.02, research_speed_factor=-0.02
+EKLE         SWE_ENG_trade                                KALICI  SWE.2                          opt 0  | consumer_goods_factor=-0.04, political_power_gain=-0.02
+EKLE         SWE_fascist_counter_revolution_0             -       AAT_Sweden_communism.1         opt 0  | fascism_drift=0.15, fascism_drift=0.15
+EKLE         SWE_GER_trade                                KALICI  SWE.1                          opt 0  | industrial_capacity_factory=0.15, consumer_goods_factor=0.04, political_power_gain=0.01
+EKLE         SWE_hedgehog_of_the_baltic                   KALICI  AAT_Sweden_flashpoints.56      opt 1  | surrender_limit=0.95, surrender_limit=0.95
+EKLE         SWE_SOV_trade                                KALICI  SWE.3                          opt 0  | consumer_goods_factor=-0.05, political_power_gain=-0.05, industrial_capacity_factory=-0.05
+EKLE         SWE_the_miracle_at_karjala                   -       AAT_Sweden.27                  opt 0  | army_org_factor=0.04, army_morale_factor=0.1, land_reinforce_rate=0.02, army_org_factor=0.
+EKLE         SWE_vin_och_sprit_ab                         KALICI  AAT_Sweden.10                  opt 1  | consumer_goods_factor=-0.03, stability_factor=0.01, consumer_goods_factor=-0.03, stability
+EKLE         tenacious_defense_spirit                     -       BBA_ethiopia_military_and_tech_events.1 opt 1  | factor=0, factor=0
+EKLE         URG_industrialize_the_economy                KALICI  uruguay.28                     opt 1  | production_speed_buildings_factor=0.2, research_speed_factor=0.05, industrial_capacity_doc
+EKLE         URG_influenced_politics                      KALICI  argentina.56                   opt 0  | fascism_drift=0.15
+EKLE         URG_political_deadlock                       KALICI  uruguay.21                     opt 0  | political_power_factor=-0.5, stability_factor=-0.25, war_support_factor=-0.25
+EKLE         URG_the_great_patriotic_war                  KALICI  argentina.60                   opt 0  | war_support_factor=0.5, weekly_manpower=850, army_attack_factor=0.1, army_defence_factor=0
+EKLE         URG_the_great_patriotic_war                  KALICI  uruguay.12                     opt 0  | war_support_factor=0.5, weekly_manpower=850, army_attack_factor=0.1, army_defence_factor=0
+EKLE         URG_violent_protests                         KALICI  uruguay.5                      opt 0  | stability_factor=-0.35, weekly_manpower=-200
+EKLE         USA_monroe_doctrine_idea                     -       wuw_GER_monroe.8               opt 0  | ai_get_ally_desire_factor=-500, ai_join_ally_desire_factor=-500, join_faction_tension=0.5
+EKLE         VEN_crippled_army                            KALICI  venezuela.22                   opt 0  | war_support_factor=-0.2, army_attack_factor=-0.1, army_defence_factor=-0.15, army_morale_f
+EKLE         winter_war_ns                                KALICI  finland.10                     opt 0  | conscription=0.03, mobilization_speed=0.85, winter_attrition_factor=-0.1, army_core_defenc
+EKLE         yem_model_colony                             KALICI  YEM.5636                       opt 0  | political_power_gain=0.20, stability_factor=0.15, war_support_factor=0.15, autonomy_gain=0
+EKLE         yem_secret_deals                             KALICI  YEM.5604                       opt 0  | 
+SIL          AFG_hellmand_altered_no_treaty               KALICI  AFG_industrial_events.35       opt 0  | stability_factor=0.1, consumer_goods_factor=-0.15
+SIL          aioc                                         -       persia.4                       opt 0  | industry=0.15, synth_resources=0.05, max_fuel_factor=0.05, factor=10, industry=0.15, facto
+SIL          ARG_juan_domingo_peron_country_idea          KALICI  argentina.rework.52            opt 0  | political_power_gain=0.05, industrial_capacity_factory=0.03
+SIL          ARG_reduce_public_expenses                   KALICI  argentina.55                   opt 0  | consumer_goods_factor=-0.05
+SIL          BEL_congo_uranium_mines                      KALICI  belgium.59                     opt 0  | production_speed_nuclear_reactor_factor=0.1, nuclear_production_factor=0.1, nuclear=0.05
+SIL          BEL_leopold_iii_idea                         KALICI  germany_habsburg.21            opt 0  | stability_factor=0.04
+SIL          CEA_league_of_central_american_dictators     KALICI  hon.15                         opt 0  | drift_defence_factor=0.1, political_power_gain=0.05
+SIL          CEA_league_of_central_american_dictators     KALICI  hon.15                         opt 1  | drift_defence_factor=0.1, political_power_gain=0.05
+SIL          COG_harsh_reform_and_labour_problems         KALICI  congo_tour.13                  opt 0  | stability_factor=-0.1, monthly_population=-0.5, production_factory_efficiency_gain_factor=
+SIL          COG_leopold_iii_idea                         KALICI  congo_dem.17                   opt 0  | political_power_gain=0.30, stability_factor=0.05, mic_to_overlord_factor=-1.00
+SIL          COG_leopold_iii_idea                         KALICI  congo_dem.6                    opt 1  | political_power_gain=0.30, stability_factor=0.05, mic_to_overlord_factor=-1.00
+SIL          COG_leopold_iii_idea                         KALICI  congo_dem.7                    opt 1  | political_power_gain=0.30, stability_factor=0.05, mic_to_overlord_factor=-1.00
+SIL          COG_leopold_iii_idea                         KALICI  congo_tour.13                  opt 0  | political_power_gain=0.30, stability_factor=0.05, mic_to_overlord_factor=-1.00
+SIL          COL_gaitan                                   KALICI  colombia.42                    opt 0  | stability_factor=0.1
+SIL          COL_oposicion                                -       colombia.25                    opt 0  | political_power_cost=0.15, party_popularity_stability_factor=-0.15, war_support_factor=0.1
+SIL          COL_oposicion                                -       colombia.27                    opt 0  | political_power_cost=0.15, party_popularity_stability_factor=-0.15, war_support_factor=0.1
+SIL          COL_oposicion                                -       colombia.43                    opt 0  | political_power_cost=0.15, party_popularity_stability_factor=-0.15, war_support_factor=0.1
+SIL          COL_oposicion                                -       colombia.43                    opt 1  | political_power_cost=0.15, party_popularity_stability_factor=-0.15, war_support_factor=0.1
+SIL          COL_politicised_army                         KALICI  colombia.26                    opt 0  | command_power_gain_mult=-0.25, planning_speed=-0.2, army_morale_factor=0.1
+SIL          comintern_influence                          KALICI  soviet.100                     opt 0  | communism_drift=0.05, communism_drift=0.05
+SIL          communist_revolutionaries                    KALICI  political.25                   opt 0  | stability_factor=-0.1
+SIL          CYP_palmerokratia                            -       cyprus.5                       opt 0  | political_power_factor=0.1, political_advisor_cost_factor=0.1, stability_factor=0.05, drif
+SIL          CYP_turkish_minority                         -       cyprus.6                       opt 0  | political_power_cost=0.1, stability_factor=-0.03
+SIL          democratic_revolutionaries                   KALICI  political.26                   opt 0  | stability_factor=-0.1
+SIL          ECU_alberto_enriquez_gallo_idea              ?       ecu.1                          opt 0  | (tanim bulunamadi)
+SIL          ECU_united_fruit_company                     -       ecu.22                         opt 0  | industry=0.1, local_building_slots_factor=0.05, local_resources_factor=0.1, production_spe
+SIL          ENG_george_vi                                KALICI  mtg_britain.43                 opt 0  | 
+SIL          england_german_friendship                    KALICI  germany.9925                   opt 1  | fascism_acceptance=100, democratic_acceptance=100
+SIL          ETH_victor_emanuel_of_ethiopia_idea          KALICI  BBA_ethiopia_fascist_events.21 opt 0  | stability_factor=0.05, political_power_factor=-0.15
+SIL          ETH_victor_emanuel_of_ethiopia_idea_bad      KALICI  BBA_ethiopia_fascist_events.22 opt 0  | political_power_factor=-0.15
+SIL          fascist_revolutionaries                      KALICI  political.24                   opt 0  | stability_factor=-0.1
+SIL          FRA_disjointed_government                    KALICI  france.16                      opt 0  | political_power_cost=0.6, stability_factor=-0.10, surrender_limit=-0.5, political_advisor_
+SIL          FRA_fallen_france                            KALICI  qof.4                          opt 1  | stability_weekly=-0.0010, stability_factor=-0.40
+SIL          FRA_fallen_france                            KALICI  qof.4                          opt 2  | stability_weekly=-0.0010, stability_factor=-0.40
+SIL          FRA_fallen_france                            KALICI  qof.4                          opt 3  | stability_weekly=-0.0010, stability_factor=-0.40
+SIL          FRA_kings_tour_de_France                     KALICI  qof.3                          opt 0  | stability_weekly=0.05, neutrality_drift=0.30
+SIL          FRA_no_moderator_nuke                        KALICI  u_fra.150                      opt 0  | nuclear=-0.4
+SIL          FRA_protected_by_the_maginot_line            KALICI  france.16                      opt 0  | max_planning=0.25, planning_speed=-0.25, max_planning=0.25, planning_speed=-0.25
+SIL          FRA_victors_of_wwi                           KALICI  france.16                      opt 0  | conscription=-0.003, war_support_factor=-0.05, land_doctrine_cost_factor=0.5, land_mastery
+SIL          GER_bismarckjugend_idea                      KALICI  wuw_GER_civil_war.4            opt 0  | conscription=0.002, conscription_factor=0.05, neutrality_drift=0.02, conscription=0.002, c
+SIL          GER_chancellor_Adolf_hitler                  -       germany.9933                   opt 1  | political_power_gain=0.25, war_support_factor=0.05
+SIL          GER_eiserne_front_idea                       KALICI  wuw_GER_civil_war.4            opt 0  | weekly_manpower=50, conscription_factor=0.05, democratic_drift=0.04, weekly_manpower=50, c
+SIL          GER_radical_laws                             -       germany.9933                   opt 1  | research_speed_factor=-0.02, industrial_capacity_factory=-0.02, monthly_population=-0.1
+SIL          german_advisors                              KALICI  china.2                        opt 0  | land_doctrine_cost_factor=-0.10, land_doctrine_cost_factor=-0.10
+SIL          GRE_eee_in_government                        KALICI  bftb_greece.207                opt 0  | stability_factor=0.05, fascism_drift=0.05, stability_factor=0.05, fascism_drift=0.05
+SIL          GRE_eee_in_government                        KALICI  bftb_greece.207                opt 1  | stability_factor=0.05, fascism_drift=0.05, stability_factor=0.05, fascism_drift=0.05
+SIL          GRE_george_ii                                KALICI  bftb_greece.217                opt 1  | stability_factor=-0.05, neutrality_drift=0.01, stability_factor=-0.05, neutrality_drift=0.
+SIL          GRE_george_ii                                KALICI  bftb_greece.50                 opt 0  | stability_factor=-0.05, neutrality_drift=0.01, stability_factor=-0.05, neutrality_drift=0.
+SIL          great_depression                             KALICI  usa.14                         opt 0  | political_power_cost=1.7, consumer_goods_factor=0.60, conscription_factor=-0.5, join_facti
+SIL          great_depression                             KALICI  usa.24                         opt 0  | political_power_cost=1.7, consumer_goods_factor=0.60, conscription_factor=-0.5, join_facti
+SIL          HOL_wilhelmina                               KALICI  mtg_britain_ef.28              opt 0  | 
+SIL          HUN_bled_agreement_wuw                       -       DOD_hungary.31                 opt 0  | justify_war_goal_time=0.15, war_support_factor=0.05
+SIL          HUN_gombos_trade_treaty                      -       wuw_GER_diplomacy.56           opt 0  | political_power_factor=-0.15, consumer_goods_factor=-0.1, production_speed_buildings_facto
+SIL          HUN_gyula_gombos_de_jakfa                    ?       WW_hungary.102                 opt 0  | (tanim bulunamadi)
+SIL          HUN_hungarian_national_defense_association   -       WW_hungary.3                   opt 1  | conscription_factor=0.1, war_support_factor=0.05, fascism_drift=0.01
+SIL          HUN_more_power_to_the_regent_idea            -       GER_operation_panzerfaust_events.03 opt 0  | political_power_factor=0.15, war_support_factor=0.05, stability_factor=0.05, conscription=
+SIL          HUN_more_power_to_the_regent_idea            -       GER_operation_panzerfaust_events.10 opt 0  | political_power_factor=0.15, war_support_factor=0.05, stability_factor=0.05, conscription=
+SIL          HUN_power_to_the_regent_idea                 -       GER_operation_panzerfaust_events.03 opt 0  | political_power_factor=0.1, conscription=0.01
+SIL          HUN_power_to_the_regent_idea                 -       GER_operation_panzerfaust_events.10 opt 0  | political_power_factor=0.1, conscription=0.01
+SIL          HUN_treaty_of_triannon                       -       DOD_hungary.31                 opt 0  | conscription=-0.005, production_speed_arms_factory_factor=-0.5
+SIL          HUN_treaty_of_triannon                       -       DOD_hungary.42                 opt 0  | conscription=-0.005, production_speed_arms_factory_factor=-0.5
+SIL          HUN_treaty_of_triannon_aat                   -       DOD_hungary.148                opt 1  | conscription=-0.005, production_speed_arms_factory_factor=-0.5
+SIL          HUN_treaty_of_triannon_aat                   -       DOD_hungary.31                 opt 0  | conscription=-0.005, production_speed_arms_factory_factor=-0.5
+SIL          HUN_treaty_of_triannon_aat                   -       DOD_hungary.42                 opt 0  | conscription=-0.005, production_speed_arms_factory_factor=-0.5
+SIL          HUN_treaty_of_triannon_aat_wuw               -       DOD_hungary.148                opt 1  | conscription=-0.005, production_speed_arms_factory_factor=-0.5, industrial_capacity_factor
+SIL          HUN_treaty_of_triannon_aat_wuw               -       DOD_hungary.31                 opt 0  | conscription=-0.005, production_speed_arms_factory_factor=-0.5, industrial_capacity_factor
+SIL          HUN_treaty_of_triannon_aat_wuw_no_air_debuff -       DOD_hungary.148                opt 1  | conscription=-0.005, production_speed_arms_factory_factor=-0.5, industrial_capacity_factor
+SIL          HUN_treaty_of_triannon_aat_wuw_no_air_debuff -       DOD_hungary.31                 opt 0  | conscription=-0.005, production_speed_arms_factory_factor=-0.5, industrial_capacity_factor
+SIL          HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff -       DOD_hungary.148                opt 1  | conscription=-0.005, production_speed_arms_factory_factor=-0.5, industrial_capacity_factor
+SIL          HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff -       DOD_hungary.31                 opt 0  | conscription=-0.005, production_speed_arms_factory_factor=-0.5, industrial_capacity_factor
+SIL          HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff -       DOD_hungary.148                opt 1  | conscription=-0.005, production_speed_arms_factory_factor=-0.5, industrial_capacity_factor
+SIL          HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff -       DOD_hungary.31                 opt 0  | conscription=-0.005, production_speed_arms_factory_factor=-0.5, industrial_capacity_factor
+SIL          HUN_treaty_of_triannon_wuw                   -       DOD_hungary.148                opt 1  | conscription=-0.005, production_speed_arms_factory_factor=-0.5, industrial_capacity_factor
+SIL          HUN_treaty_of_triannon_wuw                   -       DOD_hungary.31                 opt 0  | conscription=-0.005, production_speed_arms_factory_factor=-0.5, industrial_capacity_factor
+SIL          HUN_treaty_of_triannon_wuw_no_air_debuff     -       DOD_hungary.148                opt 1  | conscription=-0.005, production_speed_arms_factory_factor=-0.5, industrial_capacity_factor
+SIL          HUN_treaty_of_triannon_wuw_no_air_debuff     -       DOD_hungary.31                 opt 0  | conscription=-0.005, production_speed_arms_factory_factor=-0.5, industrial_capacity_factor
+SIL          HUN_treaty_of_triannon_wuw_no_air_or_army_debuff -       DOD_hungary.148                opt 1  | conscription=-0.005, production_speed_arms_factory_factor=-0.5, industrial_capacity_factor
+SIL          HUN_treaty_of_triannon_wuw_no_air_or_army_debuff -       DOD_hungary.31                 opt 0  | conscription=-0.005, production_speed_arms_factory_factor=-0.5, industrial_capacity_factor
+SIL          HUN_treaty_of_triannon_wuw_no_army_exp_debuff -       DOD_hungary.148                opt 1  | conscription=-0.005, production_speed_arms_factory_factor=-0.5, industrial_capacity_factor
+SIL          HUN_treaty_of_triannon_wuw_no_army_exp_debuff -       DOD_hungary.31                 opt 0  | conscription=-0.005, production_speed_arms_factory_factor=-0.5, industrial_capacity_factor
+SIL          HUN_war_preparation                          -       DOD_hungary.70                 opt 0  | justify_war_goal_time=-0.5, planning_speed=0.2, generate_wargoal_tension=-0.5
+SIL          JAP_national_defense_brotherhood_idea        KALICI  SEA_japan_popup_events.2       opt 0  | consumer_goods_factor=-0.1, production_speed_buildings_factor=0.05, stability_factor=-0.1,
+SIL          JAP_POL_anti_soviet_pact                     KALICI  SEA_japan_foreign_policy.86    opt 1  | 
+SIL          kmt_defend_the_treasures                     KALICI  kmt.204                        opt 0  | army_morale_factor=0.3, stability_factor=0.1
+SIL          KMT_great_leap_famine_idea                   KALICI  kmt.46                         opt 0  | conscription_factor=-0.95, stability_factor=-0.3, industrial_capacity_factory=-0.35
+SIL          KMT_propaganda                               KALICI  kmt.6                          opt 0  | stability_factor=0.05, war_support_factor=0.05, conscription=0.03, army_morale_factor=0.1,
+SIL          korechika_anami                              ?       SEA_japan_popup_events.43      opt 0  | (tanim bulunamadi)
+SIL          MAN_kwantung_veto                            KALICI  SEA_japan_popup_events.26      opt 0  | political_advisor_cost_factor=0.25, trade_laws_cost_factor=0.25, mobilization_laws_cost_fa
+SIL          MAN_the_kangde_emperor                       KALICI  tsr_manchukuo.1                opt 2  | political_power_factor=0.05, ai_call_ally_desire_factor=-40, ai_join_ally_desire_factor=-3
+SIL          neutrality_idea                              KALICI  political.27                   opt 0  | join_faction_tension=1.00, send_volunteers_tension=0.20, guarantee_tension=1.0, embargo_th
+SIL          PER_hellmand_altered_no_treaty               KALICI  AFG_industrial_events.36       opt 0  | stability_factor=-0.1, consumer_goods_factor=0.15
+SIL          PRC_cultural_revolution                      KALICI  prc.13                         opt 0  | industrial_capacity_factory=-1.5, research_speed_factor=0.1, conscription_factor=-0.6, sta
+SIL          PRC_cultural_revolution                      KALICI  prc.46                         opt 0  | industrial_capacity_factory=-1.5, research_speed_factor=0.1, conscription_factor=-0.6, sta
+SIL          PRC_influence                                KALICI  prc.92                         opt 0  | communism_drift=0.1, conscription_factor=-0.15
+SIL          PRC_power_struggles                          KALICI  prc_border_operations.10       opt 0  | political_advisor_cost_factor=0.25, trade_laws_cost_factor=0.25, mobilization_laws_cost_fa
+SIL          PRC_red_army_weakened                        KALICI  prc_border_operations.10       opt 0  | army_org_regain=-0.1, training_time_factor=0.2, land_reinforce_rate=-0.01, army_org_regain
+SIL          race_for_the_bomb                            KALICI  generic.10                     opt 0  | production_speed_nuclear_reactor_factor=0.15, specialization_nuclear_speed_factor=0.05, pr
+SIL          race_for_the_bomb                            KALICI  generic.8                      opt 0  | production_speed_nuclear_reactor_factor=0.15, specialization_nuclear_speed_factor=0.05, pr
+SIL          race_for_the_bomb                            KALICI  generic.9                      opt 0  | production_speed_nuclear_reactor_factor=0.15, specialization_nuclear_speed_factor=0.05, pr
+SIL          ROM_war_preparation                          KALICI  DOD_hungary.57                 opt 0  | army_defence_factor=0.05, army_defence_factor=0.1
+SIL          SAU_king_abdulaziz_sick_ns                   KALICI  saudi.28                       opt 0  | political_power_factor=-0.15, stability_factor=-0.05, surrender_limit=0.1
+SIL          SPA_recovering_from_civil_war                -       WW_hungary.51                  opt 0  | ai_get_ally_desire_factor=-300, ai_join_ally_desire_factor=-300, join_faction_tension=0.5,
+SIL          SPA_recovering_from_civil_war_2              -       WW_hungary.51                  opt 0  | ai_get_ally_desire_factor=-200, ai_join_ally_desire_factor=-200, join_faction_tension=0.5,
+SIL          SPA_recovering_from_civil_war_3              -       WW_hungary.51                  opt 0  | industrial_capacity_factory=-0.07, industrial_capacity_dockyard=-0.07, production_speed_bu
+SIL          SWE_gustaf_v_idea                            KALICI  AAT_Sweden_communism.6         opt 0  | 
+SIL          TUR_kemalist_army_officers_decreased_power_disloyal KALICI  bftb_turkey.170                opt 0  | stability_factor=-0.05, max_planning=-0.05, experience_gain_army_factor=-0.05, stability_f
+SIL          TUR_kemalist_army_officers_extended_power_disloyal KALICI  bftb_turkey.170                opt 0  | stability_factor=-0.1, max_planning=-0.05, planning_speed=-0.1, experience_gain_army_facto
+SIL          TUR_kemalist_army_officers_limited_power_disloyal KALICI  bftb_turkey.170                opt 0  | stability_factor=-0.07, max_planning=-0.05, planning_speed=-0.05, experience_gain_army_fac
+SIL          TUR_kemalist_army_officers_minimal_power_disloyal KALICI  bftb_turkey.170                opt 0  | foreign_subversive_activites=0.15, foreign_subversive_activites=0.15
+SIL          TUR_kemalist_army_officers_powerful_disloyal KALICI  bftb_turkey.170                opt 0  | stability_factor=-0.15, max_planning=-0.05, planning_speed=-0.15, army_morale_factor=-0.05
+SIL          URG_welfare_state                            KALICI  uruguay.29                     opt 3  | stability_factor=0.15, war_support_factor=0.1, monthly_population=0.25, consumer_goods_fac
+SIL          USA_corruption_idea3                         KALICI  ef_usa.3                       opt 0  | political_advisor_cost_factor=0.25, army_chief_cost_factor=0.25, navy_chief_cost_factor=0.
+SIL          USA_growing_cartel_pressure                  KALICI  ef_usa.4                       opt 0  | decryption_factor=-0.1, encryption_factor=-0.1, root_out_resistance_effectiveness_factor=-
+SIL          USA_monroe_doctrine_idea                     -       wuw_GER_monroe_news.1          opt 1  | ai_get_ally_desire_factor=-500, ai_join_ally_desire_factor=-500, join_faction_tension=0.5
+SIL          USA_war_with_the_cartels                     KALICI  ef_usa.5                       opt 0  | decryption_factor=-0.25, encryption_factor=-0.25, intelligence_agency_defense=-0.75, root_
+SIL          VEN_rafael_simon_urbina_idea                 ?       venezuela.19                   opt 0  | (tanim bulunamadi)
+SIL          vittorio_emanuele                            KALICI  u_fra.28                       opt 0  | stability_factor=0.05, stability_factor=0.05
+SIL          vittorio_emanuele                            KALICI  wtt_germany.11                 opt 0  | stability_factor=0.05, stability_factor=0.05
+SURELI(100g) BEL_colony_payments                          KALICI  belgium.45                     opt 0  | consumer_goods_factor=0.1
+SURELI(100g) BEL_colony_payments_2                        KALICI  belgium.45                     opt 0  | consumer_goods_factor=-0.1, industrial_factory_donations=2
+SURELI(100g) BEL_supports_integration                     KALICI  belgium.49                     opt 0  | 
+SURELI(100g) SAU_high_morale_ns                           KALICI  saudi.13                       opt 0  | army_core_attack_factor=0.05, army_morale_factor=0.05, army_org_regain=0.1
+SURELI(100g) SAU_rekate_mecca_ns                          KALICI  saudi.12                       opt 0  | army_attack_factor=0.05, army_attack_speed_factor=0.05, army_defence_factor=0.05, org_loss
+SURELI(1095g) GER_the_great_red_menace                     KALICI  wtt_germany.24                 opt 0  | communism_drift=-0.02, democratic_drift=0.02, communism_drift=-0.02, democratic_drift=0.02
+SURELI(1095g) neutrality_influence_weak                    KALICI  germany.11147                  opt 0  | neutrality_drift=0.1, neutrality_acceptance=35, neutrality_drift=0.1, neutrality_acceptanc
+SURELI(1095g) neutrality_influence_weak                    KALICI  germany.11148                  opt 0  | neutrality_drift=0.1, neutrality_acceptance=35, neutrality_drift=0.1, neutrality_acceptanc
+SURELI(1095g) SOV_soviet_advisors_spr                      KALICI  NSB_soviet_foreign_politics_events.20 opt 0  | experience_gain_army=0.1, communism_drift=0.05, experience_gain_army=0.1, communism_drift=
+SURELI(1095g) SOV_war_measures_allies                      KALICI  NSB_soviet_foreign_politics_events.11 opt 0  | conscription_factor=0.15, max_dig_in_factor=0.1, training_time_factor=0.1, conscription_fa
+SURELI(120g) ROM_king_carol_ii_factory_penalty            KALICI  DOD_romania.86                 opt 0  | industrial_capacity_factory=-0.25, industrial_capacity_factory=-0.25
+SURELI(120g) SWE_save_norway                              -       AAT_Sweden.17                  opt 0  | breakthrough_factor=0.10, army_attack_factor=0.10, army_speed_factor=0.2, breakthrough_fac
+SURELI(1460g) SAU_very_low_popular_support                 KALICI  saudi.30                       opt 1  | stability_factor=-0.25, war_support_factor=-0.25
+SURELI(150g) ENG_support_for_the_king_idea                KALICI  mtg_britain.2                  opt 0  | stability_weekly=0.01, neutrality_drift=0.1, stability_weekly=0.01, neutrality_drift=0.1
+SURELI(180g) SAU_drought_crisis                           KALICI  saudi.57                       opt 0  | political_power_cost=0.1, consumer_goods_factor=0.1
+SURELI(200g) FRA_french_payment_Louisiana                 KALICI  qof.181                        opt 0  | consumer_goods_factor=0.15
+SURELI(200g) FRA_payment_for_Louisiana                    KALICI  qof.181                        opt 0  | consumer_goods_factor=0.15
+SURELI(200g) FRA_recovery_civil_war                       KALICI  qof.11                         opt 0  | consumer_goods_factor=0.10
+SURELI(300g) FRA_no_moderator_nuke                        KALICI  u_fra.155                      opt 0  | nuclear=-0.4
+SURELI(30g)  GER_martial_law_factories_ns                 KALICI  germany.1106                   opt 1  | industrial_capacity_factory=-0.05, production_factory_efficiency_gain_factor=-0.05
+SURELI(30g)  strikes_1                                    KALICI  mtg_usa_civil_war_democrats.14 opt 0  | consumer_goods_factor=0.4, local_resources_factor=-0.2, industrial_capacity_factory=-0.2, 
+SURELI(30g)  SWE_tac_investment                           KALICI  SWE.10                         opt 0  | consumer_goods_factor=0.08
+SURELI(30g)  SWE_tac_investment                           KALICI  SWE.11                         opt 0  | consumer_goods_factor=0.08
+SURELI(30g)  SWE_tac_investment                           KALICI  SWE.12                         opt 0  | consumer_goods_factor=0.08
+SURELI(30g)  SWE_tac_investment                           KALICI  SWE.13                         opt 0  | consumer_goods_factor=0.08
+SURELI(30g)  SWE_tac_investment                           KALICI  SWE.14                         opt 0  | consumer_goods_factor=0.08
+SURELI(30g)  SWE_tac_investment                           KALICI  SWE.15                         opt 0  | consumer_goods_factor=0.08
+SURELI(30g)  SWE_tac_investment                           KALICI  SWE.16                         opt 0  | consumer_goods_factor=0.08
+SURELI(30g)  SWE_tac_investment                           KALICI  SWE.17                         opt 0  | consumer_goods_factor=0.08
+SURELI(30g)  SWE_tac_investment                           KALICI  SWE.18                         opt 0  | consumer_goods_factor=0.08
+SURELI(30g)  SWE_tac_investment                           KALICI  SWE.19                         opt 0  | consumer_goods_factor=0.08
+SURELI(30g)  SWE_tac_investment                           KALICI  SWE.6                          opt 0  | consumer_goods_factor=0.08
+SURELI(30g)  SWE_tac_investment                           KALICI  SWE.6                          opt 1  | consumer_goods_factor=0.08
+SURELI(30g)  SWE_tac_investment                           KALICI  SWE.7                          opt 0  | consumer_goods_factor=0.08
+SURELI(30g)  SWE_tac_investment                           KALICI  SWE.8                          opt 0  | consumer_goods_factor=0.08
+SURELI(30g)  SWE_tac_investment                           KALICI  SWE.8                          opt 1  | consumer_goods_factor=0.08
+SURELI(30g)  SWE_tac_investment                           KALICI  SWE.9                          opt 0  | consumer_goods_factor=0.08
+SURELI(30g)  USA_state_funds_refused                      KALICI  mtg_usa_civil_war_fascists.11  opt 0  | consumer_goods_factor=0.10, consumer_goods_factor=0.10
+SURELI(31g)  FRA_14_july_prep0                            KALICI  u_fra.165                      opt 1  | consumer_goods_factor=0.03, army_intel_to_others=0.1
+SURELI(31g)  FRA_14_july_prep0                            KALICI  u_fra.165                      opt 3  | consumer_goods_factor=0.03, army_intel_to_others=0.1
+SURELI(31g)  FRA_14_july_prep1                            KALICI  u_fra.165                      opt 2  | consumer_goods_factor=0.06, army_intel_to_others=0.3
+SURELI(360g) race_for_the_bomb_outclassed                 KALICI  generic.9                      opt 0  | production_speed_nuclear_reactor_factor=0.2, political_power_factor=-0.5, specialization_n
+SURELI(365g) AFG_aid_king_zahir_cw                        -       AFG_political_events.95        opt 0  | send_volunteer_size=3, send_volunteer_divisions_required=-1, lend_lease_tension=-0.30, sen
+SURELI(365g) AFG_communism_influence                      KALICI  AFG_industrial_events.21       opt 0  | communism_drift=0.02, communism_acceptance=25
+SURELI(365g) AFG_democratic_influence                     KALICI  AFG_industrial_events.21       opt 0  | democratic_drift=0.02, democratic_acceptance=25
+SURELI(365g) AFG_fascism_influence                        KALICI  AFG_industrial_events.21       opt 0  | fascism_drift=0.02, fascism_acceptance=25
+SURELI(365g) ENG_confiscated_royal_wealth                 KALICI  mtg_britain.43                 opt 0  | production_speed_industrial_complex_factor=0.20, production_speed_arms_factory_factor=0.20
+SURELI(365g) ENG_imperial_conference_defense_dominion     KALICI  mtg_britain.84                 opt 0  | industrial_capacity_factory=0.1, industrial_capacity_dockyard=0.1, industrial_capacity_fac
+SURELI(365g) ENG_imperial_conference_economy_dominion     KALICI  mtg_britain.92                 opt 0  | production_speed_industrial_complex_factor=0.1, production_speed_arms_factory_factor=0.1, 
+SURELI(365g) ENG_mutual_economic_pact_idea                KALICI  mtg_britain_ef.10              opt 0  | consumer_goods_factor=-0.07, production_speed_buildings_factor=0.03, industrial_capacity_f
+SURELI(365g) ENG_mutual_economic_pact_idea                KALICI  mtg_britain_ef.9               opt 0  | consumer_goods_factor=-0.07, production_speed_buildings_factor=0.03, industrial_capacity_f
+SURELI(365g) ENG_restoring_public_order                   KALICI  mtg_britain.35                 opt 0  | stability_weekly=0.01, stability_weekly=0.01
+SURELI(365g) ENG_standing_in_silence                      KALICI  mtg_britain_ef.49              opt 0  | army_speed_factor=0.05, production_speed_arms_factory_factor=0.10, industrial_capacity_fac
+SURELI(365g) GER_soviet_military_exercises                KALICI  wtt_germany.19                 opt 0  | training_time_army_factor=-0.2, industrial_capacity_factory=0.10, training_time_army_facto
+SURELI(365g) GER_soviet_protect_our_sphere                KALICI  wtt_germany.20                 opt 0  | production_speed_arms_factory_factor=0.2, industrial_capacity_factory=0.10, production_spe
+SURELI(365g) SAU_economic_crisis                          KALICI  saudi.14                       opt 0  | consumer_goods_factor=0.2, production_speed_buildings_factor=-0.05, industrial_capacity_fa
+SURELI(365g) SAU_economic_crisis                          KALICI  saudi.14                       opt 1  | consumer_goods_factor=0.2, production_speed_buildings_factor=-0.05, industrial_capacity_fa
+SURELI(365g) SOV_changed_production_methods               KALICI  NSB_soviet_great_patriotic_war.04 opt 0  | line_change_production_efficiency_factor=0.05, production_lack_of_resource_penalty_factor=
+SURELI(365g) SOV_soviet_japanese_anti_usa_pact            KALICI  NSB_soviet_foreign_politics_events.268 opt 0  | 
+SURELI(365g) SOV_workers_morale_boosted                   KALICI  NSB_soviet_great_patriotic_war.05 opt 0  | production_factory_max_efficiency_factor=0.1, industrial_capacity_factory=0.05, production
+SURELI(365g) SPR_seized_spanish_gold_reserves             -       lar_spain.53                   opt 0  | consumer_goods_factor=-0.15, consumer_goods_factor=-0.15
+SURELI(365g) SPR_seized_spanish_gold_reserves_spain       -       lar_spain.55                   opt 0  | consumer_goods_factor=0.20, consumer_goods_factor=0.20
+SURELI(365g) SWE_aland_agreement_fin                      -       AAT_Sweden_flashpoints.82      opt 0  | production_speed_buildings_factor=0.15, production_speed_buildings_factor=0.15
+SURELI(365g) SWE_aland_agreement_swe                      -       AAT_Sweden_flashpoints.81      opt 0  | production_speed_buildings_factor=-0.15, production_speed_buildings_factor=-0.15
+SURELI(365g) SWE_confiscated_royal_wealth                 KALICI  AAT_Sweden_communism.6         opt 0  | production_speed_industrial_complex_factor=0.20, production_speed_arms_factory_factor=0.20
+SURELI(50g)  BEL_nationalist_underground                  KALICI  belgium.12                     opt 0  | intel_network_gain_factor=-0.05, stability_factor=-0.03, fascism_drift=-0.02, weekly_manpo
+SURELI(60g)  BEL_maginot_line_construction_fr             KALICI  belgium.26                     opt 0  | consumer_goods_factor=0.05
+SURELI(60g)  GER_council_strike_ns                        KALICI  germany.1103                   opt 1  | political_power_gain=0.1, production_speed_industrial_complex_factor=-0.05, production_spe
+SURELI(60g)  GER_council_tax_exemption_ns                 KALICI  germany.1103                   opt 0  | political_power_gain=-0.1, industrial_capacity_factory=0.05
+SURELI(60g)  GER_public_outrage_ns                        KALICI  germany.1104                   opt 1  | political_power_gain=-0.15
+SURELI(730g) AFG_aid_fascists_cw                          -       AFG_political_events.54        opt 0  | send_volunteer_size=3, send_volunteer_divisions_required=-1, lend_lease_tension=-0.30
+SURELI(730g) AFG_aid_rebels_cw                            -       AFG_political_events.156       opt 0  | send_volunteer_size=2, send_volunteer_divisions_required=-1, lend_lease_tension=-0.75, sen
+SURELI(730g) AFG_aid_rebels_cw                            -       AFG_political_events.157       opt 0  | send_volunteer_size=2, send_volunteer_divisions_required=-1, lend_lease_tension=-0.75, sen
+SURELI(730g) communism_defeated                           KALICI  usa.24                         opt 0  | stability_factor=0.1
+SURELI(730g) democratic_opposition_voicing_protests       -       political.16                   opt 1  | political_power_factor=-0.2, democratic_drift=0.05
+SURELI(730g) ETH_aid_ethiopian_communists                 -       BBA_ethiopia_communist_events.01 opt 0  | send_volunteer_size=3, send_volunteer_divisions_required=-1, lend_lease_tension=-0.30
+SURELI(730g) fascism_defeated                             KALICI  usa.14                         opt 0  | stability_factor=0.1
+SURELI(730g) SPA_spanish_civil_war_commitments            -       lar_spain.22                   opt 0  | send_volunteer_size=3, send_volunteer_divisions_required=-1, lend_lease_tension=-0.30, sen
+SURELI(730g) SPR_deal_with_the_devil                      -       lar_spain.75                   opt 0  | 
+SURELI(730g) SPR_equipment_shipments                      -       lar_spain.64                   opt 0  | lend_lease_tension=-0.5, request_lease_tension=-0.5, lend_lease_tension=-0.5, request_leas
+SURELI(730g) SPR_equipment_shipments                      -       lar_spain.68                   opt 0  | lend_lease_tension=-0.5, request_lease_tension=-0.5, lend_lease_tension=-0.5, request_leas
+SURELI(800g) SOV_soviet_german_trade_agreement            KALICI  NSB_soviet_soviet_german_trade_agreement.1 opt 0  | consumer_goods_factor=-0.10, country_resource_steel=20, country_resource_oil=30, country_r
+SURELI(80g)  ENG_closed_borders                           KALICI  mtg_britain_ef.35              opt 0  | monthly_population=-0.5, consumer_goods_factor=0.1, mobilization_speed=-0.30, stability_we
+SURELI(90g)  GER_resource_hoarding_crisis_ns              KALICI  germany.1105                   opt 0  | consumer_goods_factor=0.1
+SURELI(90g)  GER_ss_factory_rerouted                      KALICI  ss_recruitment_event.22        opt 0  | civilian_factory_use=5, civilian_factory_use=5
+SURELI(90g)  JAP_military_purges                          KALICI  wtt_japan.108                  opt 0  | neutrality_drift=0.3, neutrality_drift=0.3
+SURELI(90g)  PER_financial_support_for_clergy             KALICI  persia_clergy.3                opt 0  | civilian_factory_use=1, consumer_goods_factor=0.1
+SURELI(90g)  ROM_king_carol_ii_consumer_penalty           KALICI  DOD_romania.81                 opt 0  | consumer_goods_factor=0.4, consumer_goods_factor=0.4
+SURELI(90g)  ROM_king_carol_ii_consumer_penalty           KALICI  DOD_romania.83                 opt 0  | consumer_goods_factor=0.4, consumer_goods_factor=0.4
+SURELI(90g)  ROM_king_carol_ii_consumer_penalty           KALICI  DOD_romania.84                 opt 0  | consumer_goods_factor=0.4, consumer_goods_factor=0.4
+SURELI(90g)  ROM_king_carol_ii_consumer_penalty           KALICI  DOD_romania.85                 opt 0  | consumer_goods_factor=0.4, consumer_goods_factor=0.4
+SURELI(90g)  ROM_king_carol_ii_consumer_penalty           KALICI  DOD_romania.999                opt 1  | consumer_goods_factor=0.4, consumer_goods_factor=0.4
