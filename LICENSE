@@ -2,102 +2,78 @@
 
 Copyright (c) 2027 SchweizHook
 
-Version 1.0 — an MIT-based license with additional attribution, modification,
-patent, trademark, contribution, termination, and enforcement terms.
+Version 2.0 — an unrestricted MIT-based license focused on freedom of use,
+modification, and distribution, with no warranty and no liability for the author.
 
 ## 1. Grant of Rights
 
-Subject to the terms and conditions of this License, permission is hereby
-granted, free of charge, to any person obtaining a copy of this software and
-associated documentation files (the "Software"), to deal in the Software
-without restriction, including without limitation the rights to use, copy,
+Permission is hereby granted, free of charge, irrevocably, worldwide, and
+without any conditions or restrictions, to any person obtaining a copy of this
+software and associated documentation files (the "Software"), to use, copy,
 modify, merge, publish, distribute, sublicense, and/or sell copies of the
-Software, and to permit persons to whom the Software is furnished to do so.
+Software, and to permit persons to whom the Software is furnished to do so, for
+any purpose, commercial or non-commercial, including modifying, adapting,
+translating, decompiling, or creating derivative works.
 
-## 2. Conditions
+The author is sharing the Software publicly for anyone to use and change as
+they wish. You may use and modify the Software however you want, with or
+without credit to SchweizHook. Attribution is appreciated but not required.
+You are not required to share your modifications or derivative works.
 
-1. **License and copyright notice.** The above copyright notice, this License,
-   and all notices contained in the Software must be included in every copy or
-   substantial portion of the Software and in all derivative works.
-2. **Attribution.** Any public use, redistribution, or derivative work must
-   retain clear credit to SchweizHook in the source headers, documentation,
-   and an about or credits section where applicable. You must not claim that
-   you created the original Software.
-3. **Modifications.** Modified files must contain a prominent notice stating
-   that you changed the files and the date of each change. You must not
-   misrepresent modified versions as original SchweizHook releases.
-4. **No endorsement.** The names, logos, and trademarks of SchweizHook may be
-   used only to give attribution or describe the origin of the Software. They
-   may not be used to promote or imply endorsement of any modified version,
-   product, or service without prior written permission.
-5. **Distribution terms.** If you distribute the Software or a derivative work
-   under different terms, you must still provide recipients with a copy of this
-   License and must not impose conditions that restrict the rights granted by
-   it.
+## 2. No Restrictions
 
-## 3. Patent License
+This License does not impose any obligation to retain notices, provide
+attribution, mark modifications, or distribute derivative works under the same
+terms. No additional conditions are attached to the rights granted above.
 
-Each contributor grants you a non-exclusive, worldwide, royalty-free patent
-license to make, use, sell, offer for sale, import, and otherwise run, modify,
-and distribute the Software, under the patent claims owned or controlled by
-that contributor that are necessarily infringed by their contribution. If you
-initiate patent litigation against any contributor alleging that the Software
-or a contribution infringes a patent, your patent license under this section
-terminates as of the date the action is filed.
-
-## 4. Trademarks
-
-This License does not grant permission to use the trade names, trademarks,
-service marks, or product names of SchweizHook, except as required for
-attribution and reasonable description of the origin of the Software.
-
-## 5. Contributions
-
-Unless you explicitly state otherwise, any contribution intentionally submitted
-for inclusion in the Software by you is provided under the terms of this
-License. By submitting a contribution, you represent that you have the right
-to grant the rights contained in this License.
-
-## 6. Termination
-
-Any violation of this License automatically terminates your rights under it.
-Your rights are reinstated if you cure the violation within 30 days after
-receiving notice of it. Termination does not relieve you of liability for
-violations that occurred before termination. Sections 2, 3, 4, 7, 8, 9, and
-10 survive termination.
-
-## 7. No Warranty
+## 3. No Warranty
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. THE AUTHORS AND
-COPYRIGHT HOLDERS DO NOT WARRANT THAT THE SOFTWARE WILL BE ERROR-FREE,
-SECURE, OR UNINTERRUPTED.
+FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. THE AUTHOR AND
+COPYRIGHT HOLDER DO NOT WARRANT THAT THE SOFTWARE WILL BE ERROR-FREE, SECURE,
+COMPLETE, OR UNINTERRUPTED, OR THAT IT WILL MEET YOUR REQUIREMENTS.
 
-## 8. Limitation of Liability
+## 4. Exclusion of Liability
 
-IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
-DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
-OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE
-OR OTHER DEALINGS IN THE SOFTWARE, INCLUDING BUT NOT LIMITED TO DIRECT,
-INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, LOSS OF
-DATA, PROFITS, OR GOODWILL.
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE AUTHOR AND COPYRIGHT
+HOLDER SHALL HAVE NO LIABILITY, DUTY, OR RESPONSIBILITY OF ANY KIND FOR ANY
+CLAIM, DAMAGE, LOSS, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE
+OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. THIS INCLUDES, WITHOUT
+LIMITATION, DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE
+DAMAGES, LOSS OF DATA, PROFITS, REVENUE, OR GOODWILL, AND ANY DAMAGE CAUSED BY
+MALWARE, CHEATING, BANS, ACCOUNT LOSS, SYSTEM DAMAGE, OR MISUSE BY YOU OR ANY
+THIRD PARTY, EVEN IF THE AUTHOR WAS ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
 
-## 9. User Responsibility
+IF ANY LIABILITY CANNOT BE EXCLUDED UNDER APPLICABLE LAW, THE AUTHOR'S TOTAL
+AGGREGATE LIABILITY SHALL NOT EXCEED THE AMOUNT YOU PAID FOR THE SOFTWARE,
+WHICH IS ZERO (0).
 
-You are solely responsible for your use of the Software and for compliance
-with all applicable laws, regulations, and third-party rights. The authors and
-copyright holders are not responsible for any misuse, unauthorized use, or
-damage caused by you or any third party.
+## 5. User Responsibility and Indemnification
 
-## 10. Severability and Entire Agreement
+You use the Software entirely at your own risk. You are solely responsible for
+your use of the Software, for any modifications you make, and for compliance
+with all applicable laws, regulations, and third-party rights. You agree not to
+bring any claim, lawsuit, or demand against the author arising out of the
+Software or your use of it. To the maximum extent permitted by law, you agree
+to defend, indemnify, and hold harmless the author from and against any claims,
+damages, losses, liabilities, and expenses arising from your use, misuse, or
+distribution of the Software.
+
+## 6. No Support or Maintenance
+
+The author has no obligation to provide support, updates, bug fixes,
+maintenance, or assistance of any kind. The author makes no promise that the
+Software will continue to be available or updated.
+
+## 7. Severability
 
 If any provision of this License is held invalid or unenforceable, the
-remaining provisions remain in full force and effect. This License constitutes
-the entire agreement between you and the authors and copyright holders
-regarding the Software.
+remaining provisions remain in full force and effect.
 
-## 11. Acceptance
+## 8. Acceptance
 
-By using, copying, modifying, or distributing the Software, you accept and
-agree to be bound by the terms of this License.
+By using, copying, modifying, or distributing the Software, you acknowledge
+that you have read this License and accept it. If you do not accept it, do not
+use the Software.

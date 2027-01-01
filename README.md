@@ -2,7 +2,7 @@
 
 ## License
 
-This project is licensed under the SchweizHook Enhanced MIT License. See [LICENSE](LICENSE) for details.
+This project is shared under the SchweizHook Enhanced MIT License: free to use, modify, and distribute without restriction; provided as-is with no warranty and no liability for the author. See [LICENSE](LICENSE) for details.
 
 ## Support & Credits
 
